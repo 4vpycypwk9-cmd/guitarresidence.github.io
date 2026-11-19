@@ -62,6 +62,25 @@
       'currency': 'UAH'
   });
 </script>
+    <!-- Event snippet for Інтерактивний номер conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18577466074/EoL5CIOXs7sdENrFtppF',
+      'value': 1.0,
+      'currency': 'UAH',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
 
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
