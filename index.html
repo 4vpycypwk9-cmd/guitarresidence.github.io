@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#14100d">
     <title>Guitar Residence — музична школа в центрі Києва | Гітара, вокал, фортепіано</title>
-    <meta name="description" content="Індивідуальні заняття з гітари, вокалу та фортепіано в центрі Києва й онлайн. Пробне заняття — 300 грн за 45 хвилин. Абонемент на 8 занять — 5200 грн. Київ, вул. Хрещатик, 6.">
+    <meta name="description" content="Музична школа-студія в центрі Києва: гітара, вокал, фортепіано. Індивідуальні заняття для дорослих і підлітків. Пробне заняття — 300 грн за 45 хвилин. Київ, вул. Хрещатик, 6.">
     <link rel="canonical" href="https://guitar-residence.com/">
 
     <!-- Тема виставляється до першого малювання, щоб не було «миготіння» -->
@@ -54,14 +54,6 @@
         // === GOOGLE ADS ===
         gtag('config', 'AW-18577466074');
     </script>
-    <!-- Event snippet for Контакт conversion page -->
-<script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18577466074/NRCICLrxsrsdENrFtppF',
-      'value': 1.0,
-      'currency': 'UAH'
-  });
-</script>
     <!-- Event snippet for Інтерактивний номер conversion page
 In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
 <script>
@@ -948,19 +940,102 @@ function gtag_report_conversion(url) {
             .pricing-plan.featured { border-color: #999999; }
         }
         @page { size: A4; margin: 18mm; }
+    
+
+        #cookieBanner {
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 10000;
+            display: none; padding: 16px;
+        }
+        #cookieBanner.show { display: block; }
+        .cc-inner {
+            max-width: 1080px; margin: 0 auto;
+            background: #1b1512; color: #f6efe5;
+            border: 1px solid rgba(217, 164, 65, 0.42); border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            padding: 20px 22px;
+            font-family: "Manrope", system-ui, sans-serif;
+        }
+        .cc-inner p { font-size: 14px; line-height: 1.6; color: #ddd2c4; margin: 0 0 14px; }
+        .cc-inner a { color: #f0c778; text-decoration: underline; text-underline-offset: 3px; }
+        .cc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .cc-btn {
+            flex: 1; min-width: 150px;
+            padding: 12px 16px; border-radius: 5px; font-size: 13px; font-weight: 800;
+            cursor: pointer; border: 1px solid transparent; transition: 0.2s ease; font-family: inherit;
+        }
+        .cc-accept { background: linear-gradient(135deg, #d9a441, #f0c778); color: #1b1309; }
+        .cc-accept:hover { filter: brightness(1.06); }
+        .cc-reject { background: transparent; color: #f6efe5; border-color: rgba(255, 255, 255, 0.25); }
+        .cc-reject:hover { border-color: #d9a441; color: #d9a441; }
+        .cc-settings { background: transparent; color: #b8a897; border-color: rgba(255, 255, 255, 0.18); }
+        .cc-settings:hover { color: #d9a441; border-color: #d9a441; }
+        .cc-detail { display: none; margin: 4px 0 16px; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 14px; }
+        .cc-detail.show { display: block; }
+        .cc-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 0; }
+        .cc-row strong { font-size: 14px; }
+        .cc-row span { display: block; font-size: 12px; color: #b8a897; margin-top: 2px; }
+        .cc-switch { position: relative; width: 44px; height: 24px; flex: 0 0 44px; }
+        .cc-switch input { opacity: 0; width: 0; height: 0; }
+        .cc-slider { position: absolute; inset: 0; cursor: pointer; background: #43382e; border-radius: 24px; transition: 0.2s; }
+        .cc-slider::before {
+            content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px;
+            background: #f7f1e6; border-radius: 50%; transition: 0.2s;
+        }
+        .cc-switch input:checked + .cc-slider { background: #d9a441; }
+        .cc-switch input:checked + .cc-slider::before { transform: translateX(20px); }
+        .cc-switch input:disabled + .cc-slider { opacity: 0.6; cursor: not-allowed; }
+        @media (max-width: 520px) { .cc-btn { flex: 1 1 100%; } }
+    
+
+        /* =========================================================
+           КОМАНДА НА ГОЛОВНІЙ (без окремих профілів)
+        ========================================================= */
+        .team-intro {
+            display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; margin-top: 46px;
+        }
+        .team-intro p { color: var(--text-muted); margin-top: 16px; }
+        .team-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .team-fact { padding: 18px; border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-tertiary); }
+        .team-fact strong { display: block; font-size: 16px; margin-bottom: 4px; }
+        .team-fact span { color: var(--text-muted); font-size: 12px; }
+
+        .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 42px; }
+        .team-card {
+            display: flex; flex-direction: column; padding: 14px;
+            border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-secondary);
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+        .team-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+        .team-card-photo {
+            width: 100%; aspect-ratio: 4 / 5; border-radius: 4px; margin-bottom: 14px;
+            background-size: cover; background-position: center; background-color: var(--bg-tertiary);
+        }
+        .team-card h3 { font-size: 18px; }
+        .team-card span {
+            display: block; margin: 4px 0 10px; color: var(--gold);
+            font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        }
+        .team-card p { color: var(--text-muted); font-size: 13px; }
+        .team-card em { margin-top: 12px; color: var(--gold); font-style: normal; font-size: 12px; font-weight: 800; }
+        .team-note { margin-top: 22px; color: var(--text-muted); font-size: 13px; }
+        .team-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+        @media (max-width: 950px) {
+            .team-intro { grid-template-columns: 1fr; gap: 28px; }
+            .team-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 600px) {
+            .team-facts, .team-grid { grid-template-columns: 1fr; }
+            .team-card-photo { aspect-ratio: 16 / 10; }
+        }
+
     </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти до вмісту</a>
 
-<!-- ======================================================
-     ОСІННЄ ЛИСТЯ (декоративний фон)
-====================================================== -->
 <canvas id="seasonalCanvas" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;"></canvas>
 
-<!-- ======================================================
-     HEADER
-====================================================== -->
 <header id="mainHeader">
     <div class="container navbar">
         <a href="#home" class="logo" aria-label="Guitar Residence — на початок сторінки">
@@ -972,7 +1047,7 @@ function gtag_report_conversion(url) {
             <button class="nav-close" type="button" aria-label="Закрити меню" onclick="closeMenu()">&times;</button>
             <a href="#first-lesson">Перше заняття</a>
             <a href="#directions">Напрями</a>
-            <a href="#teacher">Викладачі</a>
+            <a href="#team">Команда</a>
             <a href="#studio">Студія</a>
             <a href="#prices">Ціни</a>
             <a href="#reviews">Відгуки</a>
@@ -992,10 +1067,6 @@ function gtag_report_conversion(url) {
 </header>
 
 <main id="main">
-
-<!-- ======================================================
-     HERO
-====================================================== -->
 <section class="hero" id="home">
     <div class="container">
         <div class="hero-content">
@@ -1041,9 +1112,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     СМУГА ПЕРЕВАГ
-====================================================== -->
 <section class="proof-bar">
     <div class="container proof-bar-inner">
         <div>
@@ -1056,9 +1124,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     ПЕРШЕ ЗАНЯТТЯ
-====================================================== -->
 <section class="section trial-section" id="first-lesson">
     <div class="container trial-layout">
         <div class="reveal">
@@ -1096,54 +1161,48 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     НАПРЯМИ
-====================================================== -->
 <section class="section" id="directions">
     <div class="container">
         <div class="reveal">
             <div class="label">Напрями</div>
-            <h2 class="section-title">Чого ти хочеш навчитися?</h2>
-            <p class="section-subtitle">Обирай інструмент — програму підлаштуємо під твій рівень, цілі та музику, яку ти любиш.</p>
+            <h2 class="section-title">Обери те, чого хочеш навчитися.</h2>
+            <p class="section-subtitle">Три напрями, один формат — індивідуальні заняття з викладачем, який веде саме цей інструмент. На кожній сторінці — програма, викладачі та відгуки учнів напряму.</p>
         </div>
 
         <div class="direction-grid reveal">
-            <a class="direction" href="#teacher" data-teacher-target="roman" aria-label="Гітара — переглянути викладачів напряму">
-                <div class="direction-image guitar"></div>
+            <a class="direction" href="guitar.html" aria-label="Гітара — відкрити сторінку напряму">
+                <div class="direction-image guitar" aria-hidden="true"></div>
                 <div class="direction-content">
                     <div class="direction-number">01 · Гітара</div>
                     <h3>Гітара</h3>
-                    <p>Акустична · електрогітара · класична</p>
-                    <span class="direction-link">Обрати викладача &rarr;</span>
+                    <p>Акустична · класична · електрогітара · бас · укулеле</p>
+                    <span class="direction-link">Програма, викладачі, відгуки &rarr;</span>
                 </div>
             </a>
 
-            <a class="direction" href="#teacher" data-teacher-target="kateryna" aria-label="Вокал — переглянути викладачів напряму">
-                <div class="direction-image vocal"></div>
+            <a class="direction" href="vocal.html" aria-label="Вокал — відкрити сторінку напряму">
+                <div class="direction-image vocal" aria-hidden="true"></div>
                 <div class="direction-content">
                     <div class="direction-number">02 · Вокал</div>
                     <h3>Вокал</h3>
-                    <p>Голос · дихання · інтонація · сцена</p>
-                    <span class="direction-link">Обрати викладача &rarr;</span>
+                    <p>Дихання · інтонація · постановка голосу · сцена</p>
+                    <span class="direction-link">Програма, викладачка, відгуки &rarr;</span>
                 </div>
             </a>
 
-            <a class="direction" href="#teacher" data-teacher-target="vladyslav" aria-label="Фортепіано — переглянути викладачів напряму">
-                <div class="direction-image piano"></div>
+            <a class="direction" href="piano.html" aria-label="Фортепіано — відкрити сторінку напряму">
+                <div class="direction-image piano" aria-hidden="true"></div>
                 <div class="direction-content">
                     <div class="direction-number">03 · Фортепіано</div>
                     <h3>Фортепіано</h3>
-                    <p>Класика · сучасна музика · практика</p>
-                    <span class="direction-link">Обрати викладача &rarr;</span>
+                    <p>Класика · сучасна музика · імпровізація · з листа</p>
+                    <span class="direction-link">Програма, викладач, відгуки &rarr;</span>
                 </div>
             </a>
         </div>
     </div>
 </section>
 
-<!-- ======================================================
-     ЧОМУ МИ
-====================================================== -->
 <section class="section usp" id="about">
     <div class="container">
         <div class="center reveal">
@@ -1176,65 +1235,73 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     ВИКЛАДАЧІ
-====================================================== -->
-<section class="section" id="teacher">
+<section class="section usp" id="team">
     <div class="container">
-        <h2 class="visually-hidden">Викладачі Guitar Residence</h2>
-        <div class="teacher-layout">
-            <div class="teacher-photo reveal" id="mainTeacherPhoto" role="img" aria-label="Фото викладача Романа"></div>
-            <div class="teacher-text reveal">
-                <div class="label">Хто буде тебе вчити</div>
-                <h3 id="mainTeacherName">Роман</h3>
-                <div class="teacher-role" id="mainTeacherRole">Гітара · Засновник Guitar Residence</div>
-                <p id="mainTeacherBio">8+ років викладацького досвіду, студент НМАУ та концертуючий гітарист.</p>
-                <p id="mainTeacherDescription">Моя задача — не просто показати, як поставити пальці на струни. Я хочу, щоб ти якомога швидше почав грати музику самостійно.</p>
-                <div class="teacher-facts">
-                    <div class="fact"><strong id="fact1Value">8+</strong><span id="fact1Label">років викладання</span></div>
-                    <div class="fact"><strong id="fact2Value">1 &rarr; 1</strong><span id="fact2Label">індивідуальний формат</span></div>
-                    <div class="fact"><strong id="fact3Value">100%</strong><span id="fact3Label">програма під учня</span></div>
-                    <div class="fact"><strong id="fact4Value">LIVE</strong><span id="fact4Label">концертний досвід</span></div>
-                </div>
-                <div style="display:flex;gap:10px;flex-wrap:wrap;">
-                    <a href="#booking-form" class="btn btn-primary">Записатися</a>
-                    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Написати в Telegram</a>
-                </div>
+        <div class="reveal">
+            <div class="label">Команда</div>
+            <h2 class="section-title">Тебе вчать музиканти, які грають і виступають.</h2>
+        </div>
+
+        <div class="team-intro reveal">
+            <div>
+                <p class="section-subtitle" style="margin-top:0;">
+                    У Guitar Residence викладають четверо музикантів. Кожен веде свій напрям і працює з учнями індивідуально:
+                    спочатку знайомство з твоїм рівнем і музикою, яку ти хочеш грати, далі — план занять.
+                </p>
+                <p class="section-subtitle">
+                    Ми не ставимо всіх в один курс. Гітара, вокал і фортепіано — різні інструменти з різною технікою,
+                    тому й викладач у кожного напряму свій.
+                </p>
+            </div>
+            <div class="team-facts">
+                <div class="team-fact"><strong>1 на 1</strong><span>індивідуальні заняття</span></div>
+                <div class="team-fact"><strong>60 хв</strong><span>регулярний урок</span></div>
+                <div class="team-fact"><strong>4 викладачі</strong><span>три напрями</span></div>
+                <div class="team-fact"><strong>LIVE</strong><span>концертна практика</span></div>
             </div>
         </div>
 
-        <div class="teachers-carousel" id="teachersCarousel" role="group" aria-label="Викладачі">
-            <button type="button" class="teacher-mini" data-teacher="roman" aria-pressed="true">
-                <div class="teacher-mini-photo" style="background-image: url('images/roman.jpg');" aria-hidden="true"></div>
-                <div class="teacher-mini-info">
-                    <strong>Роман</strong><span>Гітара · Засновник</span>
-                </div>
-            </button>
-            <button type="button" class="teacher-mini" data-teacher="kateryna" aria-pressed="false">
-                <div class="teacher-mini-photo" style="background-image: url('images/kateryna.jpg');" aria-hidden="true"></div>
-                <div class="teacher-mini-info">
-                    <strong>Катерина</strong><span>Вокал</span>
-                </div>
-            </button>
-            <button type="button" class="teacher-mini" data-teacher="anastasiia" aria-pressed="false">
-                <div class="teacher-mini-photo" style="background-image: url('images/anastasiia.jpg');" aria-hidden="true"></div>
-                <div class="teacher-mini-info">
-                    <strong>Анастасія</strong><span>Гітара</span>
-                </div>
-            </button>
-            <button type="button" class="teacher-mini" data-teacher="vladyslav" aria-pressed="false">
-                <div class="teacher-mini-photo" style="background-image: url('images/vladyslav.jpg');" aria-hidden="true"></div>
-                <div class="teacher-mini-info">
-                    <strong>Владислав</strong><span>Фортепіано</span>
-                </div>
-            </button>
+        <div class="team-grid reveal">
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/roman.jpg');" role="img" aria-label="Фото Романа, викладача гітари"></div>
+                <h3>Роман</h3>
+                <span>Гітара · засновник школи</span>
+                <p>Акустика, електрогітара, класика, бас. Студент НМАУ, концертуючий гітарист.</p>
+                <em><a href="guitar.html#teacher">Про викладача &rarr;</a></em>
+            </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/anastasiia.jpg');" role="img" aria-label="Фото Анастасії, викладачки гітари"></div>
+                <h3>Анастасія</h3>
+                <span>Гітара</span>
+                <p>Акустика, класика, укулеле. Працює з новачками та страхом перших акордів.</p>
+                <em><a href="guitar.html#teacher">Про викладачку &rarr;</a></em>
+            </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/kateryna.jpg');" role="img" aria-label="Фото Катерини, викладачки вокалу"></div>
+                <h3>Катерина</h3>
+                <span>Вокал</span>
+                <p>Постановка голосу, дихання, інтонація. Готує до виступів і знімає страх сцени.</p>
+                <em><a href="vocal.html#teacher">Про викладачку &rarr;</a></em>
+            </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/vladyslav.jpg');" role="img" aria-label="Фото Владислава, викладача фортепіано"></div>
+                <h3>Владислав</h3>
+                <span>Фортепіано</span>
+                <p>Класика, сучасна музика, імпровізація, читання з листа.</p>
+                <em><a href="piano.html#teacher">Про викладача &rarr;</a></em>
+            </article>
         </div>
+
+        <p class="team-note">
+            Хочеш познайомитися ближче — на сторінках напрямів є повні профілі викладачів і відгуки їхніх учнів.
+            Або одразу <a href="#booking-form">запишися на пробне заняття</a>.
+        </p>
     </div>
 </section>
 
-<!-- ======================================================
-     СТУДІЯ
-====================================================== -->
 <section class="section studio" id="studio">
     <div class="container">
         <div class="reveal">
@@ -1252,63 +1319,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     ВІДГУКИ
-====================================================== -->
-<section class="section reviews-section" id="reviews">
-    <div class="container">
-        <div class="center reveal">
-            <div class="label">Відгуки</div>
-            <h2 class="section-title">Результат, який можна почути.</h2>
-            <p class="section-subtitle">Живі історії учнів для нас важливіші за гучні обіцянки.</p>
-        </div>
-        <div class="review-grid reveal">
-            <article class="review">
-                <div class="review-top">
-                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <div class="review-direction">Гітара</div>
-                </div>
-                <div class="review-text">
-                    <p>Дуже класна гітарна школа! Я за декілька місяців з викладачем Романом встигла вивчити вже 4 повноцінні пісні. А ще там дуже крута атмосфера — одночасно дуже затишно і мотиваційно.</p>
-                </div>
-                <div class="review-author">
-                    <strong>Анастасія</strong>
-                    <span>Учениця · Гітара</span>
-                </div>
-            </article>
-            <article class="review">
-                <div class="review-top">
-                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <div class="review-direction">Гітара</div>
-                </div>
-                <div class="review-text">
-                    <p>Гру на гітарі я намагалася освоїти майже рік самостійно. Зрештою вирішила зайнятися пошуком школи, і друзі порадили Guitar Residence. За доволі незначний час результати вже були очевидні — те, що я грала, стало схожим на музику.</p>
-                </div>
-                <div class="review-author">
-                    <strong>Софія</strong>
-                    <span>Учениця · Гітара</span>
-                </div>
-            </article>
-            <article class="review">
-                <div class="review-top">
-                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <div class="review-direction">Фортепіано</div>
-                </div>
-                <div class="review-text">
-                    <p>Я хотів навчитися грати для себе, без академічної програми та складних етюдів. Владислав підібрав програму під те, що мені реально подобається. Тепер після кількох місяців занять я можу просто зіграти музику для себе.</p>
-                </div>
-                <div class="review-author">
-                    <strong>Олександр</strong>
-                    <span>Учень · Фортепіано</span>
-                </div>
-            </article>
-        </div>
-    </div>
-</section>
-
-<!-- ======================================================
-     ЦІНИ
-====================================================== -->
 <section class="section price-section" id="prices">
     <div class="container">
         <div class="center reveal">
@@ -1383,9 +1393,58 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     FAQ
-====================================================== -->
+<section class="section reviews-section" id="reviews">
+    <div class="container">
+        <div class="center reveal">
+            <div class="label">Відгуки</div>
+            <h2 class="section-title">Результат, який можна почути.</h2>
+            <p class="section-subtitle">Живі історії учнів для нас важливіші за гучні обіцянки. Відгуки про викладачів конкретного напряму — на сторінках напрямів.</p>
+        </div>
+        <div class="review-grid reveal">
+<article class="review">
+                <div class="review-top">
+                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="review-direction">Гітара</div>
+                </div>
+                <div class="review-text">
+                    <p>Дуже класна гітарна школа! Я за декілька місяців з викладачем Романом встигла вивчити вже 4 повноцінні пісні. А ще там дуже крута атмосфера — одночасно дуже затишно і мотиваційно.</p>
+                </div>
+                <div class="review-author">
+                    <strong>Анастасія</strong>
+                    <span>Учениця · Гітара</span>
+                </div>
+            </article>
+<article class="review">
+                <div class="review-top">
+                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="review-direction">Гітара</div>
+                </div>
+                <div class="review-text">
+                    <p>Гру на гітарі я намагалася освоїти майже рік самостійно. Зрештою вирішила зайнятися пошуком школи, і друзі порадили Guitar Residence. За доволі незначний час результати вже були очевидні — те, що я грала, стало схожим на музику.</p>
+                </div>
+                <div class="review-author">
+                    <strong>Софія</strong>
+                    <span>Учениця · Гітара</span>
+                </div>
+            </article>
+<article class="review">
+                <div class="review-top">
+                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="review-direction">Фортепіано</div>
+                </div>
+                <div class="review-text">
+                    <p>Я хотів навчитися грати для себе, без академічної програми та складних етюдів. Владислав підібрав програму під те, що мені реально подобається. Тепер після кількох місяців занять я можу просто зіграти музику для себе.</p>
+                </div>
+                <div class="review-author">
+                    <strong>Олександр</strong>
+                    <span>Учень · Фортепіано</span>
+                </div>
+            </article>
+        </div>
+        <p class="review-note">Більше про викладачів і заняття — <a href="guitar.html#reviews">гітара</a>, <a href="vocal.html#reviews">вокал</a>, <a href="piano.html#reviews">фортепіано</a>.</p>
+    </div>
+</section>
+
 <section class="section" id="faq">
     <div class="container">
         <div class="center reveal">
@@ -1426,9 +1485,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     ФОРМА ЗАПИСУ
-====================================================== -->
 <section class="section form-section" id="booking-form">
     <div class="container">
         <div class="center" style="margin-bottom: 30px;">
@@ -1439,6 +1495,7 @@ function gtag_report_conversion(url) {
 
         <div class="form-layout">
             <form id="leadForm" action="https://formspree.io/f/xjyvrkoq" method="POST" novalidate>
+                <input type="hidden" name="source_page" value="index">
                 <input type="hidden" name="_next" value="https://guitar-residence.com/thank-you.html">
 
                 <div class="form-row">
@@ -1511,9 +1568,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<!-- ======================================================
-     CTA
-====================================================== -->
 <section class="cta" id="booking">
     <div class="container cta-inner">
         <div class="cta-content reveal">
@@ -1529,10 +1583,8 @@ function gtag_report_conversion(url) {
         </div>
     </div>
 </section>
+</main>
 
-<!-- ======================================================
-     КОНТАКТИ
-====================================================== -->
 <section class="section" id="contacts">
     <div class="container">
         <div class="contact-grid">
@@ -1566,11 +1618,6 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-</main>
-
-<!-- ======================================================
-     ФУТЕР
-====================================================== -->
 <footer>
     <div class="container footer-inner">
         <div>&copy; 2026 Guitar Residence</div>
@@ -1578,9 +1625,6 @@ function gtag_report_conversion(url) {
     </div>
 </footer>
 
-<!-- ======================================================
-     ПЛАВАЮЧІ КОНТАКТИ
-====================================================== -->
 <div class="floating-contacts">
     <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="floating-btn" aria-label="Написати в Telegram">
         <span aria-hidden="true">&#9992;&#65039;</span>
@@ -1594,17 +1638,119 @@ function gtag_report_conversion(url) {
     <span aria-hidden="true">&uarr;</span>
 </button>
 
-<!-- ======================================================
-     МОБІЛЬНА ПАНЕЛЬ
-====================================================== -->
 <div class="mobile-sticky-bar" id="mobileBar">
     <a href="#booking-form" class="btn btn-primary">Записатися на пробне</a>
     <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Telegram</a>
 </div>
 
-<!-- ======================================================
-     JAVASCRIPT
-====================================================== -->
+<div id="cookieBanner" role="dialog" aria-label="Налаштування cookies" aria-live="polite">
+        <div class="cc-inner">
+            <p>
+                Ми використовуємо cookies, щоб сайт коректно працював, а також для аналітики
+                та оцінки ефективності реклами. Ти можеш прийняти всі cookies, відхилити
+                необовʼязкові або налаштувати вибір. Докладніше — у
+                <a href="privacy-policy.html">Політиці конфіденційності</a>.
+            </p>
+
+            <div class="cc-detail" id="ccDetail">
+                <div class="cc-row">
+                    <div>
+                        <strong>Необхідні</strong>
+                        <span>Забезпечують базову роботу сайту. Завжди увімкнені.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Аналітичні</strong>
+                        <span>Google Analytics — допомагає покращувати сайт.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAnalytics">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Рекламні</strong>
+                        <span>Google Ads — вимірювання конверсій і ремаркетинг.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAds">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="cc-actions">
+                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Прийняти всі</button>
+                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Відхилити необовʼязкові</button>
+                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Налаштувати</button>
+            </div>
+            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
+                <button type="button" class="cc-btn cc-accept" id="ccSave">Зберегти вибір</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            if (!banner) return;
+            var detail = document.getElementById('ccDetail');
+            var saveWrap = document.getElementById('ccSaveWrap');
+            var swAnalytics = document.getElementById('ccAnalytics');
+            var swAds = document.getElementById('ccAds');
+
+            function applyConsent(analytics, ads) {
+                var consent = {
+                    'analytics_storage': analytics ? 'granted' : 'denied',
+                    'ad_storage': ads ? 'granted' : 'denied',
+                    'ad_user_data': ads ? 'granted' : 'denied',
+                    'ad_personalization': ads ? 'granted' : 'denied'
+                };
+                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
+                try {
+                    localStorage.setItem('gr_consent', JSON.stringify(consent));
+                    localStorage.setItem('gr_consent_set', '1');
+                } catch (e) {}
+            }
+
+            function hide() { banner.classList.remove('show'); }
+            window.openCookieSettings = function () {
+                banner.classList.add('show');
+                detail.classList.add('show');
+                saveWrap.style.display = 'flex';
+                try {
+                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
+                    swAnalytics.checked = current.analytics_storage === 'granted';
+                    swAds.checked = current.ad_storage === 'granted';
+                } catch (e) {}
+            };
+
+            var alreadySet = false;
+            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
+            if (!alreadySet) { banner.classList.add('show'); }
+
+            document.getElementById('ccAcceptAll').addEventListener('click', function () {
+                applyConsent(true, true); hide();
+            });
+            document.getElementById('ccRejectAll').addEventListener('click', function () {
+                applyConsent(false, false); hide();
+            });
+            document.getElementById('ccToggleSettings').addEventListener('click', function () {
+                detail.classList.toggle('show');
+                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
+            });
+            document.getElementById('ccSave').addEventListener('click', function () {
+                applyConsent(swAnalytics.checked, swAds.checked); hide();
+            });
+        })();
+    </script>
+
 <script>
     /* ---------- Тема ---------- */
     (function () {
@@ -1724,100 +1870,6 @@ function gtag_report_conversion(url) {
         }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
         items.forEach(function (el) { io.observe(el); });
     })();
-
-    /* ---------- Викладачі ---------- */
-    var teachers = {
-        roman: {
-            name: "Роман",
-            role: "Гітара · Засновник Guitar Residence",
-            photo: "images/roman.jpg",
-            bio: "8+ років викладацького досвіду, студент НМАУ та концертуючий гітарист.",
-            description: "Моя задача — не просто показати, як поставити пальці на струни. Я хочу, щоб ти якомога швидше почав грати музику самостійно.",
-            facts: [["8+", "років викладання"], ["1 \u2192 1", "індивідуальний формат"], ["100%", "програма під учня"], ["LIVE", "концертний досвід"]]
-        },
-        kateryna: {
-            name: "Катерина",
-            role: "Вокал · Викладач",
-            photo: "images/kateryna.jpg",
-            bio: "Викладачка вокалу з практичним підходом до постановки голосу та роботи з піснями.",
-            description: "Допомагаю розкрити голос без зайвої академічності та страху помилитися. Працюємо над технікою, слухом, інтонацією та емоційною подачею через пісні, які тобі подобаються.",
-            facts: [["5+", "років викладання"], ["Постановка", "голосу з нуля"], ["Сцена", "підготовка до виступів"], ["Свобода", "керування голосом"]]
-        },
-        anastasiia: {
-            name: "Анастасія",
-            role: "Гітара · Викладач",
-            photo: "images/anastasiia.jpg",
-            bio: "Вчу грати улюблені пісні легко та із задоволенням.",
-            description: "Працюю з новачками та тими, хто хоче покращити свою гру. Вже з перших занять ми будемо розбирати пісні, які ти любиш, і поступово додавати теорію там, де вона дійсно потрібна для розуміння музики.",
-            facts: [["5+", "років викладання"], ["Акустика", "та класика"], ["Спів під гітару", "практичний підхід"], ["Комфорт", "дружня атмосфера"]]
-        },
-        vladyslav: {
-            name: "Владислав",
-            role: "Фортепіано · Викладач",
-            photo: "images/vladyslav.jpg",
-            bio: "Фортепіано для тих, хто хоче грати, а не просто вчити ноти.",
-            description: "Класична музика, сучасні хіти чи імпровізація — ти обираєш напрям, а я даю техніку та розуміння. Навіть без музичної школи за спиною ти зможеш грати улюблені мелодії красиво та впевнено.",
-            facts: [["10+", "років у музиці"], ["З нуля", "постановка рук"], ["Сучасно", "актуальний репертуар"], ["1 на 1", "робота на результат"]]
-        }
-    };
-
-    var photoEl = document.getElementById('mainTeacherPhoto');
-    var nameEl = document.getElementById('mainTeacherName');
-    var roleEl = document.getElementById('mainTeacherRole');
-    var bioEl = document.getElementById('mainTeacherBio');
-    var descEl = document.getElementById('mainTeacherDescription');
-    var textWrap = document.querySelector('.teacher-text');
-
-    function changeTeacher(key) {
-        var t = teachers[key];
-        if (!t || !photoEl) return;
-
-        document.querySelectorAll('.teacher-mini').forEach(function (b) {
-            b.setAttribute('aria-pressed', b.getAttribute('data-teacher') === key ? 'true' : 'false');
-        });
-
-        photoEl.style.opacity = '0';
-        if (textWrap) textWrap.style.opacity = '0';
-
-        window.setTimeout(function () {
-            photoEl.style.backgroundImage = "url('" + t.photo + "')";
-            photoEl.setAttribute('aria-label', 'Фото викладача ' + t.name);
-            nameEl.textContent = t.name;
-            roleEl.textContent = t.role;
-            bioEl.textContent = t.bio;
-            descEl.textContent = t.description;
-
-            for (var i = 1; i <= 4; i++) {
-                var fValue = document.getElementById('fact' + i + 'Value');
-                var fLabel = document.getElementById('fact' + i + 'Label');
-                if (fValue && fLabel && t.facts[i - 1]) {
-                    fValue.textContent = t.facts[i - 1][0];
-                    fLabel.textContent = t.facts[i - 1][1];
-                }
-            }
-
-            photoEl.style.opacity = '1';
-            if (textWrap) textWrap.style.opacity = '1';
-        }, 180);
-    }
-
-    document.querySelectorAll('.teacher-mini').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-            changeTeacher(btn.getAttribute('data-teacher'));
-        });
-    });
-
-    document.querySelectorAll('.direction[data-teacher-target]').forEach(function (card) {
-        card.addEventListener('click', function (e) {
-            e.preventDefault();
-            changeTeacher(card.getAttribute('data-teacher-target'));
-            var teacherSection = document.getElementById('teacher');
-            if (teacherSection) {
-                var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                teacherSection.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-            }
-        });
-    });
 
     /* ---------- Маска телефону ---------- */
     var phoneInput = document.getElementById('phone');
@@ -2002,163 +2054,6 @@ function gtag_report_conversion(url) {
         window.addEventListener('resize', function () { resize(); init(); });
     })();
 </script>
-
-    <!-- ============================================================
-         БАНЕР ЗГОДИ НА COOKIES (Consent Mode v2)
-    ============================================================ -->
-    <style>
-        #cookieBanner {
-            position: fixed; left: 0; right: 0; bottom: 0; z-index: 10000;
-            display: none; padding: 16px;
-        }
-        #cookieBanner.show { display: block; }
-        .cc-inner {
-            max-width: 1080px; margin: 0 auto;
-            background: #1b1512; color: #f6efe5;
-            border: 1px solid rgba(217, 164, 65, 0.42); border-radius: 10px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
-            padding: 20px 22px;
-            font-family: "Manrope", system-ui, sans-serif;
-        }
-        .cc-inner p { font-size: 14px; line-height: 1.6; color: #ddd2c4; margin: 0 0 14px; }
-        .cc-inner a { color: #f0c778; text-decoration: underline; text-underline-offset: 3px; }
-        .cc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-        .cc-btn {
-            flex: 1; min-width: 150px;
-            padding: 12px 16px; border-radius: 5px; font-size: 13px; font-weight: 800;
-            cursor: pointer; border: 1px solid transparent; transition: 0.2s ease; font-family: inherit;
-        }
-        .cc-accept { background: linear-gradient(135deg, #d9a441, #f0c778); color: #1b1309; }
-        .cc-accept:hover { filter: brightness(1.06); }
-        .cc-reject { background: transparent; color: #f6efe5; border-color: rgba(255, 255, 255, 0.25); }
-        .cc-reject:hover { border-color: #d9a441; color: #d9a441; }
-        .cc-settings { background: transparent; color: #b8a897; border-color: rgba(255, 255, 255, 0.18); }
-        .cc-settings:hover { color: #d9a441; border-color: #d9a441; }
-        .cc-detail { display: none; margin: 4px 0 16px; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 14px; }
-        .cc-detail.show { display: block; }
-        .cc-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 0; }
-        .cc-row strong { font-size: 14px; }
-        .cc-row span { display: block; font-size: 12px; color: #b8a897; margin-top: 2px; }
-        .cc-switch { position: relative; width: 44px; height: 24px; flex: 0 0 44px; }
-        .cc-switch input { opacity: 0; width: 0; height: 0; }
-        .cc-slider { position: absolute; inset: 0; cursor: pointer; background: #43382e; border-radius: 24px; transition: 0.2s; }
-        .cc-slider::before {
-            content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px;
-            background: #f7f1e6; border-radius: 50%; transition: 0.2s;
-        }
-        .cc-switch input:checked + .cc-slider { background: #d9a441; }
-        .cc-switch input:checked + .cc-slider::before { transform: translateX(20px); }
-        .cc-switch input:disabled + .cc-slider { opacity: 0.6; cursor: not-allowed; }
-        @media (max-width: 520px) { .cc-btn { flex: 1 1 100%; } }
-    </style>
-
-    <div id="cookieBanner" role="dialog" aria-label="Налаштування cookies" aria-live="polite">
-        <div class="cc-inner">
-            <p>
-                Ми використовуємо cookies, щоб сайт коректно працював, а також для аналітики
-                та оцінки ефективності реклами. Ти можеш прийняти всі cookies, відхилити
-                необовʼязкові або налаштувати вибір. Докладніше — у
-                <a href="privacy-policy.html">Політиці конфіденційності</a>.
-            </p>
-
-            <div class="cc-detail" id="ccDetail">
-                <div class="cc-row">
-                    <div>
-                        <strong>Необхідні</strong>
-                        <span>Забезпечують базову роботу сайту. Завжди увімкнені.</span>
-                    </div>
-                    <label class="cc-switch">
-                        <input type="checkbox" checked disabled>
-                        <span class="cc-slider"></span>
-                    </label>
-                </div>
-                <div class="cc-row">
-                    <div>
-                        <strong>Аналітичні</strong>
-                        <span>Google Analytics — допомагає покращувати сайт.</span>
-                    </div>
-                    <label class="cc-switch">
-                        <input type="checkbox" id="ccAnalytics">
-                        <span class="cc-slider"></span>
-                    </label>
-                </div>
-                <div class="cc-row">
-                    <div>
-                        <strong>Рекламні</strong>
-                        <span>Google Ads — вимірювання конверсій і ремаркетинг.</span>
-                    </div>
-                    <label class="cc-switch">
-                        <input type="checkbox" id="ccAds">
-                        <span class="cc-slider"></span>
-                    </label>
-                </div>
-            </div>
-
-            <div class="cc-actions">
-                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Прийняти всі</button>
-                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Відхилити необовʼязкові</button>
-                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Налаштувати</button>
-            </div>
-            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
-                <button type="button" class="cc-btn cc-accept" id="ccSave">Зберегти вибір</button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        (function () {
-            var banner = document.getElementById('cookieBanner');
-            if (!banner) return;
-            var detail = document.getElementById('ccDetail');
-            var saveWrap = document.getElementById('ccSaveWrap');
-            var swAnalytics = document.getElementById('ccAnalytics');
-            var swAds = document.getElementById('ccAds');
-
-            function applyConsent(analytics, ads) {
-                var consent = {
-                    'analytics_storage': analytics ? 'granted' : 'denied',
-                    'ad_storage': ads ? 'granted' : 'denied',
-                    'ad_user_data': ads ? 'granted' : 'denied',
-                    'ad_personalization': ads ? 'granted' : 'denied'
-                };
-                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
-                try {
-                    localStorage.setItem('gr_consent', JSON.stringify(consent));
-                    localStorage.setItem('gr_consent_set', '1');
-                } catch (e) {}
-            }
-
-            function hide() { banner.classList.remove('show'); }
-            window.openCookieSettings = function () {
-                banner.classList.add('show');
-                detail.classList.add('show');
-                saveWrap.style.display = 'flex';
-                try {
-                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
-                    swAnalytics.checked = current.analytics_storage === 'granted';
-                    swAds.checked = current.ad_storage === 'granted';
-                } catch (e) {}
-            };
-
-            var alreadySet = false;
-            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
-            if (!alreadySet) { banner.classList.add('show'); }
-
-            document.getElementById('ccAcceptAll').addEventListener('click', function () {
-                applyConsent(true, true); hide();
-            });
-            document.getElementById('ccRejectAll').addEventListener('click', function () {
-                applyConsent(false, false); hide();
-            });
-            document.getElementById('ccToggleSettings').addEventListener('click', function () {
-                detail.classList.toggle('show');
-                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
-            });
-            document.getElementById('ccSave').addEventListener('click', function () {
-                applyConsent(swAnalytics.checked, swAds.checked); hide();
-            });
-        })();
-    </script>
 
 </body>
 </html>
