@@ -5,9 +5,9 @@
     <meta name="google-site-verification" content="QK4cHbtlRD4CjRqHFoUl75hQLJM_wB_RyLgxqzabCBQ" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0c1420">
-    <title>Уроки гітари в Києві — Guitar Residence | Акустика, класика, електрогітара, бас, укулеле</title>
-    <meta name="description" content="Індивідуальні уроки гітари в центрі Києва й онлайн: акустична, класична, електрогітара, бас, укулеле. Пробне заняття — 300 грн за 45 хвилин. Інструменти є в студії. Київ, вул. Хрещатик, 6.">
-    <link rel="canonical" href="https://guitar-residence.com/guitar.html">
+    <title>Guitar Residence — музична школа в центрі Києва | Гітара, вокал, фортепіано</title>
+    <meta name="description" content="Музична школа-студія в центрі Києва: гітара, вокал, фортепіано. Індивідуальні заняття для дорослих і підлітків. Пробне заняття — 300 грн за 45 хвилин. Київ, вул. Хрещатик, 6.">
+    <link rel="canonical" href="https://guitar-residence.com/">
 
     <!-- Тема виставляється до першого малювання, щоб не було «миготіння» -->
     <script>
@@ -84,26 +84,21 @@ function gtag_report_conversion(url) {
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Course",
-      "name": "Уроки гітари в Києві",
-      "description": "Індивідуальні заняття з гітари: акустична, класична, електрогітара, бас-гітара, укулеле. Для дорослих і підлітків, з нуля або з досвідом.",
-      "provider": {
-        "@type": "MusicSchool",
-        "name": "Guitar Residence",
-        "url": "https://guitar-residence.com/",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "вул. Хрещатик, 6",
-          "addressLocality": "Київ",
-          "addressCountry": "UA"
-        }
+      "@type": "MusicSchool",
+      "name": "Guitar Residence",
+      "description": "Музична школа-студія в центрі Києва: гітара, вокал, фортепіано. Індивідуальні заняття для дорослих і підлітків.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "вул. Хрещатик, 6",
+        "addressLocality": "Київ",
+        "addressCountry": "UA"
       },
-      "url": "https://guitar-residence.com/guitar.html",
-      "hasCourseInstance": {
-        "@type": "CourseInstance",
-        "courseMode": ["Onsite", "Online"],
-        "location": "Київ, вул. Хрещатик, 6"
-      }
+      "telephone": "+380995671384",
+      "url": "https://guitar-residence.com/",
+      "sameAs": [
+        "https://www.instagram.com/guitar_residence/",
+        "https://t.me/guitar_residence"
+      ]
     }
     </script>
 
@@ -996,109 +991,46 @@ function gtag_report_conversion(url) {
     
 
         /* =========================================================
-           СТОРІНКИ НАПРЯМІВ
+           КОМАНДА НА ГОЛОВНІЙ (без окремих профілів)
         ========================================================= */
-        .dir-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 20px 0 0; }
-        .dir-tags li {
-            padding: 6px 12px; border: 1px solid var(--border-color); border-radius: 100px;
-            color: var(--text-muted); font-size: 11px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+        .team-intro {
+            display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; margin-top: 46px;
         }
-        .school-strip { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); }
-        .school-strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 26px 0; }
-        .school-strip-inner strong { display: block; font-size: 17px; }
-        .school-strip-inner span { display: block; color: var(--text-muted); font-size: 12px; margin-top: 3px; }
+        .team-intro p { color: var(--text-muted); margin-top: 16px; }
+        .team-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .team-fact { padding: 18px; border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-tertiary); }
+        .team-fact strong { display: block; font-size: 16px; margin-bottom: 4px; }
+        .team-fact span { color: var(--text-muted); font-size: 12px; }
 
-        .dir-intro { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
-        .dir-intro p + p { margin-top: 16px; }
-        .dir-intro .section-subtitle { max-width: none; }
-        .dir-instrument { padding: 26px; border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-secondary); }
-        .dir-instrument h3 { font-size: 22px; margin-bottom: 8px; }
-        .dir-instrument > p { color: var(--text-muted); font-size: 14px; }
-        .dir-instrument ul { display: grid; gap: 9px; margin: 18px 0 0; padding: 0; list-style: none; color: var(--text-muted); font-size: 13px; }
-        .dir-instrument li { position: relative; padding-left: 20px; }
-        .dir-instrument li::before { content: "\2713"; position: absolute; left: 0; color: var(--gold); }
-
-        .program-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 46px; }
-        .program-card {
-            display: flex; flex-direction: column; padding: 26px;
-            border: 1px solid var(--border-color); border-radius: var(--radius);
-            background: var(--bg-secondary);
-            transition: border-color 0.25s ease, transform 0.25s ease;
-        }
-        .program-card:hover { border-color: var(--gold); transform: translateY(-3px); }
-        .program-step { color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
-        .program-card h3 { font-size: 20px; margin: 10px 0 6px; }
-        .program-when { color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 16px; }
-        .program-card ul { display: grid; gap: 9px; list-style: none; padding: 0; margin: 0; color: var(--text-muted); font-size: 13px; }
-        .program-card li { position: relative; padding-left: 20px; }
-        .program-card li::before { content: "\2713"; position: absolute; left: 0; color: var(--gold); }
-        .program-note {
-            margin-top: 24px; padding: 18px 20px; border-left: 2px solid var(--gold);
-            background: var(--hover-bg); border-radius: 0 var(--radius) var(--radius) 0;
-            color: var(--text-muted); font-size: 14px;
-        }
-        .program-note strong { color: var(--text-main); }
-
-        .teacher-profile {
-            display: grid; grid-template-columns: 280px 1fr; gap: 32px; align-items: start;
-            margin-top: 40px; padding: 26px;
-            border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-secondary);
-        }
-        .teacher-profile + .teacher-profile { margin-top: 16px; }
-        .teacher-profile img {
-            width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px;
-            border: 1px solid var(--border-color); background: var(--bg-tertiary);
-        }
-        .teacher-profile h3 { font-size: 30px; line-height: 1.1; margin-bottom: 6px; }
-        .teacher-profile .teacher-role { margin-bottom: 16px; }
-        .teacher-profile p { color: var(--text-muted); font-size: 15px; }
-        .teacher-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 18px 0 0; }
-        .teacher-tags li {
-            padding: 6px 11px; border: 1px solid var(--border-color); border-radius: 100px;
-            color: var(--text-muted); font-size: 11px; font-weight: 700;
-        }
-        .teacher-quote { margin-top: 20px; padding: 18px 20px; border-left: 2px solid var(--gold); background: var(--hover-bg); border-radius: 0 var(--radius) var(--radius) 0; }
-        .teacher-quote p { color: var(--text-main); font-family: var(--font-display); font-size: 18px; line-height: 1.5; }
-        .teacher-quote span { display: block; color: var(--text-muted); font-size: 12px; margin-top: 8px; font-family: var(--font-body); }
-
-        .review-note { margin: 22px 0 0; color: var(--text-muted); font-size: 13px; text-align: center; }
-        .review-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
-
-        .dir-cross { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 40px; }
-        .dir-cross a {
-            display: flex; flex-direction: column; gap: 4px; padding: 20px 22px;
+        .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 42px; }
+        .team-card {
+            display: flex; flex-direction: column; padding: 14px;
             border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--bg-secondary);
             transition: border-color 0.25s ease, transform 0.25s ease;
         }
-        .dir-cross a:hover { border-color: var(--gold); transform: translateY(-3px); }
-        .dir-cross strong { font-size: 16px; }
-        .dir-cross span { color: var(--text-muted); font-size: 12px; }
-        .dir-cross em { margin-top: 6px; color: var(--gold); font-style: normal; font-size: 12px; font-weight: 800; }
+        .team-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+        .team-card-photo {
+            width: 100%; aspect-ratio: 4 / 5; border-radius: 4px; margin-bottom: 14px;
+            background-size: cover; background-position: center; background-color: var(--bg-tertiary);
+        }
+        .team-card h3 { font-size: 18px; }
+        .team-card span {
+            display: block; margin: 4px 0 10px; color: var(--gold);
+            font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        }
+        .team-card p { color: var(--text-muted); font-size: 13px; }
+        .team-card em { margin-top: 12px; color: var(--gold); font-style: normal; font-size: 12px; font-weight: 800; }
+        .team-note { margin-top: 22px; color: var(--text-muted); font-size: 13px; }
+        .team-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
 
         @media (max-width: 950px) {
-            .program-grid { grid-template-columns: 1fr; }
-            .school-strip-inner { grid-template-columns: 1fr 1fr; gap: 18px; }
-            .dir-intro { grid-template-columns: 1fr; gap: 28px; }
-            .teacher-profile { grid-template-columns: 220px 1fr; gap: 22px; }
-            .dir-cross { grid-template-columns: 1fr; }
+            .team-intro { grid-template-columns: 1fr; gap: 28px; }
+            .team-grid { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 600px) {
-            .school-strip-inner { grid-template-columns: 1fr; }
-            .teacher-profile { grid-template-columns: 1fr; padding: 20px; }
-            .teacher-profile img { aspect-ratio: 16 / 11; }
-            .teacher-profile h3 { font-size: 25px; }
+            .team-facts, .team-grid { grid-template-columns: 1fr; }
+            .team-card-photo { aspect-ratio: 16 / 10; }
         }
-
-        .review-grid.review-grid--two { grid-template-columns: repeat(2, 1fr); }
-        .review-grid.review-grid--one { grid-template-columns: minmax(0, 660px); }
-        @media (max-width: 600px) {
-            .review-grid.review-grid--two, .review-grid.review-grid--one { grid-template-columns: 1fr; }
-        }
-
-        .dir-hero { min-height: 0; padding: 56px 0 40px; }
-        .dir-hero .hero-content { padding: 34px 0 10px; max-width: 820px; }
-        .dir-hero .hero h1, .dir-hero h1 { margin-bottom: 18px; }
-        @media (max-width: 600px) { .dir-hero { padding: 26px 0 30px; } }
 
 
         /* =========================================================
@@ -1198,21 +1130,19 @@ function gtag_report_conversion(url) {
 
 <header id="mainHeader">
     <div class="container navbar">
-        <a href="index.html" class="logo" aria-label="Guitar Residence — на початок сторінки">
+        <a href="#home" class="logo" aria-label="Guitar Residence — на початок сторінки">
             <span class="logo-icon" aria-hidden="true">&#9834;</span>
             <span>GUITAR<small>RESIDENCE</small></span>
         </a>
 
         <nav class="nav" id="mainNav" aria-label="Головна навігація">
             <button class="nav-close" type="button" aria-label="Закрити меню" onclick="closeMenu()">&times;</button>
-            <a href="index.html">Головна</a>
-            <a href="index.html#directions">Напрями</a>
-            <a href="#about">Про напрям</a>
-            <a href="#program">Програма</a>
-            <a href="#teacher">Викладачі</a>
+            <a href="#first-lesson">Перше заняття</a>
+            <a href="#directions">Напрями</a>
+            <a href="#team">Команда</a>
+            <a href="#studio">Студія</a>
             <a href="#prices">Ціни</a>
             <a href="#reviews">Відгуки</a>
-            <a href="#faq">FAQ</a>
             <a href="#contacts">Контакти</a>
         </nav>
 
@@ -1230,35 +1160,46 @@ function gtag_report_conversion(url) {
 </header>
 
 <main id="main">
-<section class="hero dir-hero" id="home">
+<section class="hero" id="home">
     <div class="container">
         <div class="hero-content">
-            <div class="label">Напрям · Guitar Residence</div>
-            <h1>Уроки гітари <span>в Києві</span></h1>
-            <p class="hero-description">Акустична, класична, електрогітара, бас та укулеле. Індивідуальні заняття для дорослих і підлітків — з нуля або з досвідом. Починаємо з музики, яку ти хочеш грати.</p>
-            <ul class="dir-tags" aria-label="Напрями в межах інструмента">
-                    <li>Акустична</li>
-                    <li>Класична</li>
-                    <li>Електрогітара</li>
-                    <li>Бас-гітара</li>
-                    <li>Укулеле</li>
-            </ul>
+            <div class="label">Музична школа-студія · Київ</div>
+            <h1>Навчимо грати <span>улюблені пісні</span> — навіть з нуля</h1>
+            <p class="hero-description">
+                Індивідуальні заняття з гітари, вокалу та фортепіано в центрі Києва й онлайн.
+                Починаємо з музики, яку ти хочеш грати, а не з місяців нудної теорії.
+            </p>
+
             <div class="hero-price-card">
                 <div class="card-label">Пробне заняття</div>
                 <div class="card-price-row">
                     <span class="card-price">300 грн</span>
                     <span class="card-unit">45 хвилин · індивідуально</span>
                 </div>
-                <div class="card-note">Без попереднього досвіду. <a href="#prices">Повний прайс &rarr;</a></div>
+                <div class="card-note">
+                    Будь-який напрям, без попереднього досвіду.
+                    <a href="#prices">Повний прайс &rarr;</a>
+                </div>
             </div>
+
             <div class="hero-actions">
                 <a href="#booking-form" class="btn btn-primary">Записатися на пробне &rarr;</a>
-                <a href="tel:+380995671384" class="btn btn-secondary">Подзвонити</a>
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Написати в Telegram</a>
             </div>
+
             <div class="hero-proof">
-                <div class="proof-item"><strong>1 на 1</strong><span>індивідуальні заняття</span></div>
-                <div class="proof-item"><strong>60 хв</strong><span>регулярний урок</span></div>
-                <div class="proof-item"><strong>Хрещатик 6</strong><span>центр Києва + онлайн</span></div>
+                <div class="proof-item">
+                    <strong>1 на 1</strong>
+                    <span>індивідуальні заняття</span>
+                </div>
+                <div class="proof-item">
+                    <strong>60 хв</strong>
+                    <span>регулярний урок</span>
+                </div>
+                <div class="proof-item">
+                    <strong>Хрещатик 6</strong>
+                    <span>центр Києва + онлайн</span>
+                </div>
             </div>
         </div>
     </div>
@@ -1296,128 +1237,210 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<section class="school-strip" aria-label="Коротко про заняття">
-    <div class="container school-strip-inner">
-            <div><strong>1 на 1</strong><span>індивідуальні заняття</span></div>
-            <div><strong>60 хв</strong><span>регулярний урок</span></div>
-            <div><strong>Хрещатик 6</strong><span>центр Києва + онлайн</span></div>
-            <div><strong>5 інструментів</strong><span>є в студії</span></div>
+<section class="proof-bar">
+    <div class="container proof-bar-inner">
+        <div>
+            <strong>Ти вже знаєш, що хочеш зіграти.</strong>
+            <span>Ми перетворимо це на зрозумілий план занять.</span>
+        </div>
+        <div>
+            <span>Гітара · Вокал · Фортепіано</span>
+        </div>
     </div>
 </section>
 
-<section class="section" id="about">
-    <div class="container">
-        <div class="dir-intro">
-            <div class="reveal">
-                <div class="label">Про напрям</div>
-                <h2 class="section-title">Що саме можна опанувати</h2>
-                <p class="section-subtitle">Гітара — це не один інструмент, а кілька різних технік. Акустика й пісні під власний спів, класика з правильною постановкою рук, електрогітара з рифами та соло, бас як ритмічна основа, укулеле для швидкого старту. На першому занятті викладач допоможе обрати напрям під твою мету.</p>
-                <p class="section-subtitle">Тобі не потрібно приносити інструмент: у студії є електрогітари, акустичні гітари, бас та укулеле. Якщо в тебе вже є своя гітара — приходь із нею, навчимося її налаштовувати й доглядати.</p>
+<section class="section trial-section" id="first-lesson">
+    <div class="container trial-layout">
+        <div class="reveal">
+            <div class="label">Перший крок</div>
+            <h2 class="section-title">Не просто знайомство. Твій перший крок у музиці.</h2>
+            <p class="section-subtitle">На першому занятті ти познайомишся з викладачем, визначиш напрям і почнеш працювати над музикою, яку хочеш виконувати.</p>
+
+            <div class="trial-note">
+                <span>45 хв</span>
+                <div>Пробне заняття один на один — 300 грн. Спочатку зрозуміємо твою ціль, а тоді складемо план наступних занять.</div>
             </div>
-            <div class="dir-instrument reveal">
-                <div class="label">Обладнання</div>
-                <h3>Інструменти в студії</h3>
-                <p>Приходь без своєї гітари — у нас є все необхідне для занять.</p>
-                <ul>
-                    <li>Електрогітари</li>
-                    <li>Акустичні гітари</li>
-                    <li>Класична гітара</li>
-                    <li>Бас-гітара</li>
-                    <li>Укулеле</li>
-                </ul>
+
+            <div class="hero-actions" style="margin-top:22px;">
+                <a href="#booking-form" class="btn btn-primary">Записатися на пробне &rarr;</a>
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Написати в Telegram</a>
             </div>
         </div>
+        <div class="trial-grid reveal">
+            <article class="trial-step">
+                <b>01 · Знайомство</b>
+                <h3>Обговорюємо твою ціль</h3>
+                <p>Улюблені пісні, рівень, досвід і формат, у якому тобі буде комфортно вчитися.</p>
+            </article>
+            <article class="trial-step">
+                <b>02 · Практика</b>
+                <h3>Починаємо грати</h3>
+                <p>Викладач дає першу зрозумілу вправу або мелодію — без перевантаження теорією.</p>
+            </article>
+            <article class="trial-step">
+                <b>03 · План</b>
+                <h3>Розумієш наступний крок</h3>
+                <p>Отримуєш персональну рекомендацію: напрям, викладач і темп занять під твою мету.</p>
+            </article>
+        </div>
     </div>
 </section>
 
-<section class="section usp" id="program">
-    <div class="container">
-        <div class="center reveal">
-            <div class="label">Програма</div>
-            <h2 class="section-title">Три етапи — від першого заняття до впевненої гри.</h2>
-            <p class="section-subtitle">Терміни орієнтовні: усе залежить від того, як часто ти займаєшся і скільки практикуєш удома.</p>
-        </div>
-        <div class="program-grid reveal">
-            <article class="program-card">
-                <div class="program-step">Крок 01</div>
-                <h3>Початковий рівень</h3>
-                <div class="program-when">1–2 місяці</div>
-                <ul>
-                        <li>Постановка рук і правильне утримання гітари</li>
-                        <li>Основні акорди: Am, Em, D, G, C та інші</li>
-                        <li>Прості бої та перебори</li>
-                        <li>Перші пісні під власний акомпанемент</li>
-                        <li>Ритмічні патерни й чуття такту</li>
-                </ul>
-            </article>
-            <article class="program-card">
-                <div class="program-step">Крок 02</div>
-                <h3>Середній рівень</h3>
-                <div class="program-when">3–6 місяців</div>
-                <ul>
-                        <li>Барре-акорди та їх застосування</li>
-                        <li>Складніші бої та перебори</li>
-                        <li>Пальцевий стиль (fingerstyle)</li>
-                        <li>Гітара + вокал: акомпанувати собі</li>
-                        <li>Репертуар із 10–15 улюблених пісень</li>
-                </ul>
-            </article>
-            <article class="program-card">
-                <div class="program-step">Крок 03</div>
-                <h3>Просунутий рівень</h3>
-                <div class="program-when">6+ місяців</div>
-                <ul>
-                        <li>Соло-гітарні партії</li>
-                        <li>Імпровізація та пентатоніка</li>
-                        <li>Складні композиції</li>
-                        <li>Виступи на сцені — за бажанням</li>
-                        <li>Запис власних каверів</li>
-                </ul>
-            </article>
-        </div>
-        <p class="program-note"><strong>Напрями:</strong> акустична, класична, електрогітара, бас, укулеле. Кожен має свої особливості — обговорюємо на пробному занятті.</p>
-    </div>
-</section>
-
-<section class="section" id="teacher">
+<section class="section" id="directions">
     <div class="container">
         <div class="reveal">
-            <div class="label">Викладачі напряму</div>
-            <h2 class="section-title">Хто буде з тобою займатися.</h2>
-            <p class="section-subtitle">На сторінці напряму — лише ті викладачі, які ведуть саме цей інструмент.</p>
+            <div class="label">Напрями</div>
+            <h2 class="section-title">Обери те, чого хочеш навчитися.</h2>
+            <p class="section-subtitle">Три напрями, один формат — індивідуальні заняття з викладачем, який веде саме цей інструмент. На кожній сторінці — програма, викладачі та відгуки учнів напряму.</p>
         </div>
-            <article class="teacher-profile reveal">
-                <img src="images/roman.jpg" alt="Роман — викладач гітари" loading="lazy" width="600" height="750">
-                <div>
-                    <h3>Роман</h3>
-                    <div class="teacher-role">Викладач гітари (акустика, електро, класика, бас)</div>
-                    <p>Більше 10 років грає на гітарі. Викладає 5 років. Грає в кількох київських гуртах. Знає, як пояснити складне простими словами. Спеціалізується на акустичній та еектрогітарі, працює з нуля і з досвідченими учнями.</p>
-                    <ul class="teacher-tags">
-                        <li>Акустична гітара</li>
-                        <li>Електрогітара</li>
-                        <li>Класична гітара</li>
-                        <li>Бас-гітара</li>
-                        <li>Укулеле</li>
-                    </ul>
-                <div class="teacher-quote"><p>«Моя задача — не просто показати, як поставити пальці на струни. Я хочу, щоб ти якомога швидше почав грати музику самостійно.»</p><span>Роман</span></div>
+
+        <div class="direction-grid reveal">
+            <a class="direction" href="guitar.html" aria-label="Гітара — відкрити сторінку напряму">
+                <div class="direction-image guitar" aria-hidden="true"></div>
+                <div class="direction-content">
+                    <div class="direction-number">01 · Гітара</div>
+                    <h3>Гітара</h3>
+                    <p>Акустична · класична · електрогітара · бас · укулеле</p>
+                    <span class="direction-link">Програма, викладачі, відгуки &rarr;</span>
                 </div>
-            </article>
-            <article class="teacher-profile reveal">
-                <img src="images/anastasiia.jpg" alt="Анастасія — викладачка гітари" loading="lazy" width="600" height="750">
-                <div>
-                    <h3>Анастасія</h3>
-                    <div class="teacher-role">Викладачка гітари (акустика, класика, укулеле)</div>
-                    <p>Закінчила музичну школу по класу класичної гітари. Викладає 4 роки. Особливо любить працювати з початківцями — знає, як подолати страх перед першими акордами. Вчить грати пісні, які учні люблять, від українських хітів до світової класики.</p>
-                    <ul class="teacher-tags">
-                        <li>Акустична гітара</li>
-                        <li>Класична гітара</li>
-                        <li>Укулеле</li>
-                        <li>Початківці</li>
-                        <li>Гітара + вокал</li>
-                    </ul>
-                <div class="teacher-quote"><p>«Працюю з новачками та тими, хто хоче покращити свою гру. Уже з перших занять ми розбираємо пісні, які ти любиш, і поступово додаємо теорію там, де вона справді потрібна.»</p><span>Анастасія</span></div>
+            </a>
+
+            <a class="direction" href="vocal.html" aria-label="Вокал — відкрити сторінку напряму">
+                <div class="direction-image vocal" aria-hidden="true"></div>
+                <div class="direction-content">
+                    <div class="direction-number">02 · Вокал</div>
+                    <h3>Вокал</h3>
+                    <p>Дихання · інтонація · постановка голосу · сцена</p>
+                    <span class="direction-link">Програма, викладачка, відгуки &rarr;</span>
                 </div>
+            </a>
+
+            <a class="direction" href="piano.html" aria-label="Фортепіано — відкрити сторінку напряму">
+                <div class="direction-image piano" aria-hidden="true"></div>
+                <div class="direction-content">
+                    <div class="direction-number">03 · Фортепіано</div>
+                    <h3>Фортепіано</h3>
+                    <p>Класика · сучасна музика · імпровізація · з листа</p>
+                    <span class="direction-link">Програма, викладач, відгуки &rarr;</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section usp" id="about">
+    <div class="container">
+        <div class="center reveal">
+            <div class="label">Чому Guitar Residence</div>
+            <h2 class="section-title">Ти прийдеш за результатом, а не за домашкою.</h2>
+            <p class="section-subtitle">Навчання будується навколо твоєї мети: навчитися грати, співати або розуміти музику на практиці.</p>
+        </div>
+        <div class="usp-grid reveal">
+            <div class="usp-item">
+                <div class="usp-number">01</div>
+                <h3>Під тебе</h3>
+                <p>Програма залежить від твоєї мети, рівня та музики, яку ти любиш.</p>
+            </div>
+            <div class="usp-item">
+                <div class="usp-number">02</div>
+                <h3>Практика</h3>
+                <p>Працюємо з музикою з самого початку. Теорія з'являється там, де вона реально допомагає тобі грати.</p>
+            </div>
+            <div class="usp-item">
+                <div class="usp-number">03</div>
+                <h3>Живі музиканти</h3>
+                <p>Викладачі не просто пояснюють. Вони самі грають, виступають і розуміють реальну музику.</p>
+            </div>
+            <div class="usp-item">
+                <div class="usp-number">04</div>
+                <h3>Комфорт</h3>
+                <p>Затишна студія в Києві, де можна спокійно займатися і концентруватися на музиці.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section usp" id="team">
+    <div class="container">
+        <div class="reveal">
+            <div class="label">Команда</div>
+            <h2 class="section-title">Тебе вчать музиканти, які грають і виступають.</h2>
+        </div>
+
+        <div class="team-intro reveal">
+            <div>
+                <p class="section-subtitle" style="margin-top:0;">
+                    У Guitar Residence викладають четверо музикантів. Кожен веде свій напрям і працює з учнями індивідуально:
+                    спочатку знайомство з твоїм рівнем і музикою, яку ти хочеш грати, далі — план занять.
+                </p>
+                <p class="section-subtitle">
+                    Ми не ставимо всіх в один курс. Гітара, вокал і фортепіано — різні інструменти з різною технікою,
+                    тому й викладач у кожного напряму свій.
+                </p>
+            </div>
+            <div class="team-facts">
+                <div class="team-fact"><strong>1 на 1</strong><span>індивідуальні заняття</span></div>
+                <div class="team-fact"><strong>60 хв</strong><span>регулярний урок</span></div>
+                <div class="team-fact"><strong>4 викладачі</strong><span>три напрями</span></div>
+                <div class="team-fact"><strong>LIVE</strong><span>концертна практика</span></div>
+            </div>
+        </div>
+
+        <div class="team-grid reveal">
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/roman.jpg');" role="img" aria-label="Фото Романа, викладача гітари"></div>
+                <h3>Роман</h3>
+                <span>Гітара · засновник школи</span>
+                <p>Акустика, електрогітара, класика, бас. Студент НМАУ, концертуючий гітарист.</p>
+                <em><a href="guitar.html#teacher">Про викладача &rarr;</a></em>
             </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/anastasiia.jpg');" role="img" aria-label="Фото Анастасії, викладачки гітари"></div>
+                <h3>Анастасія</h3>
+                <span>Гітара</span>
+                <p>Акустика, класика, укулеле. Працює з новачками та страхом перших акордів.</p>
+                <em><a href="guitar.html#teacher">Про викладачку &rarr;</a></em>
+            </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/kateryna.jpg');" role="img" aria-label="Фото Катерини, викладачки вокалу"></div>
+                <h3>Катерина</h3>
+                <span>Вокал</span>
+                <p>Постановка голосу, дихання, інтонація. Готує до виступів і знімає страх сцени.</p>
+                <em><a href="vocal.html#teacher">Про викладачку &rarr;</a></em>
+            </article>
+
+            <article class="team-card">
+                <div class="team-card-photo" style="background-image: url('images/vladyslav.jpg');" role="img" aria-label="Фото Владислава, викладача фортепіано"></div>
+                <h3>Владислав</h3>
+                <span>Фортепіано</span>
+                <p>Класика, сучасна музика, імпровізація, читання з листа.</p>
+                <em><a href="piano.html#teacher">Про викладача &rarr;</a></em>
+            </article>
+        </div>
+
+        <p class="team-note">
+            Хочеш познайомитися ближче — на сторінках напрямів є повні профілі викладачів і відгуки їхніх учнів.
+            Або одразу <a href="#booking-form">запишися на пробне заняття</a>.
+        </p>
+    </div>
+</section>
+
+<section class="section studio" id="studio">
+    <div class="container">
+        <div class="reveal">
+            <div class="label">Простір</div>
+            <h2 class="section-title">Місце, куди хочеться приходити.</h2>
+            <p class="section-subtitle">Реальний простір Guitar Residence на Хрещатику.</p>
+        </div>
+        <div class="studio-grid reveal">
+            <div class="studio-photo studio-main" style="background-image: url('images/studio.jpg');" role="img" aria-label="Головна зала студії"></div>
+            <div class="studio-photo" style="background-image: url('images/studio2.jpg');" role="img" aria-label="Клас для занять"></div>
+            <div class="studio-photo" style="background-image: url('images/studio3.jpg');" role="img" aria-label="Інструменти в студії"></div>
+            <div class="studio-photo" style="background-image: url('images/studio4.jpg');" role="img" aria-label="Зона очікування"></div>
+            <div class="studio-photo" style="background-image: url('images/studio5.jpg');" role="img" aria-label="Деталь інтер'єру студії"></div>
+        </div>
     </div>
 </section>
 
@@ -1498,39 +1521,52 @@ function gtag_report_conversion(url) {
 <section class="section reviews-section" id="reviews">
     <div class="container">
         <div class="center reveal">
-            <div class="label">Відгуки учнів</div>
-            <h2 class="section-title">Що кажуть ті, хто вже займається.</h2>
-            <p class="section-subtitle">Відгуки учнів саме цього напряму — про викладача й заняття.</p>
+            <div class="label">Відгуки</div>
+            <h2 class="section-title">Результат, який можна почути.</h2>
+            <p class="section-subtitle">Живі історії учнів для нас важливіші за гучні обіцянки. Відгуки про викладачів конкретного напряму — на сторінках напрямів.</p>
         </div>
-        <div class="review-grid reveal review-grid--two">
-            <article class="review">
+        <div class="review-grid reveal">
+<article class="review">
                 <div class="review-top">
                     <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <div class="review-direction">Гітара · Роман</div>
+                    <div class="review-direction">Гітара</div>
                 </div>
                 <div class="review-text">
-                    <p>Ходжу до Романа вже пів року. З нуля навчилася грати 15 пісень. Зараз уже сама підбираю акорди. Займаємось акустикою, пробували електро — теж круто. Атмосфера супер, час пролітає непомітно.</p>
+                    <p>Дуже класна гітарна школа! Я за декілька місяців з викладачем Романом встигла вивчити вже 4 повноцінні пісні. А ще там дуже крута атмосфера — одночасно дуже затишно і мотиваційно.</p>
                 </div>
                 <div class="review-author">
                     <strong>Анастасія</strong>
-                    <span>Займається 6 місяців · акустична гітара</span>
+                    <span>Учениця · Гітара</span>
                 </div>
             </article>
-            <article class="review">
+<article class="review">
                 <div class="review-top">
                     <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <div class="review-direction">Гітара · Роман</div>
+                    <div class="review-direction">Гітара</div>
                 </div>
                 <div class="review-text">
-                    <p>Пішла з нуля на електрогітару. За 3 місяці вже граю перші рифи й пісні. Роман пояснює все дуже зрозуміло, не поспішає. Інструменти в студії — це великий плюс, не треба тягати свою гітару через усе місто.</p>
+                    <p>Гру на гітарі я намагалася освоїти майже рік самостійно. Зрештою вирішила зайнятися пошуком школи, і друзі порадили Guitar Residence. За доволі незначний час результати вже були очевидні — те, що я грала, стало схожим на музику.</p>
                 </div>
                 <div class="review-author">
                     <strong>Софія</strong>
-                    <span>Займається 3 місяці · електрогітара</span>
+                    <span>Учениця · Гітара</span>
+                </div>
+            </article>
+<article class="review">
+                <div class="review-top">
+                    <div class="stars" aria-label="Оцінка 5 з 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="review-direction">Фортепіано</div>
+                </div>
+                <div class="review-text">
+                    <p>Я хотів навчитися грати для себе, без академічної програми та складних етюдів. Владислав підібрав програму під те, що мені реально подобається. Тепер після кількох місяців занять я можу просто зіграти музику для себе.</p>
+                </div>
+                <div class="review-author">
+                    <strong>Олександр</strong>
+                    <span>Учень · Фортепіано</span>
                 </div>
             </article>
         </div>
-        <p class="review-note">Відгуки про школу загалом — на <a href="index.html#reviews">головній сторінці</a>.</p>
+        <p class="review-note">Більше про викладачів і заняття — <a href="guitar.html#reviews">гітара</a>, <a href="vocal.html#reviews">вокал</a>, <a href="piano.html#reviews">фортепіано</a>.</p>
     </div>
 </section>
 
@@ -1542,28 +1578,33 @@ function gtag_report_conversion(url) {
         </div>
         <div class="faq-list reveal">
             <details class="faq-item">
-                <summary>Чи потрібна своя гітара для занять?</summary>
-                <div class="faq-answer">Ні. У студії є власні інструменти: електрогітари, акустичні гітари, бас та укулеле — можна приходити без своєї гітари. Якщо інструмент уже є, приносьте: навчимося налаштовувати й доглядати за ним.</div>
+                <summary>Скільки коштує пробне заняття?</summary>
+                <div class="faq-answer">Пробне заняття триває 45 хвилин і коштує 300 грн. Це повноцінна індивідуальна зустріч з викладачем, а не коротка презентація школи.</div>
             </details>
             <details class="faq-item">
-                <summary>Чи можна почати з нуля?</summary>
-                <div class="faq-answer">Так, більшість наших учнів починають із нуля. Правильна постановка рук, базові акорди та перші пісні — уже на перших заняттях. Головне — бажання й регулярна практика.</div>
+                <summary>Чи можна прийти без досвіду?</summary>
+                <div class="faq-answer">Так. Більшість наших учнів починають із нуля. На першому занятті викладач визначить комфортний темп і допоможе зробити перші практичні кроки.</div>
             </details>
             <details class="faq-item">
-                <summary>Скільки часу потрібно, щоб навчитися грати?</summary>
-                <div class="faq-answer">За 1–2 місяці ви вже зможете акомпанувати собі в простих піснях. За пів року — впевнено грати 10–15 пісень і використовувати барре. Далі — складніші композиції та імпровізація.</div>
+                <summary>Чи потрібен власний інструмент?</summary>
+                <div class="faq-answer">Не обов'язково. У студії є інструменти для занять. На пробному уроці ти зможеш спробувати різні варіанти, а викладач допоможе обрати інструмент для подальшого навчання.</div>
             </details>
             <details class="faq-item">
-                <summary>Який напрям обрати — акустика чи електрогітара?</summary>
-                <div class="faq-answer">Акустика — для пісень під власний спів. Електрогітара — для року, блюзу, соло. Класика — для пальцевого стилю й академічної техніки. Бас — для ритм-секції. На пробному занятті викладач допоможе визначитися.</div>
+                <summary>Як обрати напрям і викладача?</summary>
+                <div class="faq-answer">Розкажи, яку музику хочеш виконувати, чи маєш досвід і чого очікуєш від занять. Ми запропонуємо напрям і викладача, які найкраще відповідають твоїм цілям.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Чим відрізняються абонементи?</summary>
+                <div class="faq-answer">
+                    Стартовий (4 заняття) і Популярний (8 занять) діють один календарний місяць —
+                    це фіксований темп: раз або двічі на тиждень. Максимальний (12 занять) працює
+                    з плаваючим графіком 3 місяці: ти сам визначаєш, свій темп навчання. 
+                    Вартість одного уроку при цьому найнижча —  650 грн.
+                </div>
             </details>
             <details class="faq-item">
                 <summary>Чи можна займатися онлайн?</summary>
-                <div class="faq-answer">Так, онлайн-заняття доступні для всіх напрямів гітари. Знадобиться своя гітара й стабільний інтернет — ми бачимо руки, чуємо звук і коригуємо техніку.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Як проходить пробне заняття?</summary>
-                <div class="faq-answer">45 хвилин: знайомство з викладачем, розмова про цілі, оцінка рівня, якщо він є, і перші акорди або пісня. Вартість — 300 грн.</div>
+                <div class="faq-answer">Так, ми проводимо заняття онлайн у форматі відеозвʼязку. Формат обираєш ти — можна поєднувати офлайн у студії та онлайн занять за потреби.</div>
             </details>
         </div>
     </div>
@@ -1579,7 +1620,7 @@ function gtag_report_conversion(url) {
 
         <div class="form-layout">
             <form id="leadForm" action="https://formspree.io/f/xjyvrkoq" method="POST" novalidate>
-                <input type="hidden" name="source_page" value="guitar">
+                <input type="hidden" name="source_page" value="index">
                 <input type="hidden" name="_next" value="https://guitar-residence.com/thank-you.html">
 
                 <div class="form-row">
@@ -1598,8 +1639,8 @@ function gtag_report_conversion(url) {
                 <div class="form-group">
                     <label for="direction">Напрям</label>
                     <select id="direction" name="direction" required aria-describedby="directionError">
-                        <option value="" disabled>Обери напрям</option>
-                        <option value="guitar" selected>Гітара</option>
+                        <option value="" disabled selected>Обери напрям</option>
+                        <option value="guitar">Гітара</option>
                         <option value="vocal">Вокал</option>
                         <option value="piano">Фортепіано</option>
                         <option value="not_sure">Потрібна допомога з вибором</option>
@@ -1652,28 +1693,18 @@ function gtag_report_conversion(url) {
     </div>
 </section>
 
-<section class="section" id="other-directions">
-    <div class="container">
-        <div class="reveal">
-            <div class="label">Інші напрями</div>
-            <h2 class="section-title">Можливо, тобі ближче інший інструмент.</h2>
-        </div>
-        <div class="dir-cross reveal">
-            <a href="vocal.html">
-                <strong>Вокал</strong>
-                <span>Дихання, інтонація, постановка голосу, сцена</span>
-                <em>Перейти до напряму &rarr;</em>
-            </a>
-            <a href="piano.html">
-                <strong>Фортепіано</strong>
-                <span>Класика, сучасна музика, імпровізація</span>
-                <em>Перейти до напряму &rarr;</em>
-            </a>
-            <a href="index.html">
-                <strong>Про школу</strong>
-                <span>Хто ми, як працюємо, відгуки</span>
-                <em>На головну &rarr;</em>
-            </a>
+<section class="cta" id="booking">
+    <div class="container cta-inner">
+        <div class="cta-content reveal">
+            <div class="label">Перший крок</div>
+            <h2>Твоя улюблена музика — найкраще місце, щоб почати.</h2>
+            <p>Напиши, який напрям тобі цікавий, чи був досвід і коли тобі зручно займатися. Ми підберемо викладача та домовимося про перше індивідуальне заняття.</p>
+
+            <div class="cta-buttons">
+                <a href="#booking-form" class="btn btn-primary">Записатися на пробне &rarr;</a>
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Написати в Telegram</a>
+            </div>
+            <div class="cta-note">Або напиши нам в Instagram: <a href="https://www.instagram.com/guitar_residence/" target="_blank" rel="noopener">@guitar_residence</a></div>
         </div>
     </div>
 </section>
