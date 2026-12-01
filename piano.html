@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="uk" data-theme="dark" data-season="autumn">
+<html lang="uk" data-theme="dark" data-season="winter">
 <head>
     <meta charset="UTF-8">
     <meta name="google-site-verification" content="QK4cHbtlRD4CjRqHFoUl75hQLJM_wB_RyLgxqzabCBQ" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#14100d">
+    <meta name="theme-color" content="#0c1420">
     <title>Уроки фортепіано в Києві — Guitar Residence | Класика, сучасна музика, імпровізація</title>
     <meta name="description" content="Індивідуальні уроки фортепіано в центрі Києва й онлайн: класика, сучасна музика, імпровізація, читання з листа. Пробне заняття — 300 грн за 45 хвилин. Електронне фортепіано в студії.">
     <link rel="canonical" href="https://guitar-residence.com/piano.html">
@@ -52,7 +52,7 @@
         gtag('js', new Date());
         gtag('config', 'G-VHRPR9SMJF');
         // === GOOGLE ADS ===
-        gtag('config', 'AW-18577466074');
+        gtag('config', 'AW-18602559231');
     </script>
     <!-- Event snippet for Інтерактивний номер conversion page
 In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
@@ -64,7 +64,9 @@ function gtag_report_conversion(url) {
     }
   };
   gtag('event', 'conversion', {
-      'send_to': 'AW-18577466074/EoL5CIOXs7sdENrFtppF',
+      // Мітка конверсії нижче лишилась від попереднього акаунта — її треба взяти
+      // у новому акаунті AW-18602559231: Google Ads → Цілі → Конверсії → Тег події.
+      'send_to': 'AW-18602559231/EoL5CIOXs7sdENrFtppF',
       'value': 1.0,
       'currency': 'UAH',
       'event_callback': callback
@@ -107,35 +109,35 @@ function gtag_report_conversion(url) {
 
     <style>
         /* =========================================================
-           ТЕМАТИЧНІ ТОКЕНИ — тепла осінь
+           ТЕМАТИЧНІ ТОКЕНИ — зима: нічне небо, лід, срібло
         ========================================================= */
         :root {
-            /* палітра: тепле вугілля + бурштин + іржа */
-            --bg-main: #14100d;
-            --bg-secondary: #1b1512;
-            --bg-tertiary: #221a15;
-            --text-main: #f6efe5;
-            --text-muted: #b8a897;
-            --border-color: rgba(255, 224, 186, 0.13);
-            --header-bg: rgba(20, 16, 13, 0.86);
-            --hover-bg: rgba(255, 224, 186, 0.07);
+            /* палітра: глибока зимова синь + крига + срібло */
+            --bg-main: #0c1420;
+            --bg-secondary: #111d2b;
+            --bg-tertiary: #172636;
+            --text-main: #eef5fc;
+            --text-muted: #9db4ca;
+            --border-color: rgba(186, 220, 250, 0.15);
+            --header-bg: rgba(12, 20, 32, 0.86);
+            --hover-bg: rgba(186, 220, 250, 0.07);
 
-            --gold: #d9a441;
-            --gold-light: #f0c778;
-            --gold-dark: #b47f2a;
-            --gold-glow: rgba(217, 164, 65, 0.32);
-            --rust: #b4552e;
+            --gold: #8ec5ee;
+            --gold-light: #c6e6ff;
+            --gold-dark: #5d94c4;
+            --gold-glow: rgba(142, 197, 238, 0.30);
+            --rust: #7ea9cf;
 
-            --hero-grad-1: rgba(20, 16, 13, 0.95);
-            --hero-grad-2: rgba(20, 16, 13, 0.62);
-            --hero-grad-3: rgba(20, 16, 13, 0.18);
+            --hero-grad-1: rgba(12, 20, 32, 0.95);
+            --hero-grad-2: rgba(12, 20, 32, 0.62);
+            --hero-grad-3: rgba(12, 20, 32, 0.18);
 
-            --review-bg: #f7f1e6;
-            --review-text: #241d16;
-            --review-muted: #6b5d4e;
-            --review-border: rgba(36, 29, 22, 0.12);
-            --btn-text: #1b1309;
-            --image-overlay: linear-gradient(transparent 22%, rgba(12, 9, 6, 0.90) 92%);
+            --review-bg: #f2f8fe;
+            --review-text: #16222f;
+            --review-muted: #5a6f83;
+            --review-border: rgba(22, 34, 47, 0.12);
+            --btn-text: #08131f;
+            --image-overlay: linear-gradient(transparent 22%, rgba(7, 14, 24, 0.90) 92%);
 
             --container: 1180px;
             --header-h: 76px;
@@ -155,29 +157,29 @@ function gtag_report_conversion(url) {
         }
 
         [data-theme="light"] {
-            --bg-main: #fdfaf4;
-            --bg-secondary: #f7f0e5;
+            --bg-main: #f7fbff;
+            --bg-secondary: #eaf3fc;
             --bg-tertiary: #ffffff;
-            --text-main: #241d16;
-            --text-muted: #6b5d4e;
-            --border-color: rgba(36, 29, 22, 0.12);
-            --header-bg: rgba(253, 250, 244, 0.92);
-            --hover-bg: rgba(36, 29, 22, 0.06);
+            --text-main: #16222f;
+            --text-muted: #57697c;
+            --border-color: rgba(22, 34, 47, 0.12);
+            --header-bg: rgba(247, 251, 255, 0.92);
+            --hover-bg: rgba(22, 34, 47, 0.06);
 
-            --gold: #956014;
-            --gold-light: #7d4f10;
-            --gold-dark: #6b430c;
-            --gold-glow: rgba(149, 96, 20, 0.22);
+            --gold: #1c6ea4;
+            --gold-light: #14547e;
+            --gold-dark: #0f415f;
+            --gold-glow: rgba(28, 110, 164, 0.22);
 
-            --hero-grad-1: rgba(253, 250, 244, 0.96);
-            --hero-grad-2: rgba(253, 250, 244, 0.72);
-            --hero-grad-3: rgba(253, 250, 244, 0.22);
+            --hero-grad-1: rgba(247, 251, 255, 0.96);
+            --hero-grad-2: rgba(247, 251, 255, 0.74);
+            --hero-grad-3: rgba(247, 251, 255, 0.24);
 
             --review-bg: #ffffff;
-            --review-text: #241d16;
-            --review-muted: #6b5d4e;
-            --review-border: rgba(36, 29, 22, 0.12);
-            --btn-text: #fffaf2;
+            --review-text: #16222f;
+            --review-muted: #57697c;
+            --review-border: rgba(22, 34, 47, 0.12);
+            --btn-text: #f6fbff;
         }
 
         /* =========================================================
@@ -294,9 +296,9 @@ function gtag_report_conversion(url) {
             background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
             border-color: transparent;
             color: var(--btn-text);
-            box-shadow: 0 6px 20px rgba(180, 127, 42, 0.22);
+            box-shadow: 0 6px 20px rgba(93, 148, 196, 0.24);
         }
-        .btn-primary:hover { box-shadow: 0 10px 28px rgba(180, 127, 42, 0.32); }
+        .btn-primary:hover { box-shadow: 0 10px 28px rgba(93, 148, 196, 0.34); }
         .btn-secondary {
             background: transparent;
             color: var(--gold);
@@ -388,13 +390,14 @@ function gtag_report_conversion(url) {
                 var(--hero-grad-3) 100%
             ), url("https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=2000&q=85") center / cover;
         }
-        /* тепле осіннє світло */
+        /* холодне зимове світло */
         .hero::after {
             content: "";
             position: absolute;
             inset: 0;
-            background: radial-gradient(circle at 78% 22%, rgba(217, 164, 65, 0.20), transparent 45%),
-                        radial-gradient(circle at 92% 78%, rgba(180, 85, 46, 0.18), transparent 42%);
+            z-index: 1;
+            background: radial-gradient(circle at 78% 22%, rgba(142, 197, 238, 0.24), transparent 46%),
+                        radial-gradient(circle at 92% 78%, rgba(120, 160, 214, 0.20), transparent 44%);
             pointer-events: none;
         }
         .hero-content { position: relative; z-index: 2; padding: 70px 0; max-width: 760px; }
@@ -598,7 +601,7 @@ function gtag_report_conversion(url) {
            ЦІНИ
         ========================================================= */
         .price-section {
-            background: radial-gradient(circle at 50% 0%, rgba(217, 164, 65, 0.10), transparent 45%), var(--bg-secondary);
+            background: radial-gradient(circle at 50% 0%, rgba(142, 197, 238, 0.12), transparent 45%), var(--bg-secondary);
         }
         .price-card {
             max-width: 1180px; margin: 50px auto 0; padding: 34px;
@@ -624,7 +627,7 @@ function gtag_report_conversion(url) {
         .pricing-plan:hover { border-color: var(--gold); }
         .pricing-plan.featured {
             border-color: var(--gold);
-            background: linear-gradient(180deg, rgba(217, 164, 65, 0.10), transparent 70%), var(--bg-secondary);
+            background: linear-gradient(180deg, rgba(142, 197, 238, 0.12), transparent 70%), var(--bg-secondary);
         }
         .plan-badge {
             position: absolute; top: 16px; right: 16px;
@@ -664,7 +667,7 @@ function gtag_report_conversion(url) {
             border: 1px solid var(--review-border); border-radius: var(--radius);
         }
         .review-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 20px; }
-        .stars { color: #a9791c; font-size: 14px; letter-spacing: 2px; line-height: 1; }
+        .stars { color: #b8862b; font-size: 14px; letter-spacing: 2px; line-height: 1; }
         .review-direction { color: var(--review-muted); font-size: 10px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
         .review-text { flex: 1; }
         .review-text p { margin: 0; font-size: 15px; line-height: 1.7; }
@@ -937,7 +940,7 @@ function gtag_report_conversion(url) {
         ========================================================= */
         @media print {
             header, .floating-contacts, .mobile-sticky-bar, .to-top,
-            #seasonalCanvas, #cookieBanner, .theme-toggle, .map, .hero::after { display: none !important; }
+            .garland, .hero-decor, #seasonalCanvas, #cookieBanner, .theme-toggle, .map, .hero::after { display: none !important; }
             body { background: #ffffff; color: #000000; padding-bottom: 0; }
             .section { padding: 22px 0; }
             .hero { min-height: auto; padding: 10px 0; margin-top: 0; }
@@ -954,39 +957,39 @@ function gtag_report_conversion(url) {
         #cookieBanner.show { display: block; }
         .cc-inner {
             max-width: 1080px; margin: 0 auto;
-            background: #1b1512; color: #f6efe5;
-            border: 1px solid rgba(217, 164, 65, 0.42); border-radius: 10px;
+            background: #101d2b; color: #eef5fc;
+            border: 1px solid rgba(142, 197, 238, 0.42); border-radius: 10px;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
             padding: 20px 22px;
             font-family: "Manrope", system-ui, sans-serif;
         }
-        .cc-inner p { font-size: 14px; line-height: 1.6; color: #ddd2c4; margin: 0 0 14px; }
-        .cc-inner a { color: #f0c778; text-decoration: underline; text-underline-offset: 3px; }
+        .cc-inner p { font-size: 14px; line-height: 1.6; color: #cfdeec; margin: 0 0 14px; }
+        .cc-inner a { color: #c6e6ff; text-decoration: underline; text-underline-offset: 3px; }
         .cc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
         .cc-btn {
             flex: 1; min-width: 150px;
             padding: 12px 16px; border-radius: 5px; font-size: 13px; font-weight: 800;
             cursor: pointer; border: 1px solid transparent; transition: 0.2s ease; font-family: inherit;
         }
-        .cc-accept { background: linear-gradient(135deg, #d9a441, #f0c778); color: #1b1309; }
+        .cc-accept { background: linear-gradient(135deg, #5d94c4, #c6e6ff); color: #08131f; }
         .cc-accept:hover { filter: brightness(1.06); }
-        .cc-reject { background: transparent; color: #f6efe5; border-color: rgba(255, 255, 255, 0.25); }
-        .cc-reject:hover { border-color: #d9a441; color: #d9a441; }
-        .cc-settings { background: transparent; color: #b8a897; border-color: rgba(255, 255, 255, 0.18); }
-        .cc-settings:hover { color: #d9a441; border-color: #d9a441; }
+        .cc-reject { background: transparent; color: #eef5fc; border-color: rgba(255, 255, 255, 0.25); }
+        .cc-reject:hover { border-color: var(--gold); color: var(--gold-light); }
+        .cc-settings { background: transparent; color: #9db4ca; border-color: rgba(255, 255, 255, 0.18); }
+        .cc-settings:hover { color: var(--gold-light); border-color: var(--gold); }
         .cc-detail { display: none; margin: 4px 0 16px; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 14px; }
         .cc-detail.show { display: block; }
         .cc-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 0; }
         .cc-row strong { font-size: 14px; }
-        .cc-row span { display: block; font-size: 12px; color: #b8a897; margin-top: 2px; }
+        .cc-row span { display: block; font-size: 12px; color: #9db4ca; margin-top: 2px; }
         .cc-switch { position: relative; width: 44px; height: 24px; flex: 0 0 44px; }
         .cc-switch input { opacity: 0; width: 0; height: 0; }
-        .cc-slider { position: absolute; inset: 0; cursor: pointer; background: #43382e; border-radius: 24px; transition: 0.2s; }
+        .cc-slider { position: absolute; inset: 0; cursor: pointer; background: #2a3c4e; border-radius: 24px; transition: 0.2s; }
         .cc-slider::before {
             content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px;
-            background: #f7f1e6; border-radius: 50%; transition: 0.2s;
+            background: #eef5fc; border-radius: 50%; transition: 0.2s;
         }
-        .cc-switch input:checked + .cc-slider { background: #d9a441; }
+        .cc-switch input:checked + .cc-slider { background: var(--gold); }
         .cc-switch input:checked + .cc-slider::before { transform: translateX(20px); }
         .cc-switch input:disabled + .cc-slider { opacity: 0.6; cursor: not-allowed; }
         @media (max-width: 520px) { .cc-btn { flex: 1 1 100%; } }
@@ -1097,6 +1100,95 @@ function gtag_report_conversion(url) {
         .dir-hero .hero h1, .dir-hero h1 { margin-bottom: 18px; }
         @media (max-width: 600px) { .dir-hero { padding: 26px 0 30px; } }
 
+
+        /* =========================================================
+           ЗИМОВЕ ОФОРМЛЕННЯ — гірлянда, сніжинки, сніговик, олень
+        ========================================================= */
+        .garland {
+            position: absolute;
+            top: 100%;
+            left: -1px;
+            right: -1px;
+            height: 46px;
+            pointer-events: none;
+            color: rgba(198, 226, 255, 0.32);
+            z-index: 0;
+        }
+        .garland-wire { display: block; width: 100%; height: 100%; }
+        .bulb {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            margin: -2.5px 0 0 -2.5px;
+            border-radius: 50%;
+            animation: bulbGlow 5.5s ease-in-out infinite;
+        }
+        .bulb--amber { background: #ffd79a; box-shadow: 0 0 7px 2px rgba(255, 199, 122, 0.7), 0 0 17px 5px rgba(255, 176, 84, 0.32); }
+        .bulb--warm { background: #ffbe7d; box-shadow: 0 0 7px 2px rgba(255, 176, 105, 0.66), 0 0 17px 5px rgba(255, 143, 60, 0.28); }
+        .bulb--ice { background: #c6e9ff; box-shadow: 0 0 7px 2px rgba(178, 222, 255, 0.72), 0 0 17px 5px rgba(120, 190, 245, 0.32); }
+        .bulb--berry { background: #ffadbc; box-shadow: 0 0 7px 2px rgba(255, 158, 175, 0.66), 0 0 17px 5px rgba(230, 90, 120, 0.28); }
+        @keyframes bulbGlow {
+            0%, 100% { opacity: 0.7; }
+            45% { opacity: 1; }
+            72% { opacity: 0.84; }
+        }
+
+        .hero-decor { position: absolute; inset: 0; pointer-events: none; z-index: 2; overflow: hidden; }
+        .hero .hero-content { z-index: 3; }
+        .hero-decor > span { position: absolute; display: block; }
+        .hero-decor svg { display: block; width: 100%; height: 100%; }
+
+        .deco-flake { color: rgba(196, 226, 255, 0.55); }
+        .deco-flake--1 { top: 13%; right: 30%; width: 44px; height: 44px; opacity: 0.7; }
+        .deco-flake--2 { top: 47%; right: 8%; width: 26px; height: 26px; opacity: 0.55; }
+        .deco-flake--3 { top: 74%; right: 36%; width: 32px; height: 32px; opacity: 0.4; }
+
+        .deco-snowman {
+            right: 5%;
+            bottom: 30px;
+            width: 96px;
+            height: 133px;
+            color: rgba(232, 244, 255, 0.94);
+            filter: drop-shadow(0 0 16px rgba(150, 205, 255, 0.34));
+        }
+        .deco-deer {
+            right: 15%;
+            top: 84px;
+            width: 128px;
+            height: 128px;
+            color: rgba(210, 176, 126, 0.92);
+            filter: drop-shadow(0 0 16px rgba(255, 196, 110, 0.26));
+        }
+
+        @media (max-width: 1100px) {
+            .deco-deer { right: 9%; width: 104px; height: 104px; }
+            .deco-snowman { width: 80px; height: 111px; right: 4%; }
+        }
+        @media (max-width: 950px) {
+            .deco-deer { display: none; }
+            .deco-snowman { width: 64px; height: 89px; right: 4%; bottom: 12px; opacity: 0.65; }
+            .deco-flake--1 { top: 5%; right: 16%; }
+            .deco-flake--2, .deco-flake--3 { display: none; }
+        }
+        @media (max-width: 600px) {
+            .deco-snowman { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .bulb { animation: none; opacity: 0.9; }
+        }
+
+        /* світла тема: декор у темно-синьому контурі, щоб було видно на білому */
+        [data-theme="light"] .garland { color: rgba(84, 130, 176, 0.4); }
+        [data-theme="light"] .deco-flake { color: rgba(66, 118, 165, 0.42); }
+        [data-theme="light"] .deco-snowman {
+            color: rgba(74, 112, 150, 0.92);
+            filter: drop-shadow(0 4px 14px rgba(120, 160, 200, 0.28));
+        }
+        [data-theme="light"] .deco-deer {
+            color: rgba(150, 106, 56, 0.9);
+            filter: drop-shadow(0 4px 14px rgba(190, 150, 90, 0.24));
+        }
+
     </style>
 </head>
 <body>
@@ -1134,6 +1226,7 @@ function gtag_report_conversion(url) {
         </div>
     </div>
     <div class="nav-backdrop" id="navBackdrop" hidden></div>
+<div class="garland" aria-hidden="true"><svg class="garland-wire" viewBox="0 0 1200 46" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.4"><path vector-effect="non-scaling-stroke" d="M0 6Q75.0 34 150.0 6Q225.0 34 300.0 6Q375.0 34 450.0 6Q525.0 34 600.0 6Q675.0 34 750.0 6Q825.0 34 900.0 6Q975.0 34 1050.0 6Q1125.0 34 1200.0 6" stroke-linecap="round"/></svg><i class="bulb bulb--amber" style="left:2.50%;top:15.0px;animation-delay:0.00s"></i><i class="bulb bulb--warm" style="left:5.00%;top:19.4px;animation-delay:0.31s"></i><i class="bulb bulb--ice" style="left:7.50%;top:19.4px;animation-delay:0.62s"></i><i class="bulb bulb--berry" style="left:10.00%;top:15.0px;animation-delay:0.93s"></i><i class="bulb bulb--amber" style="left:15.00%;top:15.0px;animation-delay:1.24s"></i><i class="bulb bulb--warm" style="left:17.50%;top:19.4px;animation-delay:1.55s"></i><i class="bulb bulb--ice" style="left:20.00%;top:19.4px;animation-delay:1.86s"></i><i class="bulb bulb--berry" style="left:22.50%;top:15.0px;animation-delay:0.00s"></i><i class="bulb bulb--amber" style="left:27.50%;top:15.0px;animation-delay:0.31s"></i><i class="bulb bulb--warm" style="left:30.00%;top:19.4px;animation-delay:0.62s"></i><i class="bulb bulb--ice" style="left:32.50%;top:19.4px;animation-delay:0.93s"></i><i class="bulb bulb--berry" style="left:35.00%;top:15.0px;animation-delay:1.24s"></i><i class="bulb bulb--amber" style="left:40.00%;top:15.0px;animation-delay:1.55s"></i><i class="bulb bulb--warm" style="left:42.50%;top:19.4px;animation-delay:1.86s"></i><i class="bulb bulb--ice" style="left:45.00%;top:19.4px;animation-delay:0.00s"></i><i class="bulb bulb--berry" style="left:47.50%;top:15.0px;animation-delay:0.31s"></i><i class="bulb bulb--amber" style="left:52.50%;top:15.0px;animation-delay:0.62s"></i><i class="bulb bulb--warm" style="left:55.00%;top:19.4px;animation-delay:0.93s"></i><i class="bulb bulb--ice" style="left:57.50%;top:19.4px;animation-delay:1.24s"></i><i class="bulb bulb--berry" style="left:60.00%;top:15.0px;animation-delay:1.55s"></i><i class="bulb bulb--amber" style="left:65.00%;top:15.0px;animation-delay:1.86s"></i><i class="bulb bulb--warm" style="left:67.50%;top:19.4px;animation-delay:0.00s"></i><i class="bulb bulb--ice" style="left:70.00%;top:19.4px;animation-delay:0.31s"></i><i class="bulb bulb--berry" style="left:72.50%;top:15.0px;animation-delay:0.62s"></i><i class="bulb bulb--amber" style="left:77.50%;top:15.0px;animation-delay:0.93s"></i><i class="bulb bulb--warm" style="left:80.00%;top:19.4px;animation-delay:1.24s"></i><i class="bulb bulb--ice" style="left:82.50%;top:19.4px;animation-delay:1.55s"></i><i class="bulb bulb--berry" style="left:85.00%;top:15.0px;animation-delay:1.86s"></i><i class="bulb bulb--amber" style="left:90.00%;top:15.0px;animation-delay:0.00s"></i><i class="bulb bulb--warm" style="left:92.50%;top:19.4px;animation-delay:0.31s"></i><i class="bulb bulb--ice" style="left:95.00%;top:19.4px;animation-delay:0.62s"></i><i class="bulb bulb--berry" style="left:97.50%;top:15.0px;animation-delay:0.93s"></i></div>
 </header>
 
 <main id="main">
@@ -1168,6 +1261,38 @@ function gtag_report_conversion(url) {
                 <div class="proof-item"><strong>Хрещатик 6</strong><span>центр Києва + онлайн</span></div>
             </div>
         </div>
+    </div>
+    <div class="hero-decor" aria-hidden="true">
+        <span class="deco-flake deco-flake--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round"><path d="M2.60 12.00L21.40 12.00M16.70 12.00L19.04 13.58M16.70 12.00L19.04 10.42M19.33 12.00L21.67 13.58M19.33 12.00L21.67 10.42M7.30 3.86L16.70 20.14M14.35 16.07L14.15 18.88M14.35 16.07L16.88 17.31M15.67 18.35L15.47 21.16M15.67 18.35L18.20 19.59M16.70 3.86L7.30 20.14M9.65 16.07L7.12 17.31M9.65 16.07L9.85 18.88M8.33 18.35L5.80 19.59M8.33 18.35L8.53 21.16"/></svg></span>
+        <span class="deco-flake deco-flake--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round"><path d="M2.60 12.00L21.40 12.00M16.70 12.00L19.04 13.58M16.70 12.00L19.04 10.42M19.33 12.00L21.67 13.58M19.33 12.00L21.67 10.42M7.30 3.86L16.70 20.14M14.35 16.07L14.15 18.88M14.35 16.07L16.88 17.31M15.67 18.35L15.47 21.16M15.67 18.35L18.20 19.59M16.70 3.86L7.30 20.14M9.65 16.07L7.12 17.31M9.65 16.07L9.85 18.88M8.33 18.35L5.80 19.59M8.33 18.35L8.53 21.16"/></svg></span>
+        <span class="deco-flake deco-flake--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round"><path d="M2.60 12.00L21.40 12.00M16.70 12.00L19.04 13.58M16.70 12.00L19.04 10.42M19.33 12.00L21.67 13.58M19.33 12.00L21.67 10.42M7.30 3.86L16.70 20.14M14.35 16.07L14.15 18.88M14.35 16.07L16.88 17.31M15.67 18.35L15.47 21.16M15.67 18.35L18.20 19.59M16.70 3.86L7.30 20.14M9.65 16.07L7.12 17.31M9.65 16.07L9.85 18.88M8.33 18.35L5.80 19.59M8.33 18.35L8.53 21.16"/></svg></span>
+        <span class="deco-snowman"><svg viewBox="0 0 72 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 97c10-4 54-4 64 0"/>
+<circle cx="36" cy="78" r="17"/>
+<circle cx="36" cy="49" r="13.5"/>
+<circle cx="36" cy="25" r="10.5"/>
+<rect x="22.5" y="13" width="27" height="4.6" rx="2.3"/>
+<path d="M27.5 13V4h17v9"/>
+<path d="M23 34.5c8.5 4.6 17.5 4.6 26 0"/>
+<path d="M47 37c3.2 6 4 12.4 2.4 18.6"/>
+<path d="M24.5 46.5L9 38M9 38l-2-6M9 38l4.6-4.6"/>
+<path d="M47.5 46.5L63 38M63 38l2-6M63 38l-4.6-4.6"/>
+<circle cx="32" cy="23" r="1.7" fill="currentColor" stroke="none"/>
+<circle cx="40" cy="23" r="1.7" fill="currentColor" stroke="none"/>
+<path d="M33.4 27.6h5.2L36 32.8z" fill="#f0a13c" stroke="#d9891f" stroke-width="1.2"/>
+<circle cx="36" cy="44" r="1.6" fill="currentColor" stroke="none"/>
+<circle cx="36" cy="50" r="1.6" fill="currentColor" stroke="none"/>
+<circle cx="36" cy="56" r="1.6" fill="currentColor" stroke="none"/>
+</svg></span>
+        <span class="deco-deer"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 113C48.6 113 43 105 42 92C41.2 82 42.6 70 47 62C50.6 55.4 55 52 60 52C65 52 69.4 55.4 73 62C77.4 70 78.8 82 78 92C77 105 71.4 113 60 113Z"/>
+<path d="M50 54C47 43 42 36 34 31M46.5 47C41 48.4 36 47 32 43M43.2 40.5C41 33.5 42.2 27.5 46 21.5"/>
+<path d="M70 54C73 43 78 36 86 31M73.5 47C79 48.4 84 47 88 43M76.8 40.5C79 33.5 77.8 27.5 74 21.5"/>
+<ellipse cx="43.5" cy="68" rx="7.5" ry="4" transform="rotate(-24 43.5 68)"/><ellipse cx="76.5" cy="68" rx="7.5" ry="4" transform="rotate(24 76.5 68)"/><circle cx="52" cy="82" r="2" fill="currentColor" stroke="none"/>
+<circle cx="68" cy="82" r="2" fill="currentColor" stroke="none"/>
+<ellipse cx="60" cy="93" rx="3.6" ry="3" fill="#e2585f" stroke="#b8404a" stroke-width="1"/>
+<path d="M54 99c3.6 2.4 8.4 2.4 12 0"/>
+</svg></span>
     </div>
 </section>
 
@@ -1926,7 +2051,7 @@ function gtag_report_conversion(url) {
         });
     }
 
-    /* ---------- Осіннє листя ---------- */
+    /* ---------- Зимовий сніг ---------- */
     (function () {
         var canvas = document.getElementById('seasonalCanvas');
         if (!canvas) return;
@@ -1934,55 +2059,85 @@ function gtag_report_conversion(url) {
         if (prefersReduced) return;
 
         var ctx = canvas.getContext('2d');
-        var width, height, leaves;
-        var colors = ['#d9a441', '#b4552e', '#c98a3f', '#e0b878', '#8f5a2a'];
+        var width, height, flakes;
+        var tints = ['#ffffff', '#dceeff', '#bcdcf7', '#eaf4ff'];
 
         function resize() {
             width = canvas.width = window.innerWidth;
             height = canvas.height = window.innerHeight;
         }
 
-        function makeLeaf() {
+        function makeFlake() {
+            var r = 2.2 + Math.random() * 4.2;
             return {
                 x: Math.random() * width,
                 y: Math.random() * -height,
-                size: 5 + Math.random() * 7,
-                speedY: 0.35 + Math.random() * 0.9,
-                speedX: -0.5 + Math.random() * 1.0,
+                r: r,
+                branched: r > 3.4,
+                speedY: 0.24 + Math.random() * 0.62,
+                speedX: -0.32 + Math.random() * 0.64,
                 angle: Math.random() * Math.PI * 2,
-                spin: -0.015 + Math.random() * 0.03,
-                color: colors[Math.floor(Math.random() * colors.length)],
-                opacity: 0.18 + Math.random() * 0.3
+                spin: -0.008 + Math.random() * 0.016,
+                color: tints[Math.floor(Math.random() * tints.length)],
+                opacity: 0.20 + Math.random() * 0.30,
+                lineWidth: r > 4.6 ? 1.15 : 0.9
             };
         }
 
         function init() {
-            var count = Math.min(26, Math.max(6, Math.floor(width / 55)));
-            leaves = [];
-            for (var i = 0; i < count; i++) leaves.push(makeLeaf());
+            var count = Math.min(34, Math.max(8, Math.floor(width / 38)));
+            flakes = [];
+            for (var i = 0; i < count; i++) flakes.push(makeFlake());
         }
 
-        function draw(l) {
+        function draw(f) {
+            var r = f.r;
             ctx.save();
-            ctx.translate(l.x, l.y);
-            ctx.rotate(l.angle);
-            ctx.globalAlpha = l.opacity;
-            ctx.fillStyle = l.color;
-            ctx.beginPath();
-            ctx.ellipse(0, 0, l.size * 0.5, l.size, 0, 0, Math.PI * 2);
-            ctx.fill();
+            ctx.translate(f.x, f.y);
+            ctx.rotate(f.angle);
+            ctx.globalAlpha = f.opacity;
+            ctx.strokeStyle = f.color;
+            ctx.lineWidth = f.lineWidth;
+            ctx.lineCap = 'round';
+
+            for (var i = 0; i < 6; i++) {
+                var a = (Math.PI / 3) * i;
+                var dx = Math.cos(a) * r;
+                var dy = Math.sin(a) * r;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.lineTo(dx, dy);
+                ctx.stroke();
+
+                if (!f.branched) continue;
+                for (var b = 0; b < 2; b++) {
+                    var frac = b ? 0.74 : 0.46;
+                    var bx = dx * frac;
+                    var by = dy * frac;
+                    var len = r * (b ? 0.28 : 0.34);
+                    for (var s = -1; s <= 1; s += 2) {
+                        var ang = a + s * 0.62;
+                        ctx.beginPath();
+                        ctx.moveTo(bx, by);
+                        ctx.lineTo(bx + Math.cos(ang) * len, by + Math.sin(ang) * len);
+                        ctx.stroke();
+                    }
+                }
+            }
             ctx.restore();
         }
 
         function frame() {
             ctx.clearRect(0, 0, width, height);
-            for (var i = 0; i < leaves.length; i++) {
-                var l = leaves[i];
-                l.y += l.speedY;
-                l.x += l.speedX + Math.sin(l.y * 0.008) * 0.4;
-                l.angle += l.spin;
-                if (l.y > height + 20) { l.y = -20; l.x = Math.random() * width; }
-                draw(l);
+            for (var i = 0; i < flakes.length; i++) {
+                var f = flakes[i];
+                f.y += f.speedY;
+                f.x += f.speedX + Math.sin(f.y * 0.006) * 0.32;
+                f.angle += f.spin;
+                if (f.y > height + 16) { f.y = -16; f.x = Math.random() * width; }
+                if (f.x < -20) f.x = width + 20;
+                if (f.x > width + 20) f.x = -20;
+                draw(f);
             }
             requestAnimationFrame(frame);
         }
