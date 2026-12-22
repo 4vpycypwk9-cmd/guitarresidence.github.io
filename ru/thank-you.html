@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-season="winter">
+<head>
+    <meta charset="UTF-8">
+    <!-- ============================================================
+         GOOGLE CONSENT MODE v2 (default = deny until user chooses)
+    ============================================================ -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'url_passthrough', true);
+        // Відновлюємо попередній вибір користувача (якщо є)
+        (function () {
+            try {
+                var saved = localStorage.getItem('gr_consent');
+                if (saved) { gtag('consent', 'update', JSON.parse(saved)); }
+            } catch (e) {}
+        })();
+    </script>
+    <!-- Google tag (Google Ads) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VHRPR9SMJF"></script>
+    <script>
+        gtag('js', new Date());
+        gtag('config', 'G-VHRPR9SMJF');
+        gtag('config', 'AW-18602559231');
+    </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN6G7TTJ"></script>
+    <!-- End Google Tag Manager -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Іконки -->
+    <link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="manifest" href="../assets/site.webmanifest">
+    <title>Спасибо! Заявка получена — Guitar Residence</title>
+    <!--hreflang--><!--/hreflang-->
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/site.css?v=6">
+</head>
+<body class="page-thanks page-thank-you">
+    <main class="thankyou-card">
+        <!--lang--><details class="lang"><summary aria-label="Язык сайта: Русский">RU</summary><div class="lang-list"><a href="../thank-you.html" lang="uk" hreflang="uk">Українська</a><a href="../en/thank-you.html" lang="en" hreflang="en">English</a><a href="thank-you.html" lang="ru" hreflang="ru" aria-current="true">Русский</a></div></details><!--/lang-->
+        <a href="index.html" class="logo" style="justify-content:center;margin-bottom:32px;" aria-label="Guitar Residence — на главную">
+            <img class="logo-stacked logo-stacked--card" src="../assets/logo-stacked-white.png" alt="Guitar Residence" width="513" height="677">
+        </a>
+        <div class="icon-check" aria-hidden="true">✓</div>
+        <h1>Заявка отправлена! <span>Спасибо</span></h1>
+        <p class="subtitle">Мы получили твою заявку на пробное занятие. В ближайшее время свяжемся с тобой, чтобы согласовать удобное время и преподавателя.</p>
+
+        <section class="next-steps" aria-labelledby="nextStepsTitle">
+            <h2 id="nextStepsTitle">Что дальше?</h2>
+            <ul>
+                <li>Позвоним или напишем в Telegram в течение нескольких часов в рабочее время</li>
+                <li>Уточним направление: гитара, вокал или фортепиано</li>
+                <li>Согласуем удобное время и забронируем занятие с преподавателем</li>
+            </ul>
+        </section>
+
+        <div class="actions">
+            <a href="index.html" class="btn">← На главную</a>
+            <a href="tel:+380995671384" class="btn btn-outline">Позвонить сейчас</a>
+        </div>
+
+        <div class="contact-small">Есть вопросы? Напиши в Telegram: <a href="https://t.me/guitar_residence" target="_blank" rel="noopener">@guitar_residence</a></div>
+        <div class="legal">
+            <a href="privacy-policy.html">Политика конфиденциальности</a> ·
+            <a href="#" onclick="openCookieSettings(); return false;">Настройки cookies</a>
+        </div>
+    </main>
+
+    <script>
+        /* Подія спрацьовує лише після успішної відповіді Formspree. */
+        (function () {
+            var pending = null;
+            try { pending = JSON.parse(sessionStorage.getItem('gr_lead_pending') || 'null'); } catch (e) {}
+            if (!pending || !pending.id) return;
+            try { sessionStorage.removeItem('gr_lead_pending'); } catch (e) {}
+
+            if (typeof gtag === 'function') {
+                gtag('event', 'generate_lead', {
+                    'event_id': pending.id,
+                    'lead_source': 'website_form'
+                });
+
+                // Після створення Google Ads розкоментуй і заповни:
+                // gtag('event', 'conversion', {
+                //     'send_to': 'AW-XXXXXXXXX/CONVERSION_LABEL',
+                //     'transaction_id': pending.id
+                // });
+            }
+        })();
+    </script>
+
+    <!-- ============================================================
+         COOKIE CONSENT BANNER (Consent Mode v2)
+    ============================================================ -->
+
+    <div id="cookieBanner" role="dialog" aria-label="Настройки cookies" aria-live="polite">
+        <div class="cc-inner">
+            <p>
+                Мы используем cookies, чтобы сайт корректно работал, а также для аналитики и оценки эффективности рекламы. Ты можешь принять все cookies, отклонить необязательные или настроить выбор. Подробнее — в
+                <a href="privacy-policy.html">Политике конфиденциальности</a>.
+            </p>
+
+            <div class="cc-detail" id="ccDetail">
+                <div class="cc-row">
+                    <div>
+                        <strong>Необходимые</strong>
+                        <span>Обеспечивают базовую работу сайта. Всегда включены.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Аналитические</strong>
+                        <span>Google Analytics — помогает улучшать сайт.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAnalytics">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Рекламные</strong>
+                        <span>Google Ads — измерение конверсий и ремаркетинг.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAds">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="cc-actions">
+                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Принять все</button>
+                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Отклонить необязательные</button>
+                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Настроить</button>
+            </div>
+            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
+                <button type="button" class="cc-btn cc-accept" id="ccSave">Сохранить выбор</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            if (!banner) return;
+            var detail = document.getElementById('ccDetail');
+            var saveWrap = document.getElementById('ccSaveWrap');
+            var swAnalytics = document.getElementById('ccAnalytics');
+            var swAds = document.getElementById('ccAds');
+
+            function applyConsent(analytics, ads) {
+                var consent = {
+                    'analytics_storage': analytics ? 'granted' : 'denied',
+                    'ad_storage': ads ? 'granted' : 'denied',
+                    'ad_user_data': ads ? 'granted' : 'denied',
+                    'ad_personalization': ads ? 'granted' : 'denied'
+                };
+                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
+                try {
+                    localStorage.setItem('gr_consent', JSON.stringify(consent));
+                    localStorage.setItem('gr_consent_set', '1');
+                } catch (e) {}
+            }
+
+            function hide() { banner.classList.remove('show'); }
+            window.openCookieSettings = function () {
+                banner.classList.add('show');
+                detail.classList.add('show');
+                saveWrap.style.display = 'flex';
+                try {
+                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
+                    swAnalytics.checked = current.analytics_storage === 'granted';
+                    swAds.checked = current.ad_storage === 'granted';
+                } catch (e) {}
+            };
+
+            // Показуємо банер, лише якщо вибір ще не зроблено
+            var alreadySet = false;
+            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
+            if (!alreadySet) { banner.classList.add('show'); }
+
+            document.getElementById('ccAcceptAll').addEventListener('click', function () {
+                applyConsent(true, true); hide();
+            });
+            document.getElementById('ccRejectAll').addEventListener('click', function () {
+                applyConsent(false, false); hide();
+            });
+            document.getElementById('ccToggleSettings').addEventListener('click', function () {
+                detail.classList.toggle('show');
+                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
+            });
+            document.getElementById('ccSave').addEventListener('click', function () {
+                applyConsent(swAnalytics.checked, swAds.checked); hide();
+            });
+        })();
+    </script>
+
+
+<script src="../assets/conversions.js?v=6" defer></script>
+<script src="../assets/lang.js?v=6" defer></script>
+<script src="../assets/season.js?v=6" defer></script>
+</body>
+</html>

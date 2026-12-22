@@ -1,0 +1,17 @@
+Фото з Unsplash. Ліцензія безкоштовна, зокрема для комерційного використання,
+вказувати авторів не обов'язково: https://unsplash.com/license
+
+home-hero        https://unsplash.com/photos/2UuhMZEChdc
+home-stage       https://unsplash.com/photos/MD3rdOB5pxk
+guitar-hero      https://unsplash.com/photos/phS37wg8cQg
+guitar-hands     https://unsplash.com/photos/C7RFkKvThG4
+guitar-acoustic  https://unsplash.com/photos/0KyGJK2GlJI
+vocal-hero       https://unsplash.com/photos/N6jxoR1PcbE
+vocal-studio     https://unsplash.com/photos/V6P2spRxPHo
+piano-hero       https://images.unsplash.com/photo-1681218865777-846f6b401d7e
+piano-keys       https://unsplash.com/photos/RWytwNueNng
+shop-hero        https://unsplash.com/photos/lmSEH_mVCzQ
+shop-bench       https://unsplash.com/photos/bAHwQEJqAb8
+workshop-hero    https://unsplash.com/photos/N_kSeJWM6xM
+workshop-knobs   https://unsplash.com/photos/d8FzwoW80H0
+mixer            https://unsplash.com/photos/03BJ6Vb3IlE
