@@ -3,7 +3,7 @@
    · клік по номеру телефону → подія GA click_phone
      (саму конверсію Google Ads «Дзвінок» рахує тег у Google Tag Manager — тут її НЕ дублюємо)
    · клік по Telegram → подія GA click_telegram
-   · клік по Instagram → подія GA click_instagram
+   · клік по Instagram / Facebook / TikTok → події GA click_instagram, click_facebook, click_tiktok
    Події йдуть через gtag, тому поважають вибір у cookie-банері (Consent Mode v2).
 
 ===================================================================== */
@@ -27,6 +27,10 @@
             track('click_telegram', { link_location: place, page_path: location.pathname });
         } else if (href.indexOf('instagram.com') !== -1) {
             track('click_instagram', { link_location: place, page_path: location.pathname });
+        } else if (href.indexOf('facebook.com') !== -1) {
+            track('click_facebook', { link_location: place, page_path: location.pathname });
+        } else if (href.indexOf('tiktok.com') !== -1) {
+            track('click_tiktok', { link_location: place, page_path: location.pathname });
         }
     }, true);
 })();
