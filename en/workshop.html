@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-season="winter">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Іконки -->
+    <link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="manifest" href="../assets/site.webmanifest">
+    <!-- Прев'ю для соцмереж і месенджерів -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Guitar Residence">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Workshop — guitar repair and setup in Kyiv | Guitar Residence">
+    <meta property="og:description" content="The Guitar Residence school workshop: string changes, neck setup, repair of frets, electronics, pedals, cables and amplifiers. Khreshchatyk 6, Kyiv.">
+    <meta property="og:url" content="https://guitar-residence.com/en/workshop.html">
+    <meta property="og:image" content="https://guitar-residence.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Guitar Residence — guitar, vocals and piano in central Kyiv">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#121212">
+    <title>Workshop — guitar repair and setup in Kyiv | Guitar Residence</title>
+    <!--hreflang--><link rel="alternate" hreflang="uk" href="https://guitar-residence.com/workshop.html">
+    <link rel="alternate" hreflang="en" href="https://guitar-residence.com/en/workshop.html">
+    <link rel="alternate" hreflang="ru" href="https://guitar-residence.com/ru/workshop.html">
+    <link rel="alternate" hreflang="x-default" href="https://guitar-residence.com/workshop.html"><!--/hreflang-->
+    <meta name="description" content="The Guitar Residence school workshop: string changes, neck setup, repair of frets, electronics, pedals, cables and amplifiers. Khreshchatyk 6, Kyiv.">
+    <link rel="canonical" href="https://guitar-residence.com/en/workshop.html">
+
+    <!-- Тема виставляється до першого малювання, щоб не було «миготіння» -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <!-- ============================================================
+         GOOGLE CONSENT MODE v2 (default = deny until user chooses)
+    ============================================================ -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'url_passthrough', true);
+        (function () {
+            try {
+                var saved = localStorage.getItem('gr_consent');
+                if (saved) { gtag('consent', 'update', JSON.parse(saved)); }
+            } catch (e) {}
+        })();
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VHRPR9SMJF"></script>
+    <script>
+        gtag('js', new Date());
+        gtag('config', 'G-VHRPR9SMJF');
+        gtag('config', 'AW-18602559231');
+    </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN6G7TTJ"></script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/site.css?v=6">
+</head>
+<body class="page-workshop">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="seasonalCanvas" aria-hidden="true"></canvas>
+
+<header id="mainHeader">
+    <div class="container navbar">
+        <a href="index.html" class="logo" aria-label="Guitar Residence — home">
+            <img class="logo-img" src="../assets/logo-white.png" alt="Guitar Residence" width="763" height="241">
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Main navigation">
+            <button class="nav-close" type="button" aria-label="Close menu" onclick="closeMenu()">&times;</button>
+            <a href="index.html">Home</a>
+            <a href="index.html#directions">Lessons</a>
+            <a href="shop.html">Shop</a>
+            <a href="workshop.html" aria-current="page">Workshop</a>
+            <a href="#services">Services</a>
+            <a href="#prices">Prices</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+
+        <div class="header-actions">
+            <!--lang--><details class="lang"><summary aria-label="Site language: English">EN</summary><div class="lang-list"><a href="../workshop.html" lang="uk" hreflang="uk">Українська</a><a href="workshop.html" lang="en" hreflang="en" aria-current="true">English</a><a href="../ru/workshop.html" lang="ru" hreflang="ru">Русский</a></div></details><!--/lang-->
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme">
+                <span aria-hidden="true">&#127765;</span>
+            </button>
+            <a class="header-phone" href="tel:+380995671384">+38 (099) 567 13 84</a>
+            <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn">Book a repair</a>
+            <button class="menu" type="button" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+        </div>
+    </div>
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+</header>
+
+<main id="main">
+<section class="hero hero--workshop dir-hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="label">School workshop · Khreshchatyk 6</div>
+            <h1 class="page-title">Workshop <span>Guitar Residence</span></h1>
+            <p class="hero-description">Setup, maintenance and repair of guitars, basses and ukuleles, plus cables, effects pedals and amplifiers. We’ll make your instrument comfortable to play and clean-sounding again.</p>
+            <div class="hero-actions">
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Book a repair &rarr;</a>
+                <a href="#prices" class="btn btn-secondary">Repair prices</a>
+            </div>
+            <div class="hero-proof">
+                <div class="proof-item"><strong>Diagnostics</strong><span>a quote before any work starts</span></div>
+                <div class="proof-item"><strong>Guitars and basses</strong><span>acoustic, electric, classical</span></div>
+                <div class="proof-item"><strong>Sound</strong><span>pedals, cables, combos</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="school-strip" aria-label="The workshop at a glance">
+    <div class="container school-strip-inner">
+        <div><strong>String change</strong><span>often the same day</span></div>
+        <div><strong>Setup</strong><span>neck, action, intonation</span></div>
+        <div><strong>Electronics</strong><span>pickups, potentiometers</span></div>
+        <div><strong>For our students</strong><span>you can leave it at your lesson</span></div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="reveal">
+            <div class="label">Services</div>
+            <h2 class="section-title">What we do.</h2>
+            <p class="section-subtitle">From a simple string change to electronics repair. If you don’t know what’s wrong with your instrument, just bring it in and we’ll take a look.</p>
+        </div>
+        <div class="service-grid reveal">
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+                <h3>Full setup</h3>
+                <p>Your instrument becomes comfortable: strings don’t buzz, chords are easier to press, the guitar stays in tune.</p>
+                <ul class="check-list"><li>Truss rod and neck relief adjustment</li><li>String height and radius</li><li>Intonation and octaves</li><li>Fretboard cleaning and care</li></ul>
+                <div class="service-price"><strong>from 800 UAH</strong><span>full setup</span></div>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 0-5-5L14 6Z"/><path d="M3 21l6-6"/></svg></div>
+                <h3>String change</h3>
+                <p>We’ll fit new strings, from the school shop or your own, and tune the instrument.</p>
+                <ul class="check-list"><li>Acoustic, electric, classical</li><li>Bass guitar and ukulele</li><li>Fretboard cleaning during the change</li><li>String gauge matched to your style</li></ul>
+                <div class="service-price"><strong>from 200 UAH</strong><span>labour</span></div>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="7" width="18" height="10" rx="1"/><path d="M8 7v10M13 7v10M17 7v10"/></svg></div>
+                <h3>Neck and frets</h3>
+                <p>We get rid of buzzing and awkward spots on the neck and level the frets.</p>
+                <ul class="check-list"><li>Fret levelling and polishing</li><li>Refretting</li><li>Making new nuts</li><li>Fret-end dressing</li></ul>
+                <div class="service-price"><strong>from 1,200 UAH</strong><span>fret levelling</span></div>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div>
+                <h3>Guitar electronics</h3>
+                <p>Crackle, dropouts and hum: we fix the cause, not the symptoms.</p>
+                <ul class="check-list"><li>Potentiometers and switches</li><li>Pickup installation</li><li>Cavity shielding</li><li>Jack resoldering</li></ul>
+                <div class="service-price"><strong>from 350 UAH</strong><span>minor repair</span></div>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0V8ZM12 18v4"/></svg></div>
+                <h3>Pedals, cables, combos</h3>
+                <p>Service and repair for the gear you use on stage and at home.</p>
+                <ul class="check-list"><li>Effects pedal repair</li><li>Cable resoldering</li><li>Amplifier diagnostics</li><li>Patch cable assembly</li></ul>
+                <div class="service-price"><strong>from 150 UAH</strong><span>cables</span></div>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2v7M10 9h4M9 11c-3 0-5 2-5 5s3 6 8 6 8-3 8-6-2-5-5-5"/><circle cx="12" cy="15" r="2"/></svg></div>
+                <h3>Body and hardware</h3>
+                <p>Minor damage that gets in the way of playing or spoils the look of your instrument.</p>
+                <ul class="check-list"><li>Tuner and hardware replacement</li><li>Bridge adjustment and replacement</li><li>Minor crack repair</li><li>Strap button installation</li></ul>
+                <div class="service-price"><strong>by quote</strong><span>after inspection</span></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section usp" id="process">
+    <div class="container">
+        <div class="center reveal">
+            <div class="label">How it works</div>
+            <h2 class="section-title">Four steps to great sound.</h2>
+        </div>
+        <div class="steps reveal">
+            <div class="step"><b>01</b><h3>Get in touch</h3><p>Message us on Telegram or call: describe the problem or send a photo of the instrument.</p></div>
+            <div class="step"><b>02</b><h3>Inspection</h3><p>Our technician inspects the instrument and gives you a price and a timeframe before any work starts.</p></div>
+            <div class="step"><b>03</b><h3>Repair</h3><p>We do only the work you’ve agreed to. If we find something else, we ask you first.</p></div>
+            <div class="step"><b>04</b><h3>Collection</h3><p>We play-test the instrument, tell you what was done and how to look after it.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="prices">
+    <div class="container">
+        <div class="reveal">
+            <div class="label">Prices</div>
+            <h2 class="section-title">What the work costs.</h2>
+            <p class="section-subtitle">Prices are approximate and don’t include parts. You’ll get the exact price after we inspect the instrument, before any work starts.</p>
+        </div>
+        <table class="price-table reveal">
+            <thead><tr><th scope="col">Work</th><th scope="col">Details</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+                <tr class="group"><td colspan="3">Strings and setup</td></tr>
+                <tr><td>String change</td><td>acoustic, electric, classical, ukulele</td><td>from 200 UAH</td></tr>
+                <tr><td>Bass string change</td><td>4–5 strings</td><td>from 250 UAH</td></tr>
+                <tr><td>Full setup</td><td>truss rod, action, intonation, nut</td><td>from 800 UAH</td></tr>
+                <tr><td>Floyd Rose / tremolo setup</td><td>spring balance, intonation</td><td>from 1,000 UAH</td></tr>
+                <tr class="group"><td colspan="3">Neck and frets</td></tr>
+                <tr><td>Fret levelling and polishing</td><td>removes buzzing</td><td>from 1,200 UAH</td></tr>
+                <tr><td>Partial / full refret</td><td>quoted by our technician</td><td>from 2,500 UAH</td></tr>
+                <tr><td>New top nut</td><td>bone, graphite</td><td>from 700 UAH</td></tr>
+                <tr class="group"><td colspan="3">Electronics</td></tr>
+                <tr><td>Potentiometer / switch replacement</td><td>parts not included</td><td>from 350 UAH</td></tr>
+                <tr><td>Pickup installation</td><td>one pickup</td><td>from 500 UAH</td></tr>
+                <tr><td>Cavity shielding</td><td>less noise and hum</td><td>from 900 UAH</td></tr>
+                <tr class="group"><td colspan="3">Pedals, cables, amplifiers</td></tr>
+                <tr><td>Connector / cable resoldering</td><td>jack, XLR</td><td>from 150 UAH</td></tr>
+                <tr><td>Effects pedal repair</td><td>diagnostics + repair</td><td>from 500 UAH</td></tr>
+                <tr><td>Combo amplifier repair</td><td>after diagnostics</td><td>from 800 UAH</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="section usp" id="faq">
+    <div class="container">
+        <div class="center reveal">
+            <div class="label">Frequently asked questions</div>
+            <h2 class="section-title">Before you visit.</h2>
+        </div>
+        <div class="faq-list reveal">
+            <details class="faq-item">
+                <summary>How often does a guitar need a setup?</summary>
+                <div class="faq-answer">Usually every 6–12 months or when the season changes: wood reacts to humidity and temperature, so the neck relief can shift. If the strings have started to buzz or chords are harder to press, it’s time for a setup.</div>
+            </details>
+            <details class="faq-item">
+                <summary>How long does a repair take?</summary>
+                <div class="faq-answer">A string change can often be done the same day. A setup or more complex work takes from one to several days. We’ll give you an exact date after the inspection.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Can I bring my own strings or parts?</summary>
+                <div class="faq-answer">Yes. Bring your own or choose from the <a href="shop.html" style="color:var(--accent)">school shop</a> — we’ll tell you what suits your instrument.</div>
+            </details>
+            <details class="faq-item">
+                <summary>I study at the school. Can I leave my guitar at a lesson?</summary>
+                <div class="faq-answer">Yes. Arrange it in advance on Telegram and simply bring the instrument to your lesson. We’ll let you know when it’s ready.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Do you repair more than guitars?</summary>
+                <div class="faq-answer">Yes: basses, ukuleles, cables, effects pedals and combo amplifiers. If you’re not sure, send a photo or a description and we’ll tell you whether we can take it on.</div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div class="cta-content reveal">
+            <div class="label">Workshop booking</div>
+            <h2>Bring your instrument in and we’ll see what it needs.</h2>
+            <p>Describe the problem on Telegram or call us. We’ll agree on a time at Khreshchatyk 6.</p>
+            <div class="cta-buttons">
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Message on Telegram &rarr;</a>
+                <a href="tel:+380995671384" class="btn btn-secondary">Call</a>
+            </div>
+            <div class="cta-note">Need strings or accessories? Visit the <a href="shop.html">school shop</a>.</div>
+        </div>
+    </div>
+</section>
+</main>
+
+<section class="section" id="contacts">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="reveal">
+                <div class="label">Contacts</div>
+                <h2 class="section-title">Guitar Residence</h2>
+                <div class="contact-list">
+                    <div class="contact-item"><span>ADDRESS</span><strong>Kyiv · Khreshchatyk 6</strong></div>
+                    <div class="contact-item"><span>PHONE</span><strong><a href="tel:+380995671384">+38 (099) 567 13 84</a></strong></div>
+                    <div class="contact-item"><span>INSTAGRAM</span><strong><a href="https://www.instagram.com/guitar_residence/" target="_blank" rel="noopener">@guitar_residence</a></strong></div>
+                    <div class="contact-item"><span>TELEGRAM</span><strong><a href="https://t.me/guitar_residence" target="_blank" rel="noopener">Message us &rarr;</a></strong></div>
+                </div>
+            </div>
+            <div class="map reveal">
+                <iframe src="https://www.google.com/maps?q=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+6,+%D0%9A%D0%B8%D1%97%D0%B2&amp;output=embed" width="600" height="450" style="border:0;" title="Guitar Residence on the map of Kyiv" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-inner">
+        <div class="footer-brand"><a href="index.html" aria-label="Guitar Residence — home"><img class="logo-stacked" src="../assets/logo-stacked-white.png" alt="Guitar Residence" width="513" height="677" loading="lazy"></a><span>&copy; 2026 Guitar Residence</span></div>
+        <div><a href="index.html">School</a> · <a href="shop.html">Shop</a> · <a href="workshop.html">Workshop</a> · <a href="rules.html">Rules</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="#" onclick="openCookieSettings(); return false;">Cookie settings</a></div>
+    </div>
+</footer>
+
+<div class="floating-contacts">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="floating-btn" aria-label="Message on Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 4 3 11.2l5.6 2.1L18 7l-7 7.6 5.8 4.4z"/><path d="M8.6 13.3 9.6 19l2.6-3.2"/></svg></a>
+    <a href="tel:+380995671384" class="floating-btn" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.7a12 12 0 0 0 6.1 6.1l1.7-2.3 4.6 1.8V19a1.8 1.8 0 0 1-1.9 1.8A15.6 15.6 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5z"/></svg></a>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><span aria-hidden="true">&uarr;</span></button>
+
+<div class="mobile-sticky-bar" id="mobileBar">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Book a repair</a>
+    <a href="tel:+380995671384" class="btn btn-secondary">Call</a>
+</div>
+
+<div id="cookieBanner" role="dialog" aria-label="Cookie settings" aria-live="polite">
+        <div class="cc-inner">
+            <p>
+                We use cookies to keep the site working, for analytics and to measure our advertising. You can accept all cookies, reject optional ones or adjust your choice. Learn more in our
+                <a href="privacy-policy.html">Privacy Policy</a>.
+            </p>
+
+            <div class="cc-detail" id="ccDetail">
+                <div class="cc-row">
+                    <div>
+                        <strong>Necessary</strong>
+                        <span>Keep the site running. Always on.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Analytics</strong>
+                        <span>Google Analytics — helps us improve the site.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAnalytics">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Advertising</strong>
+                        <span>Google Ads — conversion measurement and remarketing.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAds">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="cc-actions">
+                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Accept all</button>
+                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Reject optional</button>
+                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Customise</button>
+            </div>
+            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
+                <button type="button" class="cc-btn cc-accept" id="ccSave">Save my choice</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            if (!banner) return;
+            var detail = document.getElementById('ccDetail');
+            var saveWrap = document.getElementById('ccSaveWrap');
+            var swAnalytics = document.getElementById('ccAnalytics');
+            var swAds = document.getElementById('ccAds');
+
+            function applyConsent(analytics, ads) {
+                var consent = {
+                    'analytics_storage': analytics ? 'granted' : 'denied',
+                    'ad_storage': ads ? 'granted' : 'denied',
+                    'ad_user_data': ads ? 'granted' : 'denied',
+                    'ad_personalization': ads ? 'granted' : 'denied'
+                };
+                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
+                try {
+                    localStorage.setItem('gr_consent', JSON.stringify(consent));
+                    localStorage.setItem('gr_consent_set', '1');
+                } catch (e) {}
+            }
+
+            function hide() { banner.classList.remove('show'); }
+            window.openCookieSettings = function () {
+                banner.classList.add('show');
+                detail.classList.add('show');
+                saveWrap.style.display = 'flex';
+                try {
+                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
+                    swAnalytics.checked = current.analytics_storage === 'granted';
+                    swAds.checked = current.ad_storage === 'granted';
+                } catch (e) {}
+            };
+
+            var alreadySet = false;
+            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
+            if (!alreadySet) { banner.classList.add('show'); }
+
+            document.getElementById('ccAcceptAll').addEventListener('click', function () {
+                applyConsent(true, true); hide();
+            });
+            document.getElementById('ccRejectAll').addEventListener('click', function () {
+                applyConsent(false, false); hide();
+            });
+            document.getElementById('ccToggleSettings').addEventListener('click', function () {
+                detail.classList.toggle('show');
+                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
+            });
+            document.getElementById('ccSave').addEventListener('click', function () {
+                applyConsent(swAnalytics.checked, swAds.checked); hide();
+            });
+        })();
+    </script>
+
+<script src="../assets/site.js?v=6"></script>
+<script src="../assets/conversions.js?v=6" defer></script>
+<script src="../assets/lang.js?v=6" defer></script>
+<script src="../assets/motion.js?v=6" defer></script>
+<script src="../assets/season.js?v=6" defer></script>
+</body>
+</html>

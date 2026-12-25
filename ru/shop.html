@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-season="winter">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Іконки -->
+    <link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="manifest" href="../assets/site.webmanifest">
+    <!-- Прев'ю для соцмереж і месенджерів -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Guitar Residence">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Магазин — струны и аксессуары для гитары | Guitar Residence, Киев">
+    <meta property="og:description" content="Струны для акустической, электро- и классической гитары, баса и укулеле, медиаторы, каподастры, тюнеры и средства ухода. Самовывоз в студии на Крещатике, 6.">
+    <meta property="og:url" content="https://guitar-residence.com/ru/shop.html">
+    <meta property="og:image" content="https://guitar-residence.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Guitar Residence — гитара, вокал и фортепиано в центре Киева">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#121212">
+    <title>Магазин — струны и аксессуары для гитары | Guitar Residence, Киев</title>
+    <!--hreflang--><link rel="alternate" hreflang="uk" href="https://guitar-residence.com/shop.html">
+    <link rel="alternate" hreflang="en" href="https://guitar-residence.com/en/shop.html">
+    <link rel="alternate" hreflang="ru" href="https://guitar-residence.com/ru/shop.html">
+    <link rel="alternate" hreflang="x-default" href="https://guitar-residence.com/shop.html"><!--/hreflang-->
+    <meta name="description" content="Струны для акустической, электро- и классической гитары, баса и укулеле, медиаторы, каподастры, тюнеры и средства ухода. Самовывоз в студии на Крещатике, 6.">
+    <link rel="canonical" href="https://guitar-residence.com/ru/shop.html">
+
+    <!-- Тема виставляється до першого малювання, щоб не було «миготіння» -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <!-- ============================================================
+         GOOGLE CONSENT MODE v2 (default = deny until user chooses)
+    ============================================================ -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'url_passthrough', true);
+        (function () {
+            try {
+                var saved = localStorage.getItem('gr_consent');
+                if (saved) { gtag('consent', 'update', JSON.parse(saved)); }
+            } catch (e) {}
+        })();
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VHRPR9SMJF"></script>
+    <script>
+        gtag('js', new Date());
+        gtag('config', 'G-VHRPR9SMJF');
+        gtag('config', 'AW-18602559231');
+    </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN6G7TTJ"></script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/site.css?v=6">
+</head>
+<body class="page-shop">
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<canvas id="seasonalCanvas" aria-hidden="true"></canvas>
+
+<header id="mainHeader">
+    <div class="container navbar">
+        <a href="index.html" class="logo" aria-label="Guitar Residence — на главную">
+            <img class="logo-img" src="../assets/logo-white.png" alt="Guitar Residence" width="763" height="241">
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Главная навигация">
+            <button class="nav-close" type="button" aria-label="Закрыть меню" onclick="closeMenu()">&times;</button>
+            <a href="index.html">Главная</a>
+            <a href="index.html#directions">Направления</a>
+            <a href="shop.html" aria-current="page">Магазин</a>
+            <a href="workshop.html">Мастерская</a>
+            <a href="#accessories">Аксессуары</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+            <!--lang--><details class="lang"><summary aria-label="Язык сайта: Русский">RU</summary><div class="lang-list"><a href="../shop.html" lang="uk" hreflang="uk">Українська</a><a href="../en/shop.html" lang="en" hreflang="en">English</a><a href="shop.html" lang="ru" hreflang="ru" aria-current="true">Русский</a></div></details><!--/lang-->
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Переключить тему">
+                <span aria-hidden="true">&#127765;</span>
+            </button>
+            <a class="header-phone" href="tel:+380995671384">+38 (099) 567 13 84</a>
+            <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn">Заказать</a>
+            <button class="menu" type="button" onclick="toggleMenu()" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+        </div>
+    </div>
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+</header>
+
+<main id="main">
+<section class="hero hero--shop dir-hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="label">Магазин школы · Крещатик 6</div>
+            <h1 class="page-title">Струны и аксессуары <span>для твоего инструмента</span></h1>
+            <p class="hero-description">То, чем мы сами пользуемся на занятиях: струны для акустики, электро, классики и баса, медиаторы, каподастры, тюнеры и средства ухода. Поможем подобрать и сразу поставим струны в мастерской школы.</p>
+            <div class="hero-actions">
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Заказать в Telegram &rarr;</a>
+                <a href="#strings-acoustic" class="btn btn-secondary">Перейти к каталогу</a>
+            </div>
+            <div class="hero-proof">
+                <div class="proof-item"><strong>Самовывоз</strong><span>в студии на Крещатике, 6</span></div>
+                <div class="proof-item"><strong>Подбор</strong><span>посоветуем струны под твой стиль</span></div>
+                <div class="proof-item"><strong>Установка</strong><span>в мастерской школы</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<nav class="cat-nav" aria-label="Категории магазина">
+    <div class="container cat-nav-inner">
+        <a href="#strings-acoustic">Струны · акустика</a>
+        <a href="#strings-electric">Струны · электро</a>
+        <a href="#strings-other">Классика, бас, укулеле</a>
+        <a href="#accessories">Аксессуары</a>
+        <a href="#care">Уход</a>
+    </div>
+</nav>
+
+<section class="section shop-category" id="strings-acoustic">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Струны · акустическая гитара</div>
+                <h2 class="section-title">Для акустики.</h2>
+                <p class="section-subtitle">Фосфорная бронза — тёплый, полный звук; бронза 80/20 — более яркая и звонкая. Если только начинаешь — бери калибр 11 или Extra Light 10: легче зажимать аккорды.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–47</div><span class="product-badge">Для новичков</span></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ15</h3>
+                    <p>Extra Light · фосфорная бронза</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: D&#x27;Addario EJ15">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">12–53</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ16</h3>
+                    <p>Light · фосфорная бронза</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: D&#x27;Addario EJ16">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>80/20 Bronze</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–52</div><span class="product-badge">Хит</span></div>
+                <div class="product-body">
+                    <h3>Elixir Nanoweb</h3>
+                    <p>Custom Light · с покрытием, служат дольше</p>
+                    <div class="product-foot">
+                        <span class="product-price">950 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Elixir Nanoweb">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–52</div></div>
+                <div class="product-body">
+                    <h3>Martin Authentic</h3>
+                    <p>Custom Light · SP</p>
+                    <div class="product-foot">
+                        <span class="product-price">520 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Martin Authentic">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="strings-electric" style="background:var(--bg-secondary)">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Струны · электрогитара</div>
+                <h2 class="section-title">Для электрогитары.</h2>
+                <p class="section-subtitle">Калибр 9 — лёгкие бенды и соло, 10 — универсальный выбор, 11 и тяжелее — для низких строев и плотного звука.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Nickel Wound</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">09–42</div></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Super Slinky</h3>
+                    <p>Лёгкие · для соло и бендов</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Ernie Ball Super Slinky">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Nickel Wound</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–46</div><span class="product-badge">Хит</span></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Regular Slinky</h3>
+                    <p>Универсальные · самые популярные</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Ernie Ball Regular Slinky">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nickel Wound</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–46</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EXL110</h3>
+                    <p>Regular Light</p>
+                    <div class="product-foot">
+                        <span class="product-price">360 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: D&#x27;Addario EXL110">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Nickel Wound</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–48</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EXL115</h3>
+                    <p>Medium · для низких строев</p>
+                    <div class="product-foot">
+                        <span class="product-price">360 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: D&#x27;Addario EXL115">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="strings-other">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Струны · классика, бас, укулеле</div>
+                <h2 class="section-title">Классика, бас и укулеле.</h2>
+                <p class="section-subtitle">Нейлон для классической гитары, наборы для 4-струнного баса и укулеле.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nylon</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">Normal</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ45</h3>
+                    <p>Классическая гитара · normal tension</p>
+                    <div class="product-foot">
+                        <span class="product-price">420 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: D&#x27;Addario EJ45">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nylon</span><span>6 струн</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">Hard</div></div>
+                <div class="product-body">
+                    <h3>Savarez 520</h3>
+                    <p>Классическая гитара · high tension</p>
+                    <div class="product-foot">
+                        <span class="product-price">650 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Savarez 520">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Bass · Nickel</span><span>4 струны</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="art-big">45–105</div></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Regular Slinky Bass</h3>
+                    <p>4-струнный бас · long scale</p>
+                    <div class="product-foot">
+                        <span class="product-price">1 200 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Ernie Ball Regular Slinky Bass">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Ukulele</span><span>4 струны</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="art-big">Soprano</div></div>
+                <div class="product-body">
+                    <h3>Aquila Nylgut</h3>
+                    <p>Сопрано / концерт · строй GCEA</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Aquila Nylgut">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="accessories" style="background:var(--bg-secondary)">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Аксессуары</div>
+                <h2 class="section-title">Всё, что рядом с гитарой.</h2>
+                <p class="section-subtitle">Мелочи, без которых не обходится ни одно занятие — медиаторы, каподастр, тюнер, ремень и кабель.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Набор · 6 шт</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 58C20 46 10 32 10 20 10 11 20 6 32 6s22 5 22 14c0 12-10 26-22 38Z"/></svg></div><div class="art-big">0.46–1.0</div></div>
+                <div class="product-body">
+                    <h3>Медиаторы Dunlop Tortex</h3>
+                    <p>Микс толщин — попробуй и выбери свой</p>
+                    <div class="product-foot">
+                        <span class="product-price">150 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Медиаторы Dunlop Tortex">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Каподастр</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 40h48M14 40V28a6 6 0 0 1 6-6h30"/><path d="M50 22l6-10M22 40v8h30v-8"/></svg></div><div class="art-big">Capo</div><span class="product-badge">Must have</span></div>
+                <div class="product-body">
+                    <h3>Каподастр Kyser Quick-Change</h3>
+                    <p>Для акустики и электро</p>
+                    <div class="product-foot">
+                        <span class="product-price">750 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Каподастр Kyser Quick-Change">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Тюнер</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="12" y="20" width="40" height="30" rx="4"/><path d="M20 42a12 12 0 0 1 24 0M32 42l6-10M26 20l-4-10h20l-4 10"/></svg></div><div class="art-big">Tune</div></div>
+                <div class="product-body">
+                    <h3>Тюнер-прищепка</h3>
+                    <p>Хроматический · гитара, бас, укулеле</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Тюнер-прищепка">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Ремень</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 46C20 30 44 30 58 18M6 54C20 38 44 38 58 26"/><circle cx="10" cy="50" r="3"/><circle cx="54" cy="22" r="3"/></svg></div><div class="art-big">Strap</div></div>
+                <div class="product-body">
+                    <h3>Ремень для гитары</h3>
+                    <p>Регулируемая длина</p>
+                    <div class="product-foot">
+                        <span class="product-price">400 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Ремень для гитары">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Кабель · 3 м</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 52h10v-8H8zM46 20h10v-8H46zM18 48c22 0 6-32 28-32"/></svg></div><div class="art-big">Jack</div></div>
+                <div class="product-body">
+                    <h3>Инструментальный кабель</h3>
+                    <p>Jack 6.3 — Jack 6.3</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Инструментальный кабель">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Чехол</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M22 8c6 0 8 6 8 12 0 4 4 6 4 12 0 8 6 10 6 18 0 6-6 8-12 8s-14-2-14-8c0-8 6-10 6-18 0-6-4-8-4-12 0-6 0-12 6-12Z"/></svg></div><div class="art-big">Gig bag</div></div>
+                <div class="product-body">
+                    <h3>Утеплённый чехол</h3>
+                    <p>Для акустики или электрогитары</p>
+                    <div class="product-foot">
+                        <span class="product-price">от 1 400 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Утеплённый чехол">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Слайд</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 58C20 46 10 32 10 20 10 11 20 6 32 6s22 5 22 14c0 12-10 26-22 38Z"/></svg></div><div class="art-big">Slide</div></div>
+                <div class="product-body">
+                    <h3>Стеклянный слайд</h3>
+                    <p>Для блюза и слайд-гитары</p>
+                    <div class="product-foot">
+                        <span class="product-price">250 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Стеклянный слайд">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Метроном</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="12" y="20" width="40" height="30" rx="4"/><path d="M20 42a12 12 0 0 1 24 0M32 42l6-10M26 20l-4-10h20l-4 10"/></svg></div><div class="art-big">Tempo</div></div>
+                <div class="product-body">
+                    <h3>Клип-метроном</h3>
+                    <p>Для домашней практики</p>
+                    <div class="product-foot">
+                        <span class="product-price">500 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Клип-метроном">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="care">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Уход</div>
+                <h2 class="section-title">Чтобы инструмент звучал дольше.</h2>
+                <p class="section-subtitle">Средства, которыми пользуются в мастерской школы. Подскажем, как их применять.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Уход</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Fret</div></div>
+                <div class="product-body">
+                    <h3>Лимонное масло для накладки</h3>
+                    <p>Для палисандра и эбена</p>
+                    <div class="product-foot">
+                        <span class="product-price">300 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Лимонное масло для накладки">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Уход</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Polish</div></div>
+                <div class="product-body">
+                    <h3>Полироль для корпуса</h3>
+                    <p>Без силикона</p>
+                    <div class="product-foot">
+                        <span class="product-price">300 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Полироль для корпуса">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Уход</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 14h40v36H12z"/><path d="M12 24h40M12 34h40M12 44h40" opacity=".5"/></svg></div><div class="art-big">Cloth</div></div>
+                <div class="product-body">
+                    <h3>Микрофибра для гитары</h3>
+                    <p>Протирать струны после игры</p>
+                    <div class="product-foot">
+                        <span class="product-price">120 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Микрофибра для гитары">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Уход</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Clean</div></div>
+                <div class="product-body">
+                    <h3>Очиститель для струн</h3>
+                    <p>Продлевает жизнь струн</p>
+                    <div class="product-foot">
+                        <span class="product-price">350 грн</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Заказать: Очиститель для струн">Заказать &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div class="container">
+        <div class="perk-grid reveal">
+            <div class="perk"><strong>Как заказать</strong><span>Напиши название товара в Telegram или позвони — подтвердим наличие и отложим.</span></div>
+            <div class="perk"><strong>Самовывоз</strong><span>Забрать можно в студии на Крещатике, 6 — в том числе до или после занятия.</span></div>
+            <div class="perk"><strong>Ученикам школы</strong><span>Струны можно взять прямо на уроке — преподаватель поможет выбрать.</span></div>
+            <div class="perk"><strong>Замена струн</strong><span>Купил струны — поставим их в <a href="workshop.html" style="color:var(--accent)">мастерской школы</a>.</span></div>
+        </div>
+        <p class="price-helper">Цены и наличие уточняй в Telegram или по телефону перед визитом.</p>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div class="cta-content reveal">
+            <div class="label">Мастерская школы</div>
+            <h2>Гитара звучит не так, как раньше? Покажи её мастеру.</h2>
+            <p>Замена струн, настройка грифа и высоты струн, ремонт электроники и усилителей — в мастерской при школе.</p>
+            <div class="cta-buttons">
+                <a href="workshop.html" class="btn btn-primary">Перейти в мастерскую &rarr;</a>
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Написать в Telegram</a>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<section class="section" id="contacts">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="reveal">
+                <div class="label">Контакты</div>
+                <h2 class="section-title">Guitar Residence</h2>
+                <div class="contact-list">
+                    <div class="contact-item"><span>АДРЕС</span><strong>Киев · Крещатик 6</strong></div>
+                    <div class="contact-item"><span>ТЕЛЕФОН</span><strong><a href="tel:+380995671384">+38 (099) 567 13 84</a></strong></div>
+                    <div class="contact-item"><span>INSTAGRAM</span><strong><a href="https://www.instagram.com/guitar_residence/" target="_blank" rel="noopener">@guitar_residence</a></strong></div>
+                    <div class="contact-item"><span>TELEGRAM</span><strong><a href="https://t.me/guitar_residence" target="_blank" rel="noopener">Написать нам &rarr;</a></strong></div>
+                </div>
+            </div>
+            <div class="map reveal">
+                <iframe src="https://www.google.com/maps?q=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+6,+%D0%9A%D0%B8%D1%97%D0%B2&amp;output=embed" width="600" height="450" style="border:0;" title="Guitar Residence на карте Киева" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-inner">
+        <div class="footer-brand"><a href="index.html" aria-label="Guitar Residence — на главную"><img class="logo-stacked" src="../assets/logo-stacked-white.png" alt="Guitar Residence" width="513" height="677" loading="lazy"></a><span>&copy; 2026 Guitar Residence</span></div>
+        <div><a href="index.html">Школа</a> · <a href="shop.html">Магазин</a> · <a href="workshop.html">Мастерская</a> · <a href="rules.html">Правила</a> · <a href="privacy-policy.html">Политика конфиденциальности</a> · <a href="#" onclick="openCookieSettings(); return false;">Настройки cookies</a></div>
+    </div>
+</footer>
+
+<div class="floating-contacts">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="floating-btn" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 4 3 11.2l5.6 2.1L18 7l-7 7.6 5.8 4.4z"/><path d="M8.6 13.3 9.6 19l2.6-3.2"/></svg></a>
+    <a href="tel:+380995671384" class="floating-btn" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.7a12 12 0 0 0 6.1 6.1l1.7-2.3 4.6 1.8V19a1.8 1.8 0 0 1-1.9 1.8A15.6 15.6 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5z"/></svg></a>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="Вернуться наверх"><span aria-hidden="true">&uarr;</span></button>
+
+<div class="mobile-sticky-bar" id="mobileBar">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Заказать в Telegram</a>
+    <a href="tel:+380995671384" class="btn btn-secondary">Позвонить</a>
+</div>
+
+<div id="cookieBanner" role="dialog" aria-label="Настройки cookies" aria-live="polite">
+        <div class="cc-inner">
+            <p>
+                Мы используем cookies, чтобы сайт корректно работал, а также для аналитики и оценки эффективности рекламы. Ты можешь принять все cookies, отклонить необязательные или настроить выбор. Подробнее — в
+                <a href="privacy-policy.html">Политике конфиденциальности</a>.
+            </p>
+
+            <div class="cc-detail" id="ccDetail">
+                <div class="cc-row">
+                    <div>
+                        <strong>Необходимые</strong>
+                        <span>Обеспечивают базовую работу сайта. Всегда включены.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Аналитические</strong>
+                        <span>Google Analytics — помогает улучшать сайт.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAnalytics">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Рекламные</strong>
+                        <span>Google Ads — измерение конверсий и ремаркетинг.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAds">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="cc-actions">
+                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Принять все</button>
+                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Отклонить необязательные</button>
+                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Настроить</button>
+            </div>
+            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
+                <button type="button" class="cc-btn cc-accept" id="ccSave">Сохранить выбор</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            if (!banner) return;
+            var detail = document.getElementById('ccDetail');
+            var saveWrap = document.getElementById('ccSaveWrap');
+            var swAnalytics = document.getElementById('ccAnalytics');
+            var swAds = document.getElementById('ccAds');
+
+            function applyConsent(analytics, ads) {
+                var consent = {
+                    'analytics_storage': analytics ? 'granted' : 'denied',
+                    'ad_storage': ads ? 'granted' : 'denied',
+                    'ad_user_data': ads ? 'granted' : 'denied',
+                    'ad_personalization': ads ? 'granted' : 'denied'
+                };
+                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
+                try {
+                    localStorage.setItem('gr_consent', JSON.stringify(consent));
+                    localStorage.setItem('gr_consent_set', '1');
+                } catch (e) {}
+            }
+
+            function hide() { banner.classList.remove('show'); }
+            window.openCookieSettings = function () {
+                banner.classList.add('show');
+                detail.classList.add('show');
+                saveWrap.style.display = 'flex';
+                try {
+                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
+                    swAnalytics.checked = current.analytics_storage === 'granted';
+                    swAds.checked = current.ad_storage === 'granted';
+                } catch (e) {}
+            };
+
+            var alreadySet = false;
+            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
+            if (!alreadySet) { banner.classList.add('show'); }
+
+            document.getElementById('ccAcceptAll').addEventListener('click', function () {
+                applyConsent(true, true); hide();
+            });
+            document.getElementById('ccRejectAll').addEventListener('click', function () {
+                applyConsent(false, false); hide();
+            });
+            document.getElementById('ccToggleSettings').addEventListener('click', function () {
+                detail.classList.toggle('show');
+                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
+            });
+            document.getElementById('ccSave').addEventListener('click', function () {
+                applyConsent(swAnalytics.checked, swAds.checked); hide();
+            });
+        })();
+    </script>
+
+<script src="../assets/site.js?v=6"></script>
+<script src="../assets/conversions.js?v=6" defer></script>
+<script src="../assets/lang.js?v=6" defer></script>
+<script src="../assets/motion.js?v=6" defer></script>
+<script src="../assets/season.js?v=6" defer></script>
+</body>
+</html>

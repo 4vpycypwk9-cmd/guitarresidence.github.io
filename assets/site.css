@@ -1328,3 +1328,5 @@ section.block h2, .rule-block h2 { font-family: var(--font-display); font-weight
 
 /* команда: шість карток — 3 + 3 */
 @media (min-width: 951px) { .team-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.form-hours { margin-top: 10px; color: var(--accent); font-size: 15px; font-weight: 600; text-align: center; }

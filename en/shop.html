@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-season="winter">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Іконки -->
+    <link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="manifest" href="../assets/site.webmanifest">
+    <!-- Прев'ю для соцмереж і месенджерів -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Guitar Residence">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Shop — guitar strings and accessories | Guitar Residence, Kyiv">
+    <meta property="og:description" content="Strings for acoustic, electric and classical guitar, bass and ukulele, plus picks, capos, tuners and care products. Pick up at our studio, Khreshchatyk 6.">
+    <meta property="og:url" content="https://guitar-residence.com/en/shop.html">
+    <meta property="og:image" content="https://guitar-residence.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Guitar Residence — guitar, vocals and piano in central Kyiv">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#121212">
+    <title>Shop — guitar strings and accessories | Guitar Residence, Kyiv</title>
+    <!--hreflang--><link rel="alternate" hreflang="uk" href="https://guitar-residence.com/shop.html">
+    <link rel="alternate" hreflang="en" href="https://guitar-residence.com/en/shop.html">
+    <link rel="alternate" hreflang="ru" href="https://guitar-residence.com/ru/shop.html">
+    <link rel="alternate" hreflang="x-default" href="https://guitar-residence.com/shop.html"><!--/hreflang-->
+    <meta name="description" content="Strings for acoustic, electric and classical guitar, bass and ukulele, plus picks, capos, tuners and care products. Pick up at our studio, Khreshchatyk 6.">
+    <link rel="canonical" href="https://guitar-residence.com/en/shop.html">
+
+    <!-- Тема виставляється до першого малювання, щоб не було «миготіння» -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <!-- ============================================================
+         GOOGLE CONSENT MODE v2 (default = deny until user chooses)
+    ============================================================ -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'url_passthrough', true);
+        (function () {
+            try {
+                var saved = localStorage.getItem('gr_consent');
+                if (saved) { gtag('consent', 'update', JSON.parse(saved)); }
+            } catch (e) {}
+        })();
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VHRPR9SMJF"></script>
+    <script>
+        gtag('js', new Date());
+        gtag('config', 'G-VHRPR9SMJF');
+        gtag('config', 'AW-18602559231');
+    </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN6G7TTJ"></script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/site.css?v=6">
+</head>
+<body class="page-shop">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="seasonalCanvas" aria-hidden="true"></canvas>
+
+<header id="mainHeader">
+    <div class="container navbar">
+        <a href="index.html" class="logo" aria-label="Guitar Residence — home">
+            <img class="logo-img" src="../assets/logo-white.png" alt="Guitar Residence" width="763" height="241">
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Main navigation">
+            <button class="nav-close" type="button" aria-label="Close menu" onclick="closeMenu()">&times;</button>
+            <a href="index.html">Home</a>
+            <a href="index.html#directions">Lessons</a>
+            <a href="shop.html" aria-current="page">Shop</a>
+            <a href="workshop.html">Workshop</a>
+            <a href="#accessories">Accessories</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+
+        <div class="header-actions">
+            <!--lang--><details class="lang"><summary aria-label="Site language: English">EN</summary><div class="lang-list"><a href="../shop.html" lang="uk" hreflang="uk">Українська</a><a href="shop.html" lang="en" hreflang="en" aria-current="true">English</a><a href="../ru/shop.html" lang="ru" hreflang="ru">Русский</a></div></details><!--/lang-->
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme">
+                <span aria-hidden="true">&#127765;</span>
+            </button>
+            <a class="header-phone" href="tel:+380995671384">+38 (099) 567 13 84</a>
+            <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn">Order</a>
+            <button class="menu" type="button" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+        </div>
+    </div>
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+</header>
+
+<main id="main">
+<section class="hero hero--shop dir-hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="label">School shop · Khreshchatyk 6</div>
+            <h1 class="page-title">Strings and accessories <span>for your instrument</span></h1>
+            <p class="hero-description">The things we use in lessons ourselves: strings for acoustic, electric, classical and bass, picks, capos, tuners and care products. We’ll help you choose, and fit the strings right away in the school workshop.</p>
+            <div class="hero-actions">
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Order on Telegram &rarr;</a>
+                <a href="#strings-acoustic" class="btn btn-secondary">Browse the catalogue</a>
+            </div>
+            <div class="hero-proof">
+                <div class="proof-item"><strong>Pickup</strong><span>at the studio, Khreshchatyk 6</span></div>
+                <div class="proof-item"><strong>Advice</strong><span>strings matched to your style</span></div>
+                <div class="proof-item"><strong>Fitting</strong><span>in the school workshop</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<nav class="cat-nav" aria-label="Shop categories">
+    <div class="container cat-nav-inner">
+        <a href="#strings-acoustic">Strings · acoustic</a>
+        <a href="#strings-electric">Strings · electric</a>
+        <a href="#strings-other">Classical, bass, ukulele</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#care">Care</a>
+    </div>
+</nav>
+
+<section class="section shop-category" id="strings-acoustic">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Strings · acoustic guitar</div>
+                <h2 class="section-title">For acoustic.</h2>
+                <p class="section-subtitle">Phosphor bronze has a warm, full sound; 80/20 bronze is brighter and more ringing. If you’re just starting, go for gauge 11 or Extra Light 10: chords are easier to press.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–47</div><span class="product-badge">For beginners</span></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ15</h3>
+                    <p>Extra Light · phosphor bronze</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: D&#x27;Addario EJ15">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">12–53</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ16</h3>
+                    <p>Light · phosphor bronze</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: D&#x27;Addario EJ16">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>80/20 Bronze</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–52</div><span class="product-badge">Bestseller</span></div>
+                <div class="product-body">
+                    <h3>Elixir Nanoweb</h3>
+                    <p>Custom Light · coated, last longer</p>
+                    <div class="product-foot">
+                        <span class="product-price">950 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Elixir Nanoweb">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Phosphor Bronze</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–52</div></div>
+                <div class="product-body">
+                    <h3>Martin Authentic</h3>
+                    <p>Custom Light · SP</p>
+                    <div class="product-foot">
+                        <span class="product-price">520 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Martin Authentic">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="strings-electric" style="background:var(--bg-secondary)">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Strings · electric guitar</div>
+                <h2 class="section-title">For electric guitar.</h2>
+                <p class="section-subtitle">Gauge 9 is for easy bends and solos, 10 is the all-round choice, 11 and heavier are for low tunings and a dense sound.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Nickel Wound</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">09–42</div></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Super Slinky</h3>
+                    <p>Light · for solos and bends</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Ernie Ball Super Slinky">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Nickel Wound</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–46</div><span class="product-badge">Bestseller</span></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Regular Slinky</h3>
+                    <p>All-round · most popular</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Ernie Ball Regular Slinky">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nickel Wound</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">10–46</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EXL110</h3>
+                    <p>Regular Light</p>
+                    <div class="product-foot">
+                        <span class="product-price">360 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: D&#x27;Addario EXL110">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Nickel Wound</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">11–48</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EXL115</h3>
+                    <p>Medium · for low tunings</p>
+                    <div class="product-foot">
+                        <span class="product-price">360 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: D&#x27;Addario EXL115">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="strings-other">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Strings · classical, bass, ukulele</div>
+                <h2 class="section-title">Classical, bass and ukulele.</h2>
+                <p class="section-subtitle">Nylon for classical guitar, sets for 4-string bass and ukulele.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nylon</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">Normal</div></div>
+                <div class="product-body">
+                    <h3>D'Addario EJ45</h3>
+                    <p>Classical guitar · normal tension</p>
+                    <div class="product-foot">
+                        <span class="product-price">420 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: D&#x27;Addario EJ45">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Nylon</span><span>6 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">Hard</div></div>
+                <div class="product-body">
+                    <h3>Savarez 520</h3>
+                    <p>Classical guitar · high tension</p>
+                    <div class="product-foot">
+                        <span class="product-price">650 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Savarez 520">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Bass · Nickel</span><span>4 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="art-big">45–105</div></div>
+                <div class="product-body">
+                    <h3>Ernie Ball Regular Slinky Bass</h3>
+                    <p>4-string bass · long scale</p>
+                    <div class="product-foot">
+                        <span class="product-price">1,200 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Ernie Ball Regular Slinky Bass">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Ukulele</span><span>4 strings</span></div><div class="art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="art-big">Soprano</div></div>
+                <div class="product-body">
+                    <h3>Aquila Nylgut</h3>
+                    <p>Soprano / concert · GCEA tuning</p>
+                    <div class="product-foot">
+                        <span class="product-price">380 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Aquila Nylgut">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="accessories" style="background:var(--bg-secondary)">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Accessories</div>
+                <h2 class="section-title">Everything that goes with a guitar.</h2>
+                <p class="section-subtitle">The little things no lesson goes without: picks, a capo, a tuner, a strap and a cable.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Set · 6 pcs</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 58C20 46 10 32 10 20 10 11 20 6 32 6s22 5 22 14c0 12-10 26-22 38Z"/></svg></div><div class="art-big">0.46–1.0</div></div>
+                <div class="product-body">
+                    <h3>Dunlop Tortex picks</h3>
+                    <p>A mix of gauges: try them and find yours</p>
+                    <div class="product-foot">
+                        <span class="product-price">150 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Dunlop Tortex picks">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Capo</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 40h48M14 40V28a6 6 0 0 1 6-6h30"/><path d="M50 22l6-10M22 40v8h30v-8"/></svg></div><div class="art-big">Capo</div><span class="product-badge">Must have</span></div>
+                <div class="product-body">
+                    <h3>Kyser Quick-Change capo</h3>
+                    <p>For acoustic and electric</p>
+                    <div class="product-foot">
+                        <span class="product-price">750 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Kyser Quick-Change capo">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Tuner</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="12" y="20" width="40" height="30" rx="4"/><path d="M20 42a12 12 0 0 1 24 0M32 42l6-10M26 20l-4-10h20l-4 10"/></svg></div><div class="art-big">Tune</div></div>
+                <div class="product-body">
+                    <h3>Clip-on tuner</h3>
+                    <p>Chromatic · guitar, bass, ukulele</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Clip-on tuner">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--berry"><div class="art-top"><span>Strap</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 46C20 30 44 30 58 18M6 54C20 38 44 38 58 26"/><circle cx="10" cy="50" r="3"/><circle cx="54" cy="22" r="3"/></svg></div><div class="art-big">Strap</div></div>
+                <div class="product-body">
+                    <h3>Guitar strap</h3>
+                    <p>Adjustable length</p>
+                    <div class="product-foot">
+                        <span class="product-price">400 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Guitar strap">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Cable · 3 m</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 52h10v-8H8zM46 20h10v-8H46zM18 48c22 0 6-32 28-32"/></svg></div><div class="art-big">Jack</div></div>
+                <div class="product-body">
+                    <h3>Instrument cable</h3>
+                    <p>Jack 6.3 — Jack 6.3</p>
+                    <div class="product-foot">
+                        <span class="product-price">450 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Instrument cable">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Gig bag</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M22 8c6 0 8 6 8 12 0 4 4 6 4 12 0 8 6 10 6 18 0 6-6 8-12 8s-14-2-14-8c0-8 6-10 6-18 0-6-4-8-4-12 0-6 0-12 6-12Z"/></svg></div><div class="art-big">Gig bag</div></div>
+                <div class="product-body">
+                    <h3>Padded gig bag</h3>
+                    <p>For acoustic or electric guitar</p>
+                    <div class="product-foot">
+                        <span class="product-price">from 1,400 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Padded gig bag">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Slide</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 58C20 46 10 32 10 20 10 11 20 6 32 6s22 5 22 14c0 12-10 26-22 38Z"/></svg></div><div class="art-big">Slide</div></div>
+                <div class="product-body">
+                    <h3>Glass slide</h3>
+                    <p>For blues and slide guitar</p>
+                    <div class="product-foot">
+                        <span class="product-price">250 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Glass slide">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Metronome</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="12" y="20" width="40" height="30" rx="4"/><path d="M20 42a12 12 0 0 1 24 0M32 42l6-10M26 20l-4-10h20l-4 10"/></svg></div><div class="art-big">Tempo</div></div>
+                <div class="product-body">
+                    <h3>Clip-on metronome</h3>
+                    <p>For practising at home</p>
+                    <div class="product-foot">
+                        <span class="product-price">500 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Clip-on metronome">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section shop-category" id="care">
+    <div class="container">
+        <div class="shop-head reveal">
+            <div>
+                <div class="label">Care</div>
+                <h2 class="section-title">Keep your instrument sounding good for longer.</h2>
+                <p class="section-subtitle">The products our school workshop uses. We’ll show you how to use them.</p>
+            </div>
+        </div>
+        <div class="product-grid reveal">
+            <article class="product-card">
+                <div class="product-art product-art--amber"><div class="art-top"><span>Care</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Fret</div></div>
+                <div class="product-body">
+                    <h3>Lemon oil for fretboards</h3>
+                    <p>For rosewood and ebony</p>
+                    <div class="product-foot">
+                        <span class="product-price">300 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Lemon oil for fretboards">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--silver"><div class="art-top"><span>Care</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Polish</div></div>
+                <div class="product-body">
+                    <h3>Body polish</h3>
+                    <p>Silicone-free</p>
+                    <div class="product-foot">
+                        <span class="product-price">300 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Body polish">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--blue"><div class="art-top"><span>Care</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 14h40v36H12z"/><path d="M12 24h40M12 34h40M12 44h40" opacity=".5"/></svg></div><div class="art-big">Cloth</div></div>
+                <div class="product-body">
+                    <h3>Guitar microfibre cloth</h3>
+                    <p>Wipe the strings after playing</p>
+                    <div class="product-foot">
+                        <span class="product-price">120 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: Guitar microfibre cloth">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-art product-art--green"><div class="art-top"><span>Care</span></div><div class="art-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 8c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30Z"/></svg></div><div class="art-big">Clean</div></div>
+                <div class="product-body">
+                    <h3>String cleaner</h3>
+                    <p>Makes strings last longer</p>
+                    <div class="product-foot">
+                        <span class="product-price">350 UAH</span>
+                        <a class="product-order" href="https://t.me/guitar_residence" target="_blank" rel="noopener" aria-label="Order: String cleaner">Order &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div class="container">
+        <div class="perk-grid reveal">
+            <div class="perk"><strong>How to order</strong><span>Send us the product name on Telegram or call. We’ll confirm it’s in stock and set it aside.</span></div>
+            <div class="perk"><strong>Pickup</strong><span>Collect it at the studio, Khreshchatyk 6, including before or after your lesson.</span></div>
+            <div class="perk"><strong>For our students</strong><span>You can pick up strings right at your lesson, and your teacher will help you choose.</span></div>
+            <div class="perk"><strong>String change</strong><span>Bought strings? We’ll fit them in the <a href="workshop.html" style="color:var(--accent)">school workshop</a>.</span></div>
+        </div>
+        <p class="price-helper">Check prices and availability on Telegram or by phone before you visit.</p>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div class="cta-content reveal">
+            <div class="label">School workshop</div>
+            <h2>Guitar not sounding like it used to? Show it to our technician.</h2>
+            <p>String changes, neck and action setup, electronics and amplifier repair, all in the school workshop.</p>
+            <div class="cta-buttons">
+                <a href="workshop.html" class="btn btn-primary">Go to the workshop &rarr;</a>
+                <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-secondary">Message on Telegram</a>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<section class="section" id="contacts">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="reveal">
+                <div class="label">Contacts</div>
+                <h2 class="section-title">Guitar Residence</h2>
+                <div class="contact-list">
+                    <div class="contact-item"><span>ADDRESS</span><strong>Kyiv · Khreshchatyk 6</strong></div>
+                    <div class="contact-item"><span>PHONE</span><strong><a href="tel:+380995671384">+38 (099) 567 13 84</a></strong></div>
+                    <div class="contact-item"><span>INSTAGRAM</span><strong><a href="https://www.instagram.com/guitar_residence/" target="_blank" rel="noopener">@guitar_residence</a></strong></div>
+                    <div class="contact-item"><span>TELEGRAM</span><strong><a href="https://t.me/guitar_residence" target="_blank" rel="noopener">Message us &rarr;</a></strong></div>
+                </div>
+            </div>
+            <div class="map reveal">
+                <iframe src="https://www.google.com/maps?q=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+6,+%D0%9A%D0%B8%D1%97%D0%B2&amp;output=embed" width="600" height="450" style="border:0;" title="Guitar Residence on the map of Kyiv" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-inner">
+        <div class="footer-brand"><a href="index.html" aria-label="Guitar Residence — home"><img class="logo-stacked" src="../assets/logo-stacked-white.png" alt="Guitar Residence" width="513" height="677" loading="lazy"></a><span>&copy; 2026 Guitar Residence</span></div>
+        <div><a href="index.html">School</a> · <a href="shop.html">Shop</a> · <a href="workshop.html">Workshop</a> · <a href="rules.html">Rules</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="#" onclick="openCookieSettings(); return false;">Cookie settings</a></div>
+    </div>
+</footer>
+
+<div class="floating-contacts">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="floating-btn" aria-label="Message on Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 4 3 11.2l5.6 2.1L18 7l-7 7.6 5.8 4.4z"/><path d="M8.6 13.3 9.6 19l2.6-3.2"/></svg></a>
+    <a href="tel:+380995671384" class="floating-btn" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.7a12 12 0 0 0 6.1 6.1l1.7-2.3 4.6 1.8V19a1.8 1.8 0 0 1-1.9 1.8A15.6 15.6 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5z"/></svg></a>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><span aria-hidden="true">&uarr;</span></button>
+
+<div class="mobile-sticky-bar" id="mobileBar">
+    <a href="https://t.me/guitar_residence" target="_blank" rel="noopener" class="btn btn-primary">Order on Telegram</a>
+    <a href="tel:+380995671384" class="btn btn-secondary">Call</a>
+</div>
+
+<div id="cookieBanner" role="dialog" aria-label="Cookie settings" aria-live="polite">
+        <div class="cc-inner">
+            <p>
+                We use cookies to keep the site working, for analytics and to measure our advertising. You can accept all cookies, reject optional ones or adjust your choice. Learn more in our
+                <a href="privacy-policy.html">Privacy Policy</a>.
+            </p>
+
+            <div class="cc-detail" id="ccDetail">
+                <div class="cc-row">
+                    <div>
+                        <strong>Necessary</strong>
+                        <span>Keep the site running. Always on.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Analytics</strong>
+                        <span>Google Analytics — helps us improve the site.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAnalytics">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+                <div class="cc-row">
+                    <div>
+                        <strong>Advertising</strong>
+                        <span>Google Ads — conversion measurement and remarketing.</span>
+                    </div>
+                    <label class="cc-switch">
+                        <input type="checkbox" id="ccAds">
+                        <span class="cc-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="cc-actions">
+                <button type="button" class="cc-btn cc-accept" id="ccAcceptAll">Accept all</button>
+                <button type="button" class="cc-btn cc-reject" id="ccRejectAll">Reject optional</button>
+                <button type="button" class="cc-btn cc-settings" id="ccToggleSettings">Customise</button>
+            </div>
+            <div class="cc-actions" id="ccSaveWrap" style="display:none;margin-top:10px;">
+                <button type="button" class="cc-btn cc-accept" id="ccSave">Save my choice</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            if (!banner) return;
+            var detail = document.getElementById('ccDetail');
+            var saveWrap = document.getElementById('ccSaveWrap');
+            var swAnalytics = document.getElementById('ccAnalytics');
+            var swAds = document.getElementById('ccAds');
+
+            function applyConsent(analytics, ads) {
+                var consent = {
+                    'analytics_storage': analytics ? 'granted' : 'denied',
+                    'ad_storage': ads ? 'granted' : 'denied',
+                    'ad_user_data': ads ? 'granted' : 'denied',
+                    'ad_personalization': ads ? 'granted' : 'denied'
+                };
+                if (typeof gtag === 'function') { gtag('consent', 'update', consent); }
+                try {
+                    localStorage.setItem('gr_consent', JSON.stringify(consent));
+                    localStorage.setItem('gr_consent_set', '1');
+                } catch (e) {}
+            }
+
+            function hide() { banner.classList.remove('show'); }
+            window.openCookieSettings = function () {
+                banner.classList.add('show');
+                detail.classList.add('show');
+                saveWrap.style.display = 'flex';
+                try {
+                    var current = JSON.parse(localStorage.getItem('gr_consent') || '{}');
+                    swAnalytics.checked = current.analytics_storage === 'granted';
+                    swAds.checked = current.ad_storage === 'granted';
+                } catch (e) {}
+            };
+
+            var alreadySet = false;
+            try { alreadySet = localStorage.getItem('gr_consent_set') === '1'; } catch (e) {}
+            if (!alreadySet) { banner.classList.add('show'); }
+
+            document.getElementById('ccAcceptAll').addEventListener('click', function () {
+                applyConsent(true, true); hide();
+            });
+            document.getElementById('ccRejectAll').addEventListener('click', function () {
+                applyConsent(false, false); hide();
+            });
+            document.getElementById('ccToggleSettings').addEventListener('click', function () {
+                detail.classList.toggle('show');
+                saveWrap.style.display = detail.classList.contains('show') ? 'flex' : 'none';
+            });
+            document.getElementById('ccSave').addEventListener('click', function () {
+                applyConsent(swAnalytics.checked, swAds.checked); hide();
+            });
+        })();
+    </script>
+
+<script src="../assets/site.js?v=6"></script>
+<script src="../assets/conversions.js?v=6" defer></script>
+<script src="../assets/lang.js?v=6" defer></script>
+<script src="../assets/motion.js?v=6" defer></script>
+<script src="../assets/season.js?v=6" defer></script>
+</body>
+</html>

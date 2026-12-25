@@ -20,9 +20,9 @@
         var bar = document.createElement('div');
         bar.className = 'season-banner';
         var text = {
-            uk: ['З наступаючим Новим роком! Почни рік із музики —', 'запишись на пробне заняття'],
+            uk: ['З наступаючим Новим роком! Почніть рік із музики —', 'запишіться на пробне заняття'],
             en: ['Happy New Year! Start it with music:', 'book a trial lesson'],
-            ru: ['С наступающим Новым годом! Начни год с музыки —', 'запишись на пробное занятие']
+            ru: ['С наступающим Новым годом! Начните год с музыки —', 'запишитесь на пробное занятие']
         }[root.lang] || ['', ''];
         bar.innerHTML = '<span class="dot" aria-hidden="true"></span>' + text[0] +
             '<a href="index.html#booking-form">' + text[1] + ' &rarr;</a>';
