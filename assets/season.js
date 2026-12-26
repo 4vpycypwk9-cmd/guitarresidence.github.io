@@ -25,7 +25,7 @@
             ru: ['С наступающим Новым годом! Начните год с музыки —', 'запишитесь на пробное занятие']
         }[root.lang] || ['', ''];
         bar.innerHTML = '<span class="dot" aria-hidden="true"></span>' + text[0] +
-            '<a href="index.html#booking-form">' + text[1] + ' &rarr;</a>';
+            '<a href="' + (document.getElementById('booking-form') ? '' : 'index.html') + '#booking-form">' + text[1] + ' &rarr;</a>';
         header.parentNode.insertBefore(bar, header);
     }
 
