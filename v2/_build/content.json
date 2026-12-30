@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "index": {
+   "uk": {
+    "title": "Guitar Residence — музична школа в центрі Києва | Гітара, вокал, фортепіано",
+    "desc": "Музична школа-студія в центрі Києва: гітара, вокал, фортепіано. Індивідуальні заняття для дорослих і підлітків від 12 років. Пробне заняття — 300 грн за 45 хвилин. Київ, вул. Хрещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"MusicSchool\",\n      \"name\": \"Guitar Residence\",\n      \"description\": \"Музична школа-студія в центрі Києва: гітара, вокал, фортепіано. Індивідуальні заняття для дорослих і підлітків від 12 років.\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"вул. Хрещатик, 6\",\n        \"addressLocality\": \"Київ\",\n        \"addressCountry\": \"UA\"\n      },\n      \"telephone\": [\"+380954054344\", \"+380977139634\"],\n      \"url\": \"https://guitar-residence.com/\",\n      \"logo\": \"https://guitar-residence.com/assets/logo-black.png\",\n      \"image\": \"https://guitar-residence.com/assets/og-image.jpg\",\n      \"sameAs\": [\n        \"https://www.instagram.com/guitar_residence/\",\n        \"https://www.facebook.com/profile.php?id=61592858772171\",\n        \"https://www.tiktok.com/@guitar.residence\",\n        \"https://t.me/guitar_residence\"\n      ]\n    }\n    "
+    ]
+   },
+   "en": {
+    "title": "Guitar Residence — music school in central Kyiv | Guitar, vocals, piano",
+    "desc": "Music school and studio in central Kyiv: guitar, vocals, piano. One-to-one lessons for adults and teens aged 12+. Trial lesson — 300 UAH for 45 minutes. 6 Khreshchatyk St, Kyiv.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"MusicSchool\",\n      \"name\": \"Guitar Residence\",\n      \"description\": \"Music school and studio in central Kyiv: guitar, vocals, piano. One-to-one lessons for adults and teens aged 12+.\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"6 Khreshchatyk St\",\n        \"addressLocality\": \"Kyiv\",\n        \"addressCountry\": \"UA\"\n      },\n      \"telephone\": [\"+380954054344\", \"+380977139634\"],\n      \"url\": \"https://guitar-residence.com/en/\",\n      \"logo\": \"https://guitar-residence.com/assets/logo-black.png\",\n      \"image\": \"https://guitar-residence.com/assets/og-image.jpg\",\n      \"sameAs\": [\n        \"https://www.instagram.com/guitar_residence/\",\n        \"https://www.facebook.com/profile.php?id=61592858772171\",\n        \"https://www.tiktok.com/@guitar.residence\",\n        \"https://t.me/guitar_residence\"\n      ]\n    }\n    "
+    ]
+   },
+   "ru": {
+    "title": "Guitar Residence — музыкальная школа в центре Киева | Гитара, вокал, фортепиано",
+    "desc": "Музыкальная школа-студия в центре Киева: гитара, вокал, фортепиано. Индивидуальные занятия для взрослых и подростков от 12 лет. Пробное занятие — 300 грн за 45 минут. Киев, ул. Крещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"MusicSchool\",\n      \"name\": \"Guitar Residence\",\n      \"description\": \"Музыкальная школа-студия в центре Киева: гитара, вокал, фортепиано. Индивидуальные занятия для взрослых и подростков от 12 лет.\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"ул. Крещатик, 6\",\n        \"addressLocality\": \"Киев\",\n        \"addressCountry\": \"UA\"\n      },\n      \"telephone\": [\"+380954054344\", \"+380977139634\"],\n      \"url\": \"https://guitar-residence.com/ru/\",\n      \"logo\": \"https://guitar-residence.com/assets/logo-black.png\",\n      \"image\": \"https://guitar-residence.com/assets/og-image.jpg\",\n      \"sameAs\": [\n        \"https://www.instagram.com/guitar_residence/\",\n        \"https://www.facebook.com/profile.php?id=61592858772171\",\n        \"https://www.tiktok.com/@guitar.residence\",\n        \"https://t.me/guitar_residence\"\n      ]\n    }\n    "
+    ]
+   }
+  },
+  "guitar": {
+   "uk": {
+    "title": "Уроки гітари в Києві — Guitar Residence | Акустика, класика, електрогітара, бас, укулеле",
+    "desc": "Індивідуальні уроки гітари в центрі Києва й онлайн: акустична, класична, електрогітара, бас, укулеле. Пробне заняття — 300 грн за 45 хвилин. Інструменти є в студії. Київ, вул. Хрещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки гітари в Києві\",\n      \"description\": \"Індивідуальні заняття з гітари: акустична, класична, електрогітара, бас-гітара, укулеле. Для дорослих і підлітків від 12 років, з нуля або з досвідом.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"вул. Хрещатик, 6\",\n          \"addressLocality\": \"Київ\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/guitar.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Київ, вул. Хрещатик, 6\"\n      }\n    }\n    "
+    ]
+   },
+   "en": {
+    "title": "Guitar lessons in Kyiv — Guitar Residence | Acoustic, classical, electric, bass, ukulele",
+    "desc": "One-to-one guitar lessons in central Kyiv and online: acoustic, classical, electric, bass, ukulele. Trial lesson — 300 UAH for 45 minutes. Instruments provided. 6 Khreshchatyk St, Kyiv.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Guitar lessons in Kyiv\",\n      \"description\": \"One-to-one guitar lessons: acoustic, classical, electric, bass, ukulele. For adults and teens aged 12+, beginners or experienced players.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/en/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"6 Khreshchatyk St\",\n          \"addressLocality\": \"Kyiv\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/en/guitar.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"6 Khreshchatyk St, Kyiv\"\n      }\n    }\n    "
+    ]
+   },
+   "ru": {
+    "title": "Уроки гитары в Киеве — Guitar Residence | Акустика, классика, электрогитара, бас, укулеле",
+    "desc": "Индивидуальные уроки гитары в центре Киева и онлайн: акустическая, классическая, электрогитара, бас, укулеле. Пробное занятие — 300 грн за 45 минут. Инструменты есть в студии. Киев, ул. Крещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки гитары в Киеве\",\n      \"description\": \"Индивидуальные занятия по гитаре: акустическая, классическая, электрогитара, бас-гитара, укулеле. Для взрослых и подростков от 12 лет, с нуля или с опытом.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/ru/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"ул. Крещатик, 6\",\n          \"addressLocality\": \"Киев\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/ru/guitar.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Киев, ул. Крещатик, 6\"\n      }\n    }\n    "
+    ]
+   }
+  },
+  "vocal": {
+   "uk": {
+    "title": "Уроки вокалу в Києві - Guitar Residence | Постановка голосу, дихання, сцена",
+    "desc": "Індивідуальні уроки вокалу в центрі Києва й онлайн: постановка голосу, дихання, інтонація, сценічна майстерність. Пробне заняття — 300 грн за 45 хвилин. Київ, вул. Хрещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки вокалу в Києві\",\n      \"description\": \"Індивідуальні заняття з вокалу: постановка голосу, дихання, інтонація, сценічна майстерність. Естрадний, поп та академічний напрями.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"вул. Хрещатик, 6\",\n          \"addressLocality\": \"Київ\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/vocal.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Київ, вул. Хрещатик, 6\"\n      }\n    }\n    "
+    ]
+   },
+   "en": {
+    "title": "Vocal lessons in Kyiv — Guitar Residence | Voice training, breathing, stage",
+    "desc": "One-to-one vocal lessons in central Kyiv and online: voice training, breathing, pitch, stagecraft. Trial lesson — 300 UAH for 45 minutes. 6 Khreshchatyk St, Kyiv.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Vocal lessons in Kyiv\",\n      \"description\": \"One-to-one vocal lessons: voice training, breathing, pitch, stagecraft. Contemporary, pop and classical singing.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/en/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"6 Khreshchatyk St\",\n          \"addressLocality\": \"Kyiv\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/en/vocal.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"6 Khreshchatyk St, Kyiv\"\n      }\n    }\n    "
+    ]
+   },
+   "ru": {
+    "title": "Уроки вокала в Киеве — Guitar Residence | Постановка голоса, дыхание, сцена",
+    "desc": "Индивидуальные уроки вокала в центре Киева и онлайн: постановка голоса, дыхание, интонация, сценическое мастерство. Пробное занятие — 300 грн за 45 минут. Киев, ул. Крещатик, 6.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки вокала в Киеве\",\n      \"description\": \"Индивидуальные занятия по вокалу: постановка голоса, дыхание, интонация, сценическое мастерство. Эстрадное, поп- и академическое направления.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/ru/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"ул. Крещатик, 6\",\n          \"addressLocality\": \"Киев\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/ru/vocal.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Киев, ул. Крещатик, 6\"\n      }\n    }\n    "
+    ]
+   }
+  },
+  "piano": {
+   "uk": {
+    "title": "Уроки фортепіано в Києві — Guitar Residence | Класика, сучасна музика, імпровізація",
+    "desc": "Індивідуальні уроки фортепіано в центрі Києва й онлайн: класика, сучасна музика, імпровізація, читання з листа. Пробне заняття — 300 грн за 45 хвилин. Електронне фортепіано в студії.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки фортепіано в Києві\",\n      \"description\": \"Індивідуальні заняття з фортепіано: класика, сучасна музика, імпровізація, читання з листа. Для дорослих і підлітків від 12 років, з нуля або з досвідом.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"вул. Хрещатик, 6\",\n          \"addressLocality\": \"Київ\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/piano.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Київ, вул. Хрещатик, 6\"\n      }\n    }\n    "
+    ]
+   },
+   "en": {
+    "title": "Piano lessons in Kyiv — Guitar Residence | Classical, contemporary, improvisation",
+    "desc": "One-to-one piano lessons in central Kyiv and online: classical, contemporary music, improvisation, sight-reading. Trial lesson — 300 UAH for 45 minutes. Digital piano at the studio.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Piano lessons in Kyiv\",\n      \"description\": \"One-to-one piano lessons: classical, contemporary music, improvisation, sight-reading. For adults and teens aged 12+, beginners or experienced players.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/en/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"6 Khreshchatyk St\",\n          \"addressLocality\": \"Kyiv\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/en/piano.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"6 Khreshchatyk St, Kyiv\"\n      }\n    }\n    "
+    ]
+   },
+   "ru": {
+    "title": "Уроки фортепиано в Киеве — Guitar Residence | Классика, современная музыка, импровизация",
+    "desc": "Индивидуальные уроки фортепиано в центре Киева и онлайн: классика, современная музыка, импровизация, чтение с листа. Пробное занятие — 300 грн за 45 минут. Электронное фортепиано в студии.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки фортепиано в Киеве\",\n      \"description\": \"Индивидуальные занятия по фортепиано: классика, современная музыка, импровизация, чтение с листа. Для взрослых и подростков от 12 лет, с нуля или с опытом.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/ru/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"ул. Крещатик, 6\",\n          \"addressLocality\": \"Киев\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/ru/piano.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": [\"Onsite\", \"Online\"],\n        \"location\": \"Киев, ул. Крещатик, 6\"\n      }\n    }\n    "
+    ]
+   }
+  },
+  "online": {
+   "uk": {
+    "title": "Уроки музики онлайн — гітара, вокал, фортепіано | Guitar Residence",
+    "desc": "Індивідуальні онлайн-уроки гітари, вокалу та фортепіано по відеозвʼязку. Для дорослих і підлітків від 12 років, з будь-якого міста чи країни. Пробне заняття — 300 грн за 45 хвилин.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки музики онлайн\",\n      \"description\": \"Індивідуальні онлайн-уроки гітари, вокалу та фортепіано по відеозвʼязку. Для дорослих і підлітків від 12 років, з будь-якого міста чи країни. Пробне заняття — 300 грн за 45 хвилин.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"вул. Хрещатик, 6\",\n          \"addressLocality\": \"Київ\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/online.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": \"Online\"\n      }\n    }\n    "
+    ]
+   },
+   "en": {
+    "title": "Online music lessons: guitar, vocals, piano | Guitar Residence",
+    "desc": "One-to-one online guitar, vocal and piano lessons over video call. For adults and teens aged 12+, from any city or country. Trial lesson: 300 UAH for 45 minutes.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Online music lessons\",\n      \"description\": \"One-to-one online guitar, vocal and piano lessons over video call. For adults and teens aged 12+, from any city or country. Trial lesson: 300 UAH for 45 minutes.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/en/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"6 Khreshchatyk St\",\n          \"addressLocality\": \"Kyiv\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/en/online.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": \"Online\"\n      }\n    }\n    "
+    ]
+   },
+   "ru": {
+    "title": "Уроки музыки онлайн — гитара, вокал, фортепиано | Guitar Residence",
+    "desc": "Индивидуальные онлайн-уроки гитары, вокала и фортепиано по видеосвязи. Для взрослых и подростков от 12 лет, из любого города или страны. Пробное занятие — 300 грн за 45 минут.",
+    "ld": [
+     "\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Course\",\n      \"name\": \"Уроки музыки онлайн\",\n      \"description\": \"Индивидуальные онлайн-уроки гитары, вокала и фортепиано по видеосвязи. Для взрослых и подростков от 12 лет, из любого города или страны. Пробное занятие — 300 грн за 45 минут.\",\n      \"provider\": {\n        \"@type\": \"MusicSchool\",\n        \"name\": \"Guitar Residence\",\n        \"url\": \"https://guitar-residence.com/ru/\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"ул. Крещатик, 6\",\n          \"addressLocality\": \"Киев\",\n          \"addressCountry\": \"UA\"\n        }\n      },\n      \"url\": \"https://guitar-residence.com/ru/online.html\",\n      \"hasCourseInstance\": {\n        \"@type\": \"CourseInstance\",\n        \"courseMode\": \"Online\"\n      }\n    }\n    "
+    ]
+   }
+  },
+  "rules": {
+   "uk": {
+    "title": "Правила для учнів — Guitar Residence | Музична школа-студія в Києві",
+    "desc": "Правила для учнів музичної школи-студії Guitar Residence: перенесення та скасування занять, хвороба, оплата абонементів, поведінка, безпека та відеоспостереження.",
+    "ld": []
+   },
+   "en": {
+    "title": "Student rules — Guitar Residence | Music school and studio in Kyiv",
+    "desc": "Rules for students of the Guitar Residence music school: rescheduling and cancelling lessons, illness, package payments, conduct, safety and video surveillance.",
+    "ld": []
+   },
+   "ru": {
+    "title": "Правила для учеников — Guitar Residence | Музыкальная школа-студия в Киеве",
+    "desc": "Правила для учеников музыкальной школы-студии Guitar Residence: перенос и отмена занятий, болезнь, оплата абонементов, поведение, безопасность и видеонаблюдение.",
+    "ld": []
+   }
+  },
+  "privacy-policy": {
+   "uk": {
+    "title": "Політика конфіденційності — Guitar Residence",
+    "desc": "Політика конфіденційності музичної школи Guitar Residence: які дані ми збираємо через форму запису, як використовуємо cookies, Google Analytics і Google Ads, та які права ви маєте.",
+    "ld": []
+   },
+   "en": {
+    "title": "Privacy Policy — Guitar Residence",
+    "desc": "Privacy Policy of the Guitar Residence music school: what data we collect through the booking form, how we use cookies, Google Analytics and Google Ads, and what rights you have.",
+    "ld": []
+   },
+   "ru": {
+    "title": "Политика конфиденциальности — Guitar Residence",
+    "desc": "Политика конфиденциальности музыкальной школы Guitar Residence: какие данные мы собираем через форму записи, как используем cookies, Google Analytics и Google Ads и какие права вы имеете.",
+    "ld": []
+   }
+  },
+  "shop": {
+   "uk": {
+    "title": "Магазин — струни та аксесуари для гітари | Guitar Residence, Київ",
+    "desc": "Струни для акустичної, електро- й класичної гітари, баса та укулеле, медіатори, каподастри, тюнери й засоби догляду. Самовивіз у студії на Хрещатику, 6.",
+    "ld": []
+   },
+   "en": {
+    "title": "Shop — guitar strings and accessories | Guitar Residence, Kyiv",
+    "desc": "Strings for acoustic, electric and classical guitar, bass and ukulele, plus picks, capos, tuners and care products. Pick up at our studio, Khreshchatyk 6.",
+    "ld": []
+   },
+   "ru": {
+    "title": "Магазин — струны и аксессуары для гитары | Guitar Residence, Киев",
+    "desc": "Струны для акустической, электро- и классической гитары, баса и укулеле, медиаторы, каподастры, тюнеры и средства ухода. Самовывоз в студии на Крещатике, 6.",
+    "ld": []
+   }
+  },
+  "workshop": {
+   "uk": {
+    "title": "Майстерня — ремонт і налаштування гітар у Києві | Guitar Residence",
+    "desc": "Майстерня при школі Guitar Residence: заміна струн, налаштування грифа, ремонт ладів, електроніки, педалей, кабелів і підсилювачів. Київ, Хрещатик, 6.",
+    "ld": []
+   },
+   "en": {
+    "title": "Workshop — guitar repair and setup in Kyiv | Guitar Residence",
+    "desc": "The Guitar Residence school workshop: string changes, neck setup, repair of frets, electronics, pedals, cables and amplifiers. Khreshchatyk 6, Kyiv.",
+    "ld": []
+   },
+   "ru": {
+    "title": "Мастерская — ремонт и настройка гитар в Киеве | Guitar Residence",
+    "desc": "Мастерская при школе Guitar Residence: замена струн, настройка грифа, ремонт ладов, электроники, педалей, кабелей и усилителей. Киев, Крещатик, 6.",
+    "ld": []
+   }
+  },
+  "thank-you": {
+   "uk": {
+    "title": "Дякуємо! Заявка отримана — Guitar Residence",
+    "desc": "",
+    "ld": []
+   },
+   "en": {
+    "title": "Thank you! Request received — Guitar Residence",
+    "desc": "",
+    "ld": []
+   },
+   "ru": {
+    "title": "Спасибо! Заявка получена — Guitar Residence",
+    "desc": "",
+    "ld": []
+   }
+  },
+  "404": {
+   "uk": {
+    "title": "Сторінку не знайдено — Guitar Residence",
+    "desc": "",
+    "ld": []
+   },
+   "en": {
+    "title": "Page not found — Guitar Residence",
+    "desc": "",
+    "ld": []
+   },
+   "ru": {
+    "title": "Страница не найдена — Guitar Residence",
+    "desc": "",
+    "ld": []
+   }
+  }
+ },
+ "faq": {
+  "guitar": [
+   [
+    "Чи потрібна своя гітара для занять?",
+    "Ні. У студії є власні інструменти: електрогітари, акустичні гітари, бас та укулеле — можна приходити без своєї гітари. Якщо інструмент уже є, приносьте: навчимося налаштовувати й доглядати за ним."
+   ],
+   [
+    "Чи можна почати з нуля?",
+    "Так, більшість наших учнів починають із нуля. Правильна постановка рук, базові акорди та перші пісні — уже на перших заняттях. Головне — бажання й регулярна практика."
+   ],
+   [
+    "Скільки часу потрібно, щоб навчитися грати?",
+    "За 1–2 місяці ви вже зможете акомпанувати собі в простих піснях. За пів року — впевнено грати 10–15 пісень і використовувати барре. Далі — складніші композиції та імпровізація."
+   ],
+   [
+    "Який напрям обрати — акустика чи електрогітара?",
+    "Акустика — для пісень під власний спів. Електрогітара — для року, блюзу, соло. Класика — для пальцевого стилю й академічної техніки. Бас — для ритм-секції. На пробному занятті викладач допоможе визначитися."
+   ],
+   [
+    "Чи можна займатися онлайн?",
+    "Так, онлайн-заняття доступні для всіх напрямів гітари. Знадобиться своя гітара й стабільний інтернет — ми бачимо руки, чуємо звук і коригуємо техніку. <a href=\"online.html\">Докладніше про онлайн-заняття</a>"
+   ],
+   [
+    "Як проходить пробне заняття?",
+    "45 хвилин: знайомство з викладачем, розмова про цілі, оцінка рівня, якщо він є, і перші акорди або пісня. Вартість — 300 грн."
+   ]
+  ],
+  "vocal": [
+   [
+    "Чи потрібен слух, щоб навчитися співати?",
+    "Абсолютний слух — радше виняток, ніж умова. Музичний слух розвивається тренуванням: ми працюємо з інтонацією через вправи, і за 2–3 місяці ви вже впевнено попадаєте в ноти."
+   ],
+   [
+    "А якщо я зовсім не вмію співати?",
+    "Це найчастіша ситуація серед наших учнів. Починаємо з дихання й постановки звуку, з перших занять — прості пісні. За пів року зазвичай уже впевнено тримають голос і мають репертуар із 10–15 пісень."
+   ],
+   [
+    "Скільки часу потрібно, щоб навчитися співати?",
+    "За 1–2 місяці — прості пісні без фальші. За пів року — дихання, стійкий голос, репертуар. Далі — вібрато, складніші техніки, сценічна майстерність. Все залежить від регулярності."
+   ],
+   [
+    "Який стиль вокалу обрати?",
+    "Естрадний — найпопулярніший і найзручніший для сучасних пісень. Академічний — для хорового співу та класики. На пробному занятті викладачка допоможе визначитися."
+   ],
+   [
+    "Чи можна займатися онлайн?",
+    "Так. Знадобиться стабільний інтернет і тихе приміщення. Викладачка чує голос, коригує техніку й дає вправи в реальному часі. <a href=\"online.html\">Докладніше про онлайн-заняття</a>"
+   ],
+   [
+    "Як проходить пробне заняття?",
+    "45 хвилин: знайомство, розмова про цілі, оцінка голосу й діапазону, перші вправи з дихання та розспівка. Встигнете заспівати першу пісню. Вартість — 300 грн."
+   ]
+  ],
+  "piano": [
+   [
+    "Чи потрібно знати ноти, щоб почати?",
+    "Ні. Починаємо з азів — ноти, ритм, прості мелодії. За 1–2 місяці ви вже читаєте прості партитури й граєте перші пісні. Більшість наших учнів починають без жодних знань нот."
+   ],
+   [
+    "Чи можна займатися, якщо мені за 30, 40 чи 50?",
+    "Так. Більшість наших учнів — дорослі люди. Фортепіано добре працює і як розвиток, і як спосіб перемкнутися після роботи. Темп підлаштовуємо під вас."
+   ],
+   [
+    "Скільки часу потрібно, щоб навчитися грати?",
+    "За 1–2 місяці — прості пісні обома руками. За пів року — акомпанемент собі й репертуар із 10–15 пісень. Далі — складніші композиції, імпровізація, читання з листа."
+   ],
+   [
+    "Класика чи сучасна музика — що обрати?",
+    "Класика дає міцну технічну базу й рівномірно розвиває обидві руки. Сучасна музика — швидший результат: улюблені пісні можна грати вже за кілька занять. На пробному уроці визначимо, що вам ближче."
+   ],
+   [
+    "Чи можна займатися онлайн?",
+    "Так. Потрібен стабільний інтернет. Викладач бачить руки, чує гру й коригує техніку в реальному часі. <a href=\"online.html\">Докладніше про онлайн-заняття</a>"
+   ],
+   [
+    "Як проходить пробне заняття?",
+    "45 хвилин: знайомство, розмова про цілі, оцінка рівня, якщо він є, і перші ноти або пісня. Вартість — 300 грн."
+   ]
+  ],
+  "online": [
+   [
+    "Чи можна навчитися онлайн з нуля?",
+    "Так. Більшість наших учнів починають із нуля. Викладач бачить і чує вас під час уроку, тому помилки в постановці рук чи диханні виправляємо одразу."
+   ],
+   [
+    "Чи коштують онлайн-уроки менше?",
+    "Ціна така сама, як у студії: 300 грн за пробне заняття, далі від 650 грн за урок в абонементі. Ви отримуєте ті самі 60 хвилин особистої роботи з викладачем."
+   ],
+   [
+    "Я живу за кордоном. Як узгодити час?",
+    "Напишіть у заявці своє місто — ми запропонуємо час у вашому часовому поясі. Працюємо за Києвом: пн–сб 9:00–22:00, нд 10:00–21:00. У формі можна вказати номер телефону будь-якої країни."
+   ],
+   [
+    "Чи вистачить телефона, чи потрібен компʼютер?",
+    "Для початку вистачить телефона на підставці. Ноутбук або планшет зручніший, бо екран більший. Навушники допоможуть краще чути викладача."
+   ],
+   [
+    "А якщо вимкнуть світло або буде тривога?",
+    "Перенесемо заняття на інший час, урок не згорить. Так само діємо в інших форс-мажорних ситуаціях. Усі умови — у <a href=\"rules.html#cancel-school\">правилах для учнів</a>."
+   ],
+   [
+    "Чи можна поєднувати онлайн і студію?",
+    "Так. Онлайн-заняття рівноцінне очному й списується з абонемента як звичайний урок. Можна займатися в студії, а на час поїздки чи хвороби перейти в онлайн."
+   ]
+  ]
+ },
+ "program": {
+  "guitar": [
+   [
+    "1–2 місяці",
+    [
+     "Постановка рук і правильне утримання гітари",
+     "Основні акорди: Am, Em, D, G, C та інші",
+     "Прості бої та перебори",
+     "Перші пісні під власний акомпанемент",
+     "Ритмічні патерни й чуття такту"
+    ]
+   ],
+   [
+    "3–6 місяців",
+    [
+     "Барре-акорди та їх застосування",
+     "Складніші бої та перебори",
+     "Пальцевий стиль (fingerstyle)",
+     "Гітара + вокал: акомпанувати собі",
+     "Репертуар із 10–15 улюблених пісень"
+    ]
+   ],
+   [
+    "6+ місяців",
+    [
+     "Соло-гітарні партії",
+     "Імпровізація та пентатоніка",
+     "Складні композиції",
+     "Виступи на сцені — за бажанням",
+     "Запис власних каверів"
+    ]
+   ]
+  ],
+  "vocal": [
+   [
+    "1–2 місяці",
+    [
+     "Правильне діафрагмальне дихання",
+     "Постановка звуку, зняття зажимів",
+     "Розспівки та розминка голосу",
+     "Перші пісні — прості мелодії",
+     "Ритм і відчуття такту"
+    ]
+   ],
+   [
+    "3–6 місяців",
+    [
+     "Розширення діапазону голосу",
+     "Сила та стійкість звуку",
+     "Вібрато та мелізматика",
+     "Акторська майстерність, сцена",
+     "Репертуар із 10–15 пісень"
+    ]
+   ],
+   [
+    "6+ місяців",
+    [
+     "Складні вокальні техніки",
+     "Імпровізація та ад-ліби",
+     "Робота з мікрофоном",
+     "Виступи на сцені — за бажанням",
+     "Запис власних каверів"
+    ]
+   ]
+  ],
+  "piano": [
+   [
+    "1–2 місяці",
+    [
+     "Знайомство з клавіатурою, правильна посадка",
+     "Ноти, ритм, прості акорди",
+     "Гра обома руками",
+     "Перші пісні — прості мелодії",
+     "Читання з листа — основи"
+    ]
+   ],
+   [
+    "3–6 місяців",
+    [
+     "Складніші акорди та їх застосування",
+     "Акомпанемент — гра зі співом",
+     "Класичні пʼєси та сучасні хіти",
+     "Техніка обох рук, арпеджіо",
+     "Репертуар із 10–15 улюблених пісень"
+    ]
+   ],
+   [
+    "6+ місяців",
+    [
+     "Імпровізація та гармонія",
+     "Складні композиції",
+     "Сольфеджіо та музична теорія",
+     "Виступи на сцені — за бажанням",
+     "Запис власних каверів"
+    ]
+   ]
+  ],
+  "online": []
+ },
+ "teachers": {
+  "roman": {
+   "name": "Роман",
+   "role": "Викладач гітари (акустика, електро, класика, бас)",
+   "bio": "Грає на гітарі понад 16 років, викладає 7. Навчається в магістратурі НМАУ. Лауреат перших премій всеукраїнських і міжнародних конкурсів, активно концертує. Пояснює складне простими словами, працює і з початківцями, і з досвідченими учнями.",
+   "tags": [
+    "Акустична гітара",
+    "Електрогітара",
+    "Класична гітара",
+    "Бас-гітара",
+    "Укулеле"
+   ],
+   "quote": "«Моя задача — не просто показати, як поставити пальці на струни. Я хочу, щоб ви якомога швидше почали грати музику самостійно.»",
+   "inst": "guitar"
+  },
+  "anastasiia": {
+   "name": "Анастасія",
+   "role": "Викладачка гітари (акустика, класика, укулеле)",
+   "bio": "Грає на гітарі 12 років, викладає 5. Закінчила Хмельницький музичний коледж ім. В. Заремби, навчається на бакалавраті НМАУ. Активно концертує. Особливо любить працювати з початківцями та вчить співати під власний акомпанемент. Проводить заняття українською та англійською.",
+   "tags": [
+    "Акустична гітара",
+    "Класична гітара",
+    "Укулеле",
+    "Гітара + вокал",
+    "Початківці",
+    "English"
+   ],
+   "quote": "«Працюю з новачками та тими, хто хоче покращити свою гру. Уже з перших занять ми розбираємо пісні, які ви любите, і поступово додаємо теорію там, де вона справді потрібна.»",
+   "inst": "guitar"
+  },
+  "kateryna": {
+   "name": "Катерина",
+   "role": "Викладачка вокалу (естрадний, академічний)",
+   "bio": "Співає 12 років, викладає 4. Закінчила Хмельницький музичний коледж ім. В. Заремби та бакалаврат НМАУ як вокалістка-бандуристка. Активно виступає у складі народних колективів. Працює над диханням, постановкою голосу та сценічною майстерністю, допомагає подолати страх сцени.",
+   "tags": [
+    "Естрадний вокал",
+    "Академічний вокал",
+    "Постановка дихання",
+    "Сценічна майстерність"
+   ],
+   "quote": "«Допомагаю розкрити голос без зайвої академічності та страху помилитися. Працюємо над технікою, слухом, інтонацією та емоційною подачею через пісні, які вам подобаються.»",
+   "inst": "vocal"
+  },
+  "maryna": {
+   "name": "Марина",
+   "role": "Викладачка вокалу (естрадний, поп, академічний)",
+   "bio": "Співає 11 років, викладає 4. Закінчила Полтавський фаховий коледж мистецтв ім. М. Лисенка за спеціальністю «вокал». Активно концертує сольно та з колективами. На її заняттях комфортно навіть тим, хто соромиться співати: допомагає знайти власний тембр і співати без напруги.",
+   "tags": [
+    "Естрадний вокал",
+    "Поп",
+    "Академічний вокал",
+    "Робота з тембром",
+    "Дихання"
+   ],
+   "quote": "«Гарний голос — це не дар для обраних. Це ваш голос, якому нарешті дали прозвучати.»",
+   "inst": "vocal"
+  },
+  "vladyslav": {
+   "name": "Владислав",
+   "role": "Викладач фортепіано (класика, сучасна музика, імпровізація)",
+   "bio": "Грає на фортепіано 16 років, викладає 6. Закінчив Донецький музичний коледж ім. С. Прокофʼєва і магістратуру НМАУ. Лауреат перших премій всеукраїнських і міжнародних конкурсів. Виступає сольно, пише кавери й бере участь у творчих експериментах з іншими музикантами. Чуйний педагог, чий позитив передається учням із першого заняття. Викладає українською та англійською.",
+   "tags": [
+    "Класична музика",
+    "Сучасна музика",
+    "Імпровізація",
+    "Читання з листа",
+    "Акомпанемент",
+    "English"
+   ],
+   "quote": "«Класична музика, сучасні хіти чи імпровізація — ви обираєте напрям, а я даю техніку та розуміння. Навіть без музичної школи за спиною ви зможете грати улюблені мелодії красиво та впевнено.»",
+   "inst": "piano"
+  },
+  "ihor": {
+   "name": "Ігор",
+   "role": "Викладач фортепіано (джаз, поп, музика з кіно)",
+   "bio": "Грає на фортепіано 11 років, викладає 3. Закінчив Полтавський фаховий коледж мистецтв ім. М. Лисенка, навчається на бакалавраті НМАУ. Має кілька власних музичних проєктів. Його сильна сторона — стиль і відчуття музики: вчить чути гармонію, підбирати пісні на слух і вільно акомпанувати собі.",
+   "tags": [
+    "Джаз",
+    "Сучасна музика",
+    "Підбір на слух",
+    "Імпровізація",
+    "Акомпанемент"
+   ],
+   "quote": "«Сідайте за інструмент і грайте те, що звучить у голові. А я покажу, як перетворити це на музику.»",
+   "inst": "piano"
+  }
+ },
+ "reviews": {}
+}
