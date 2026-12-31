@@ -443,7 +443,7 @@ function stop() { if (!playing) return; hush(); cancelAnimationFrame(playRaf); c
 function label(l) { const b = $$('.play[data-level]')[l]; b.setAttribute('aria-label', (playing && playing.level === l ? 'Остановить: ' : 'Послушать: ') + $$('#steps h3')[l].textContent.toLowerCase()); }
 function setInst(k) {
   stop(); inst = k; $$('button[data-inst]').forEach(b => b.setAttribute('aria-pressed', b.dataset.inst === k));
-  if ($('#pathCta')) { $$('#steps li p:not(.who)').forEach((p, i) => p.textContent = PATH[k].t[i]); $('#pathCta').textContent = PATH[k].cta; $('#pathMore').href = k + '.html'; }
+  if ($('#pathCta')) { $$('#steps li p:not(.who)').forEach((p, i) => p.textContent = PATH[k].t[i]); $('#pathCta').textContent = PATH[k].cta; $('#pathMore').href = k; }
   [0, 1, 2].forEach(i => { roll(i); label(i); }); if (looked) credits();
 }
 let looked = false; const sound = $('#soundNote'), synth = sound && sound.textContent;

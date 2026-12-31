@@ -495,9 +495,15 @@ dialog img{width:100%;height:100%;object-fit:cover;min-height:460px}
 .legacy .cta p{font-size:1.15rem;max-width:56ch;margin-top:18px}
 .legacy .cta-note{margin-top:22px}
 
-@media (max-width:1240px){.top-tel{display:none}}
+/* номери адміністратора: у шапці обидва, на телефоні вони в меню та футері */
+.top-tel{display:grid;font-size:.95rem;line-height:1.45}
+.top-tel:hover{text-decoration:none}
+.top-tel a,.foot-tel a{text-decoration:none;white-space:nowrap}
+.top-tel a:hover{text-decoration:underline}
+.foot-tel{display:grid;font-weight:700;font-size:1.1rem}
+@media (max-width:1340px){.top .nav{display:none}.menu-btn{display:block}.top-cta{margin-left:0}.top-tel{margin-left:auto}}
+@media (max-width:760px){.top-tel{display:none}.lang{margin-left:auto}}
 @media (max-width:1080px){
-  .top .nav{display:none}.menu-btn{display:block}.top-cta{margin-left:0}.lang{margin-left:auto}
   .how-list,.legacy .steps{grid-template-columns:1fr 1fr}.ready-grid{grid-template-columns:1fr}
   .neck-chords{min-height:440px}
 }
