@@ -303,7 +303,7 @@ dialog img{width:100%;height:100%;object-fit:cover;min-height:460px}
 .chord-name{font-size:1.5rem;color:var(--sun)}
 .chord-set{grid-column:1/-1}.chord-set button{flex:1;font-size:1.15rem;font-weight:700}
 .neck-keys{min-height:460px}
-.keys{position:absolute;inset:26px 26px 0 0;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;touch-action:none}
+.keys{position:absolute;isolation:isolate;inset:26px 26px 0 0;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;touch-action:none}
 .key{position:relative;border:0;border-radius:0 0 6px 6px;background:#fff;color:var(--wine);display:flex;align-items:flex-end;justify-content:center;padding:0 0 18px;font-weight:700;-webkit-tap-highlight-color:transparent;transition:background-color .1s}
 .key span{pointer-events:none}
 .key.black{position:absolute;top:0;width:8%;height:60%;translate:-50% 0;background:var(--wine);color:#fff;z-index:1;padding-bottom:12px;font-size:.8rem}
