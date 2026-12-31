@@ -12,10 +12,10 @@
 <link rel="icon" href="img/favicon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <!-- Згода на cookies, Google Analytics, Google Ads, Tag Manager і Microsoft Clarity -->
-<script src="tags.js?v=12311011"></script>
+<script src="tags.js?v=12311042"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12311011">
+<link rel="stylesheet" href="style.css?v=12311042">
 <script type="application/ld+json">{
       "@context": "https://schema.org",
       "@type": "Course",
@@ -56,6 +56,13 @@
     <div class="actions"><a class="btn btn-wine btn-big" href="#booking">Записатися на онлайн-урок</a><p>300 грн за 45 хвилин<br>сам на сам із викладачем</p></div></div>
   <div class="stage" id="stage"><div class="neck neck-call"><div class="call"><figure><img src="img/roman.jpg" alt=""><figcaption>Роман, гітара</figcaption></figure><figure><img src="img/kateryna.jpg" alt=""><figcaption>Катерина, вокал</figcaption></figure><figure><img src="img/vladyslav.jpg" alt=""><figcaption>Владислав, фортепіано</figcaption></figure><figure class="call-you"><b id="myTime">--:--</b><figcaption>Ви</figcaption></figure></div></div>
     <div class="strip strip-clock"><label for="zone">Де ви зараз?</label><select id="zone"></select><p class="clock-line" id="clockLine" aria-live="polite"></p><div class="day" id="day" aria-hidden="true"><i class="day-now"></i></div><div class="day-scale" aria-hidden="true"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div></div></div></section>
+<section class="try" id="play"><div class="try-text"><h2>Оберіть інструмент і зіграйте «Щедрик»</h2><p>Торкайтеся того, що світиться, решту підхопить школа. Оберете вокал, і кожну ноту проспіває голос.</p><div class="modes" role="group" aria-label="Інструмент"><button type="button" data-play="guitar" aria-pressed="true">Гітара</button><button type="button" data-play="piano" aria-pressed="false">Фортепіано</button><button type="button" data-play="vocal" aria-pressed="false">Вокал</button></div></div>
+<div class="stage"><div class="neck" id="neck"><svg id="strings" aria-hidden="true"></svg><div class="lanes" id="lanes" role="group" aria-label="Шість струн. Можна грати клавішами від 1 до 6"></div><div class="keys" id="keys" role="group" aria-label="Клавіатура фортепіано" hidden></div><div class="bravo" id="bravo" hidden>
+        <p class="bravo-title">Ви щойно зіграли <span id="bravoSong"></span></p>
+        <p id="bravoText"></p>
+        <div><a class="btn btn-sun" href="#booking">Хочу на пробне</a><button class="btn btn-ghost" type="button" id="again">Зіграти ще</button></div>
+      </div></div>
+<div class="strip"><p class="lyrics" id="lyrics" aria-hidden="true"></p><p class="hint" id="hint" aria-live="polite">Немає звуку? Вимкніть беззвучний режим на телефоні.</p></div></div></section>
 <section class="ready wrap" id="ready"><h2>Чи все у вас готове?</h2><p class="intro">Позначте, що вже є. Більшого для першого уроку не треба.</p><div class="ready-grid"><fieldset data-ready="guitar"><legend>Гітара онлайн</legend><label><input type="checkbox"><span>Своя гітара, бас або укулеле</span></label><label><input type="checkbox"><span>Камера, у яку видно гриф і обидві руки</span></label><label><input type="checkbox"><span>Стабільний інтернет</span></label><p class="ready-status" aria-live="polite"></p><button class="btn btn-line" type="button" data-book-inst="guitar">Записатися на гітару</button></fieldset><fieldset data-ready="vocal"><legend>Вокал онлайн</legend><label><input type="checkbox"><span>Тихе приміщення, де можна співати вголос</span></label><label><input type="checkbox"><span>Телефон або ноутбук із мікрофоном</span></label><label><input type="checkbox"><span>Стабільний інтернет</span></label><p class="ready-status" aria-live="polite"></p><button class="btn btn-line" type="button" data-book-inst="vocal">Записатися на вокал</button></fieldset><fieldset data-ready="piano"><legend>Фортепіано онлайн</legend><label><input type="checkbox"><span>Піаніно, цифрове піаніно або синтезатор</span></label><label><input type="checkbox"><span>Камера, у яку видно клавіші й руки</span></label><label><input type="checkbox"><span>Стабільний інтернет</span></label><p class="ready-status" aria-live="polite"></p><button class="btn btn-line" type="button" data-book-inst="piano">Записатися на фортепіано</button></fieldset></div><p class="style-foot">Немає інструмента? Напишіть нам у <a href="https://t.me/guitar_residence" target="_blank" rel="noopener">Telegram</a>, підкажемо, який обрати для початку.</p></section>
 <section class="how" id="how"><div class="wrap"><h2>Від заявки до першої пісні</h2><ol class="how-list"><li><h3>Залишаєте контакти</h3><p>Вкажіть напрям і місто, де ви зараз. Ми відповімо протягом кількох годин у робочий час.</p></li><li><h3>Узгоджуємо деталі</h3><p>Підбираємо викладача, зручний час і сервіс для відеозв’язку.</p></li><li><h3>Знайомитеся й граєте</h3><p>45 хвилин один на один: говоримо про вашу ціль, визначаємо рівень і пробуємо перші вправи.</p></li><li><h3>Обираєте свій темп</h3><p>4, 8 або 12 занять по 60 хвилин. Формат можна поєднувати: частину занять онлайн, частину в студії.</p></li></ol></div></section>
 <section class="versus wrap" id="versus"><h2>Онлайн чи в студії</h2><p class="intro">Викладачі, тривалість і ціна однакові. Різниця в тому, де вам зручніше займатися.</p><div class="versus-grid"><div class="v-online"><h3>Обирайте онлайн, якщо</h3><ul><li>ви живете не в Києві або за кордоном</li><li>не хочете витрачати час на дорогу</li><li>маєте вдома свій інструмент</li><li>часто їздите, але хочете займатися регулярно</li></ul></div><div class="v-studio"><h3>Обирайте студію, якщо</h3><ul><li>вам зручно діставатися до Хрещатика</li><li>у вас ще немає інструмента — у студії він є</li><li>хочете спробувати різні інструменти перед купівлею</li><li>удома немає тихого місця для занять</li></ul></div></div></section>
@@ -211,6 +218,6 @@
   </div>
   <div class="cookie-actions"><button class="btn btn-wine" type="button" id="ccAcceptAll">Прийняти всі</button><button class="btn btn-line" type="button" id="ccRejectAll">Лише необхідні</button><button class="btn btn-text" type="button" id="ccToggleSettings">Налаштувати</button><button class="btn btn-line" type="button" id="ccSave" hidden>Зберегти вибір</button></div>
 </div>
-<script src="site.js?v=12311011"></script><script src="videos.js?v=12311011"></script><script src="app.js?v=12311011"></script>
+<script src="site.js?v=12311042"></script><script src="videos.js?v=12311042"></script><script src="recordings.js?v=12311042"></script><script src="app.js?v=12311042"></script>
 </body>
 </html>

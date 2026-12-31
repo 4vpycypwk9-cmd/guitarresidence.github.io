@@ -223,7 +223,10 @@ def online():
     ul = lambda l: '<ul>' + ''.join(f'<li>{x}</li>' for x in l) + '</ul>'
     vs = f'''<section class="versus wrap" id="versus"><h2>Онлайн чи в студії</h2><p class="intro">Викладачі, тривалість і ціна однакові. Різниця в тому, де вам зручніше займатися.</p><div class="versus-grid"><div class="v-online"><h3>Обирайте онлайн, якщо</h3>{ul(a)}</div><div class="v-studio"><h3>Обирайте студію, якщо</h3>{ul(b)}</div></div></section>'''
     h = hero('Ваш урок там, де ви зараз', 'Гітара, вокал і фортепіано з викладачем один на один по відеозв’язку. З дому, з іншого міста чи з-за кордону.', 'Оберіть своє місто, і ми покажемо, коли викладачі вільні за вашим часом.', STAGE['online'], 'Записатися на онлайн-урок').replace('коли викладачі вільні', 'коли школа працює')
-    return '\n'.join([h, ready, steps, vs, VIDEOS(), teachers(), PRICES, FAQ(C['faq']['online']), booking('online')])
+    play = f'''<section class="try" id="play"><div class="try-text"><h2>Оберіть інструмент і зіграйте «Щедрик»</h2><p>Торкайтеся того, що світиться, решту підхопить школа. Оберете вокал, і кожну ноту проспіває голос.</p><div class="modes" role="group" aria-label="Інструмент"><button type="button" data-play="guitar" aria-pressed="true">Гітара</button><button type="button" data-play="piano" aria-pressed="false">Фортепіано</button><button type="button" data-play="vocal" aria-pressed="false">Вокал</button></div></div>
+<div class="stage"><div class="neck" id="neck"><svg id="strings" aria-hidden="true"></svg><div class="lanes" id="lanes" role="group" aria-label="Шість струн. Можна грати клавішами від 1 до 6"></div><div class="keys" id="keys" role="group" aria-label="Клавіатура фортепіано" hidden></div>{BRAVO}</div>
+<div class="strip"><p class="lyrics" id="lyrics" aria-hidden="true"></p><p class="hint" id="hint" aria-live="polite">Немає звуку? Вимкніть беззвучний режим на телефоні.</p></div></div></section>'''
+    return '\n'.join([h, play, ready, steps, vs, VIDEOS(), teachers(), PRICES, FAQ(C['faq']['online']), booking('online')])
 
 THANKS = f'''<section class="thanks-page"><div class="wrap booking-grid"><div><h1>Заявку отримали</h1><p class="intro">Дякуємо! Зателефонуємо або напишемо протягом кількох годин у робочий час, щоб узгодити день і викладача.</p>
   <ul class="thanks-list"><li id="bringNothing">Інструмент брати не потрібно, він є в студії.</li><li>Подумайте про пісню, з якої хочеться почати.</li><li>Маєте запитання? Напишіть, відповімо в чаті.</li></ul>
@@ -302,7 +305,7 @@ def main():
             if lang == 'en': h = h.replace('placeholder="+38 (0__) ___ __ __"', 'placeholder="+ country code and number"')
             h = re.sub(r"(?<=[а-яіїєґА-ЯІЇЄҐ])['ʼ](?=[а-яіїєґ])", '’', h)
             h = re.sub(r'(?<=\d) (?=\d{3} (?:грн|UAH))', '\u00a0', h); h = re.sub(r'(?<=\d) (?=грн|UAH)', '\u00a0', h)
-            js = f'<script src="{up}site.js?v={VER}"></script>' + (f'<script src="{up}videos.js?v={VER}"></script><script src="app.js?v={VER}"></script>' if full else '')
+            js = f'<script src="{up}site.js?v={VER}"></script>' + (f'<script src="{up}videos.js?v={VER}"></script><script src="{up}recordings.js?v={VER}"></script><script src="app.js?v={VER}"></script>' if full else '')
             if page == '404':
                 r = '/' + ('' if LIVE else FOLDER); h = re.sub(r'(src|href)="(?:\.\./)?img/', rf'\1="{r}img/', h); js = js.replace(f'src="{up}site', f'src="{r}site')
                 h = re.sub(r'href="([\w-]+)\.html', lambda m: f'href="{r}{"" if lang == "uk" else lang + "/"}{m[1]}.html', h)

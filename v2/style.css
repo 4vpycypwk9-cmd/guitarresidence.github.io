@@ -135,6 +135,9 @@ button{cursor:pointer}
 .poster:nth-child(1){transform:rotate(-1.2deg)}.poster:nth-child(2){transform:translateY(26px) rotate(.8deg)}.poster:nth-child(3){transform:rotate(1.4deg)}
 .poster:nth-child(4){transform:translateY(8px) rotate(1deg)}.poster:nth-child(5){transform:translateY(30px) rotate(-.9deg)}.poster:nth-child(6){transform:rotate(-1.5deg)}
 .poster:hover,.poster:focus-visible{transform:none}
+@media (min-width:861px){ /* картка вирівнюється на своєму місці, не вистрибуючи з-під курсора */
+  .poster:nth-child(2):is(:hover,:focus-visible){transform:translateY(26px)}.poster:nth-child(4):is(:hover,:focus-visible){transform:translateY(8px)}.poster:nth-child(5):is(:hover,:focus-visible){transform:translateY(30px)}
+}
 .poster img{width:100%;flex:1;min-height:0;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(1.12);mix-blend-mode:multiply}
 .poster-name{font:400 12.6cqw/1 var(--display);padding:4.5cqw 5cqw 2.5cqw}
 .poster-info{display:grid;padding:0 5cqw 5cqw;font-size:max(.95rem,4.2cqw);line-height:1.35}
@@ -348,6 +351,7 @@ dialog img{width:100%;height:100%;object-fit:cover;min-height:460px}
 .duo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:56px}
 @media (min-width:861px){.duo:nth-of-type(even),.duo.flip{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
 .duo:nth-of-type(even) .poster{order:2;transform:rotate(1.2deg)}
+.duo .poster:hover{transform:none}
 .duo-text{display:grid;gap:18px;justify-items:start}
 .duo-text h3{font:400 clamp(1.8rem,3.4vw,3rem)/1.1 var(--display);color:var(--wine)}
 .duo blockquote{font-size:1.35rem;line-height:1.42;font-weight:500;max-width:34ch}
@@ -524,3 +528,13 @@ dialog img{width:100%;height:100%;object-fit:cover;min-height:460px}
 .legacy table.data th,.legacy table.data td{padding:10px 18px 10px 0;border-bottom:2px solid #d5dbd9;vertical-align:top;min-width:120px}
 .studio h2{font-size:clamp(1.8rem,3.3vw,3.7rem)}
 .thanks-page{overflow:clip}
+.steps .who{margin-top:10px;color:var(--sun);font-weight:600}
+
+/* онлайн: гра на обраному інструменті, кольори навпаки до першого екрана */
+.try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--wine);color:#fff}
+.try .stage{background:var(--sun);color:var(--wine);min-height:660px}
+.try-text{align-self:center;padding:56px 40px 56px var(--pad);display:grid;gap:22px;justify-items:start}
+.try h2{color:var(--sun);font-size:clamp(1.8rem,3.4vw,3.4rem)}
+.try-text p{font-size:1.2rem;max-width:36ch}
+.try-text .modes button{min-height:52px;padding-inline:20px;font-size:1.05rem}
+@media (max-width:860px){.try{grid-template-columns:minmax(0,1fr)}.try .stage{min-height:0}.try-text{padding:56px var(--pad) 28px;justify-items:stretch}.try-text .modes button{padding-inline:6px}}

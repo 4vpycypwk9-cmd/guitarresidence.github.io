@@ -79,6 +79,28 @@ function box(kind) {
   return boxes[kind] = f;
 }
 
+/* ---------- живі записи: файли з папки audio, якщо вони там є ---------- */
+const LANG = document.documentElement.lang, AUDIO = (LANG === 'uk' ? '' : '../') + 'audio/', found = {}, clips = {};
+const FILE = { acoustic: 'guitar-acoustic', electric: 'guitar-electric', nylon: 'guitar-classical', bass: 'guitar-bass', uke: 'guitar-ukulele', elise: 'piano-classical', pop: 'piano-pop', jazz: 'piano-jazz', accomp: 'piano-accompaniment' };
+function find(name) { // адреса запису або порожній рядок
+  return found[name] || (found[name] = (async () => {
+    for (const ext of ['.mp3', '.m4a']) try { if ((await fetch(AUDIO + name + ext, { method: 'HEAD' })).ok) return AUDIO + name + ext; } catch (e) {}
+    return '';
+  })());
+}
+async function clip(name) { // розкодований запис; null, якщо його немає або не вдалося прочитати
+  if (clips[name]) return clips[name];
+  const load = async () => {
+    const url = await find(name); if (!url) return null;
+    const buf = await ctx.decodeAudioData(await (await fetch(url)).arrayBuffer()), d = buf.getChannelData(0), n = 110, step = Math.floor(d.length / n), peaks = [];
+    for (let i = 0; i < n; i++) { let m = 0; for (let k = i * step; k < (i + 1) * step; k += 8) m = Math.max(m, Math.abs(d[k])); peaks.push(m); }
+    const top = Math.max(...peaks) || 1; return clips[name] = { buf, peaks: peaks.map(p => p / top) };
+  };
+  try { return await Promise.race([load(), new Promise(r => setTimeout(r, 7000, null))]); } catch (e) { return null; }
+}
+function playClip(c) { const s = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = .9; s.buffer = c.buf; s.connect(g); g.connect(ctx.destination); s.start(); live.push(s); }
+const near = (el, f) => { if (el) { const o = new IntersectionObserver(e => { if (e[0].isIntersecting) { o.disconnect(); f(); } }, { rootMargin: '700px' }); o.observe(el); } };
+
 /* ---------- перший екран: спільна гра ---------- */
 const SONGS = {
   shchedryk: { title: '“Shchedryk”', midi: [70, 69, 70, 67, 70, 69, 70, 67, 70, 69, 70, 67, 70, 69, 70, 67], strings: [62, 67, 69, 70, 74, 79],
@@ -92,6 +114,7 @@ const NOTE = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B�
 SONGS.ode.words = SONGS.ode.midi.map(m => nm(m) + ' ');
 const neck = $('#neck'), lyrics = $('#lyrics'), hint = $('#hint'), bravo = $('#bravo');
 let song, pos = 0, t0 = 0, view;
+const views = {}, low = () => view.kind === 'vocal' ? 'piano' : view.kind; // під голос акомпанує фортепіано
 const nextMidi = () => { const s = SONGS[song]; return s && s.midi && pos < s.midi.length ? s.midi[pos] : null; };
 function mark() {
   const s = SONGS[song]; view.mark(nextMidi());
@@ -103,17 +126,18 @@ function press(m) {
   view.shake(m); note(view.kind, m, 0, .75);
   if (nextMidi() !== m) return;
   const s = SONGS[song]; if (!pos) t0 = performance.now();
-  (s.bass[pos] || []).forEach((b, k) => note(view.kind, b, .015 * k, .5));
+  (s.bass[pos] || []).forEach((b, k) => note(low(), b, .015 * k, .5));
   pos++; mark(); if (pos === s.midi.length) finish(s);
 }
 function finish(s) {
   const sec = Math.max(1, Math.round((performance.now() - t0) / 1000)), n = s.midi.length;
-  state.song = s.title; keep(); intro(); track('song_finished', { song, seconds: sec });
-  setTimeout(() => { if (pos === n) { s.end.forEach((m, i) => note(view.kind, m, i * .05, .5)); view.all(); } }, 450);
+  state.song = s.title; keep(); intro(); track('song_finished', { song, seconds: sec, instrument: view.kind });
+  setTimeout(() => { if (pos === n) { s.end.forEach((m, i) => note(low(), m, i * .05, .5)); view.all(); } }, 450);
   setTimeout(() => {
     if (pos !== n) return;
     $('#bravoSong').textContent = s.title;
     $('#bravoText').textContent = `${n} notes in ${sec} ${plural(sec, 'second', 'seconds', 'seconds')}, with the school on bass. At the trial lesson you’ll play a simple fragment on a real instrument.`;
+    if (view.kind === 'vocal') $('#bravoText').textContent = `${n} notes in ${sec} ${plural(sec, 'second', 'seconds', 'seconds')}, with the school accompanying. At the trial lesson you’ll sing a simple fragment with your own voice.`;
     bravo.hidden = false;
   }, 1500);
 }
@@ -124,10 +148,11 @@ function setSong(k) {
   mark();
 }
 function startGame(v, first) {
+  views[v.kind] = v; if (view) return; // на сторінці «Онлайн» інструментів кілька, перемикач нижче
   view = v; $$('[data-song]').forEach(b => b.addEventListener('click', () => setSong(b.dataset.song)));
-  $('#again').addEventListener('click', () => { setSong(song); $('button', neck).focus({ preventScroll: true }); }); setSong(first);
+  $('#again').addEventListener('click', () => { setSong(song); $$('button', neck).find(b => b.offsetParent).focus({ preventScroll: true }); }); setSong(first);
 }
-const typing = e => e.metaKey || e.ctrlKey || e.altKey || e.repeat || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || $('dialog[open]') || neck.getBoundingClientRect().bottom < 80;
+const typing = e => e.metaKey || e.ctrlKey || e.altKey || e.repeat || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || $('dialog[open]') || neck.getBoundingClientRect().bottom < 80 || neck.getBoundingClientRect().top > innerHeight - 80;
 function glide(area, at, hit, hover) { // торкання, ведення й наведення
   let last = -1, down = false;
   area.addEventListener('pointerdown', e => { if (e.button) return; down = true; last = at(e); hit(last); });
@@ -214,7 +239,7 @@ if ($('#strings')) {
     mark: m => { next = m === null ? -1 : tune.indexOf(m); $$('.lane', lanes).forEach((b, i) => { b.classList.toggle('next', i === next); b.firstChild.textContent = nm(tune[i]); b.setAttribute('aria-label', `String ${i + 1}, ${nm(tune[i])}` + (i === next ? ', play this one' : '')); }); place(); } }, 'shchedryk');
   new ResizeObserver(size).observe(neck); size();
   glide(lanes, e => Math.max(0, Math.min(5, Math.floor((e.clientX - neck.getBoundingClientRect().left - side()) / (W - 2 * side()) * 6))), hit, i => shake(i, 5));
-  addEventListener('keydown', e => { if (!typing(e) && e.key >= '1' && e.key <= '6') hit(+e.key - 1); });
+  addEventListener('keydown', e => { if (!typing(e) && (chords || view.kind === 'guitar') && e.key >= '1' && e.key <= '6') hit(+e.key - 1); });
   if (!calm) setTimeout(() => { for (let i = 0; i < 6; i++) setTimeout(() => shake(i, 16), i * 75); }, 500);
 }
 
@@ -232,7 +257,18 @@ if ($('#keys')) {
   keys.addEventListener('pointermove', e => { if (!down) return; const m = at(e); if (m && m !== last) press(m); last = m; });
   ['pointerup', 'pointercancel', 'blur'].forEach(n => addEventListener(n, () => { down = false; }));
   const codes = { KeyA: 60, KeyW: 61, KeyS: 62, KeyE: 63, KeyD: 64, KeyF: 65, KeyT: 66, KeyG: 67, KeyY: 68, KeyH: 69, KeyU: 70, KeyJ: 71, KeyK: 72 };
-  addEventListener('keydown', e => { if (!typing(e) && codes[e.code]) press(codes[e.code]); });
+  addEventListener('keydown', e => { if (!typing(e) && view.kind !== 'guitar' && codes[e.code]) press(codes[e.code]); });
+}
+
+/* ---------- онлайн: «Щедрик» на обраному інструменті ---------- */
+if ($('[data-play]')) {
+  views.vocal = { ...views.piano, kind: 'vocal' };
+  const pick = k => {
+    hush(); view = views[k]; const g = k === 'guitar'; $('#strings').toggleAttribute('hidden', !g); $('#lanes').hidden = !g; $('#keys').hidden = g;
+    $$('[data-play]').forEach(b => b.setAttribute('aria-pressed', b.dataset.play === k)); setSong('shchedryk');
+  };
+  $$('[data-play]').forEach(b => b.addEventListener('click', () => pick(b.dataset.play))); pick('guitar');
+  $('a', bravo).addEventListener('click', () => { state.teacher = null; choose(view.kind); });
 }
 
 /* ---------- голос: яку ноту ви тягнете ---------- */
@@ -324,10 +360,13 @@ const DEMO = {
 };
 $$('[data-demo]').forEach(b => {
   const li = b.closest('li'); b.setAttribute('aria-label', 'Listen: ' + $('h3', li).textContent);
-  b.addEventListener('click', () => {
+  b.addEventListener('click', async () => {
     const same = demo && demo.b === b; endDemo(); stop(); if (same || !audio()) return;
-    const ev = DEMO[b.dataset.demo](); ev.forEach(([t, m, k, v]) => note(k, m, t + .08, v)); b.classList.add('on');
-    demo = { b, t: setTimeout(endDemo, (Math.max(...ev.map(e => e[0])) + 1.6) * 1000) };
+    const me = demo = { b, t: 0 }; b.classList.add('on');
+    const c = await clip(FILE[b.dataset.demo]); if (demo !== me) return;
+    if (c) { playClip(c); me.t = setTimeout(endDemo, c.buf.duration * 1000 + 150); return; }
+    const ev = DEMO[b.dataset.demo](); ev.forEach(([t, m, k, v]) => note(k, m, t + .08, v));
+    me.t = setTimeout(endDemo, (Math.max(...ev.map(e => e[0])) + 1.6) * 1000);
   });
 });
 
@@ -396,26 +435,39 @@ const total = ev => Math.max(...ev.map(e => e[0] + e[2]));
 function roll(level, at = -1) {
   const c = $$('#steps canvas')[level], w = c.clientWidth, h = c.clientHeight, r = devicePixelRatio || 1; if (!w) return;
   if (c.width !== Math.round(w * r)) c.width = Math.round(w * r); if (c.height !== Math.round(h * r)) c.height = Math.round(h * r);
-  const g = c.getContext('2d'), ev = score3(level), len = 13.2; g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
+  const g = c.getContext('2d'), ev = score3(level), len = 13.2, rec = clips[inst + '-' + (level + 1)]; g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
+  if (rec) { const n = rec.peaks.length, s = w / n; rec.peaks.forEach((p, i) => { const y = Math.max(3, p * (h - 8)); g.fillStyle = at >= i / n * rec.buf.duration ? '#FFC52E' : '#F6B9C0'; g.fillRect(i * s, (h - y) / 2, Math.max(1.5, s * .6), y); }); return; }
   ev.forEach(([t, m, d]) => { g.fillStyle = at >= t && at < t + d + .08 ? '#FFC52E' : m >= 66 ? '#F6B9C0' : '#8a4a5e'; g.fillRect(t / len * w, h - 6 - (m - 38) / 37 * (h - 12), Math.max(3, d / len * w - 2), 5); });
 }
 function stop() { if (!playing) return; hush(); cancelAnimationFrame(playRaf); const l = playing.level; playing.btn.classList.remove('on'); playing = null; label(l); roll(l); }
 function label(l) { const b = $$('.play[data-level]')[l]; b.setAttribute('aria-label', (playing && playing.level === l ? 'Stop: ' : 'Listen: ') + $$('#steps h3')[l].textContent.toLowerCase()); }
 function setInst(k) {
   stop(); inst = k; $$('button[data-inst]').forEach(b => b.setAttribute('aria-pressed', b.dataset.inst === k));
-  if ($('#pathCta')) { $$('#steps li p').forEach((p, i) => p.textContent = PATH[k].t[i]); $('#pathCta').textContent = PATH[k].cta; $('#pathMore').href = k + '.html'; }
-  [0, 1, 2].forEach(i => { roll(i); label(i); });
+  if ($('#pathCta')) { $$('#steps li p:not(.who)').forEach((p, i) => p.textContent = PATH[k].t[i]); $('#pathCta').textContent = PATH[k].cta; $('#pathMore').href = k + '.html'; }
+  [0, 1, 2].forEach(i => { roll(i); label(i); }); if (looked) credits();
 }
-$$('.play[data-level]').forEach(b => b.addEventListener('click', () => {
+let looked = false; const sound = $('#soundNote'), synth = sound && sound.textContent;
+async function credits() { // хто грає і чи це живий запис
+  looked = true; const k = inst, has = await Promise.all([1, 2, 3].map(n => find(k + '-' + n))); if (k !== inst) return;
+  $$('#steps .who').forEach(p => p.remove()); const all = has.filter(Boolean).length;
+  has.forEach((url, i) => {
+    const v = (window.GR_PLAYERS || {})[k + '-' + (i + 1)], name = v && typeof v === 'object' ? v[LANG] || v.uk : v; if (!url || !name) return;
+    const p = document.createElement('p'); p.className = 'who'; p.textContent = k === 'vocal' ? `Sung by ${name}` : `Played by ${name}`; $$('#steps li > div')[i].append(p);
+  });
+  if (sound) sound.textContent = all === 3 ? 'These are live recordings, not synthesised sound.' : all ? 'Some of these are live recordings, the rest is generated by your browser.' : synth;
+}
+$$('.play[data-level]').forEach(b => b.addEventListener('click', async () => {
   const level = +b.dataset.level, same = playing && playing.level === level; stop(); endDemo(); if (same || !audio()) return;
-  const ev = score3(level), start = ctx.currentTime + .12, end = total(ev);
-  ev.forEach(([t, m, d, g]) => note(inst, m, t + .12, g, d, inst === 'vocal' ? [0, 12, 28][level] : 0));
-  playing = { level, btn: b }; b.classList.add('on'); label(level);
-  (function tick() { if (!playing) return; const at = ctx.currentTime - start; if (at > end + .3) { stop(); return; } roll(level, at); playRaf = requestAnimationFrame(tick); })();
+  const me = playing = { level, btn: b }; b.classList.add('on'); label(level);
+  const c = await clip(inst + '-' + (level + 1)); if (playing !== me) return;
+  const ev = score3(level), start = ctx.currentTime + (c ? 0 : .12), end = c ? c.buf.duration : total(ev);
+  if (c) playClip(c); else ev.forEach(([t, m, d, g]) => note(inst, m, t + .12, g, d, inst === 'vocal' ? [0, 12, 28][level] : 0));
+  (function tick() { if (playing !== me) return; const at = ctx.currentTime - start; if (at > end + .3) { stop(); return; } roll(level, at); playRaf = requestAnimationFrame(tick); })();
 }));
 $$('button[data-inst]').forEach(b => b.addEventListener('click', () => setInst(b.dataset.inst)));
 if ($('#pathCta')) $('#pathCta').addEventListener('click', () => { choose(inst); state.teacher = null; go(); });
-if ($('#steps')) { new ResizeObserver(() => [0, 1, 2].forEach(i => roll(i))).observe($('#steps')); setInst(inst); }
+if ($('#steps')) { new ResizeObserver(() => [0, 1, 2].forEach(i => roll(i))).observe($('#steps')); setInst(inst); near($('#steps'), credits); }
+near($('[data-demo]'), () => $$('[data-demo]').forEach(b => find(FILE[b.dataset.demo])));
 
 /* ---------- відео учнів: список у videos.js ---------- */
 if ($('#videoRow')) {
