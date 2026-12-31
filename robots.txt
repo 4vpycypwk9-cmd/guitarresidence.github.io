@@ -5,3 +5,4 @@ Disallow: /en/thank-you.html
 Disallow: /ru/thank-you.html
 
 Sitemap: https://guitar-residence.com/sitemap.xml
+Sitemap: https://guitar-residence.com/v2/sitemap.xml
