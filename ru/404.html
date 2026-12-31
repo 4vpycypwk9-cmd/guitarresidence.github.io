@@ -2,6 +2,23 @@
 <html lang="ru" data-theme="dark" data-season="winter">
 <head>
     <meta charset="UTF-8">
+    <script>
+        /* GitHub Pages на будь-яку неправильну адресу віддає лише цей файл.
+           За початком адреси (/en/, /ru/, /v2/, /v2/en/…) показуємо 404 потрібної мови й сайту. */
+        (function () {
+            var m = location.pathname.match(/^\/(v2(?=\/|$)\/?)?(?:(en|ru)(?=\/|$))?/i) || [];
+            var dir = '/' + (m[1] ? 'v2/' : '') + (m[2] ? m[2].toLowerCase() + '/' : '');
+            var root = document.documentElement;
+            if (dir === '/' || root.lang !== 'uk') return;
+            root.style.visibility = 'hidden';
+            var show = function () { root.style.visibility = ''; };
+            var timer = setTimeout(show, 3000);
+            fetch(dir + '404.html').then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (html) {
+                clearTimeout(timer);
+                document.open(); document.write(html); document.close();
+            }).catch(show);
+        })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#121212">
     <meta name="robots" content="noindex">
@@ -37,7 +54,7 @@
             <h2 id="where">Популярные страницы</h2>
             <ul>
                 <li><a href="/ru/">Главная — о школе, цены, запись на пробное</a></li>
-                <li><a href="/ru/guitar.html">Уроки гитары</a> · <a href="/ru/vocal.html">вокала</a> · <a href="/ru/piano.html">фортепиано</a></li>
+                <li><a href="/ru/guitar">Уроки гитары</a> · <a href="/ru/vocal">вокала</a> · <a href="/ru/piano">фортепиано</a></li>
             </ul>
         </section>
 
@@ -48,6 +65,6 @@
         <div class="contact-small">Или позвоните: <a href="tel:+380954054344">+38 (095) 405 43 44</a>, <a href="tel:+380977139634">+38 (097) 713 96 34</a></div>
     </main>
     <script src="/assets/lang.js?v=9" defer></script>
-<script src="/assets/season.js?v=9" defer></script>
+<script src="/assets/season.js?v=10" defer></script>
 </body>
 </html>
